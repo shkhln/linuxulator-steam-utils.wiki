@@ -7,7 +7,7 @@
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/23230">Kairo</a></td>
-    <td>meh</td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-461913">meh</a></td>
     <td>-</td>
     <td>no sound, reported to crash on exit</td>
   </tr>
