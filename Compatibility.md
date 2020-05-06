@@ -6,6 +6,12 @@
     <th>Notes</th>
   </tr>
   <tr>
+    <td><a href="https://store.steampowered.com/app/23230">Kairo</a></td>
+    <td>meh</td>
+    <td>-</td>
+    <td>no sound, reported to crash on exit</td>
+  </tr>
+  <tr>
     <td><a href="https://store.steampowered.com/app/730">Counter-Strike: Global&nbsp;Offensive</a></td>
     <td>meh</td>
     <td>-</td>
