@@ -20,6 +20,12 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td></td>
   </tr>
   <tr>
+    <td><a href="https://store.steampowered.com/app/49520">Borderlands 2</a></td>
+    <td>playable</td>
+    <td>-</td>
+    <td>inconsistent performance; crashes Steam on exit</td>
+  </tr>
+  <tr>
     <td><a href="https://store.steampowered.com/app/26800">Braid</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-461919">broken</a></td>
     <td>May 6, 2020</td>
@@ -120,6 +126,12 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-461940">meh</a></td>
     <td>May 6, 2020</td>
     <td>unstable</td>
+  </tr>
+  <tr>
+    <td><a href="https://store.steampowered.com/app/9480">Saints Row 2</a></td>
+    <td>broken</td>
+    <td>-</td>
+    <td></td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/564310">Serious Sam Fusion 2017 (beta)</a></td>
