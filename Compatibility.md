@@ -48,7 +48,7 @@
     <td>no sound (<a href="https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=240043#c26">FMOD</a>?); reported to crash on exit</td>
   </tr>
   <tr>
-    <td><a href="https://store.steampowered.com/app/214560">Mark of The Ninja</a></td>
+    <td><a href="https://store.steampowered.com/app/214560">Mark of the Ninja</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-461919">broken</a></td>
     <td>May 6, 2020</td>
     <td>freeze at loading screen</td>
