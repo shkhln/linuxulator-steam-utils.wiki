@@ -1,7 +1,7 @@
 | App ID | Title                                 | State    | Reported                 | Date              | Notes
 | ------ | ------------------------------------- | -------- | ------------------------ | ----------------- | -----
 | 730    | Counter-Strike: Global&nbsp;Offensive | meh      | -                        | -                 | No VAC, so only bot matches actually work
-| 203770 | Crusader Kings 2                      | broken   | -                        | -                 | "version GLIBCXX_3.4.21 not defined in file libstdc++.so.6"
+| 203770 | Crusader Kings&nbsp;2                 | broken   | -                        | -                 | "version GLIBCXX_3.4.21 not defined in file libstdc++.so.6"
 | 70     | Half-Life                             | playable | -                        | -                 | hangs on exit
 | 220    | Half-Life 2                           | playable | -                        | -                 | hangs on exit
 | 212070 | Star Conflict                         | playable | [forum post][star_confl] | May&nbsp;1, 2020  |
