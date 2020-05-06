@@ -23,7 +23,7 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td><a href="https://store.steampowered.com/app/49520">Borderlands 2</a></td>
     <td>playable</td>
     <td>May 6, 2020</td>
-    <td>inconsistent performance; crashes Steam on exit</td>
+    <td>inconsistent performance; crashes Steam on exit if overlay is enabled</td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/26800">Braid</a></td>
