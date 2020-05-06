@@ -1,4 +1,4 @@
-Non-exhaustive list of games tested on FreeBSD with Linux emulation:
+A non-exhaustive list of games tested on FreeBSD with Linux emulation:
 
 <table>
   <tr>
