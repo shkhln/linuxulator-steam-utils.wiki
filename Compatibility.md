@@ -52,7 +52,7 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
   <tr>
     <td><a href="https://store.steampowered.com/app/203770">Crusader Kings&nbsp;2</a></td>
     <td>broken</td>
-    <td>-</td>
+    <td>May 6, 2020</td>
     <td>"version GLIBCXX_3.4.21 not defined in file libstdc++.so.6"</td>
   </tr>
   <tr>
