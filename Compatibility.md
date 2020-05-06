@@ -9,7 +9,7 @@
     <td><a href="https://store.steampowered.com/app/23230">Kairo</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-461913">meh</a></td>
     <td>May 6, 2020</td>
-    <td>no sound, reported to crash on exit</td>
+    <td>no sound; reported to crash on exit</td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/730">Counter-Strike: Global&nbsp;Offensive</a></td>
