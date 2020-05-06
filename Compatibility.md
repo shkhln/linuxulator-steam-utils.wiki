@@ -54,6 +54,12 @@
     <td>reported to mess up Steam UI (<a href="https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=240989">futexes</a>?)</td>
   </tr>
   <tr>
+    <td><a href="https://store.steampowered.com/app/234650">Shadowrun Returns</a></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-461919">broken</a></td>
+    <td>May 6, 2020</td>
+    <td></td>
+  </tr>
+  <tr>
     <td><a href="https://store.steampowered.com/app/212070">Star Conflict</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-461228">playable</a></td>
     <td>May&nbsp;1, 2020</td>
