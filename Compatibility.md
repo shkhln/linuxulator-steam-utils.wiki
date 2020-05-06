@@ -1,4 +1,4 @@
-| App ID | Title                                 | State    | Reported                 | Date              | Notes
+| App ID | Title                                 | State    | Reported                 | Report date       | Notes
 | ------ | ------------------------------------- | -------- | ------------------------ | ----------------- | -----
 | 730    | Counter-Strike: Global&nbsp;Offensive | meh      | -                        | -                 | no VAC, so only bot matches actually work
 | 203770 | Crusader Kings&nbsp;2                 | broken   | -                        | -                 | "version GLIBCXX_3.4.21 not defined in file libstdc++.so.6"
