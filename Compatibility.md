@@ -14,8 +14,20 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td></td>
   </tr>
   <tr>
+    <td><a href="https://store.steampowered.com/app/219890">Antichamber</a></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-461940">playable</a></td>
+    <td>May 6, 2020</td>
+    <td></td>
+  </tr>
+  <tr>
     <td><a href="https://store.steampowered.com/app/26800">Braid</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-461919">broken</a></td>
+    <td>May 6, 2020</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><a href="https://store.steampowered.com/app/95300">Capsized</a></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-461940">broken</a></td>
     <td>May 6, 2020</td>
     <td></td>
   </tr>
@@ -44,6 +56,18 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td></td>
   </tr>
   <tr>
+    <td><a href="https://store.steampowered.com/app/38740">EDGE</a></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-461940">broken</a></td>
+    <td>May 6, 2020</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><a href="https://store.steampowered.com/app/33680">Eversion</a></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-461940">broken</a></td>
+    <td>May 6, 2020</td>
+    <td></td>
+  </tr>
+  <tr>
     <td><a href="https://store.steampowered.com/app/224760">Fez</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-461919">broken</a></td>
     <td>May 6, 2020</td>
@@ -60,6 +84,12 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td>playable</td>
     <td>-</td>
     <td>hangs on exit</td>
+  </tr>
+  <tr>
+    <td><a href="https://store.steampowered.com/app/219150">Hotline Miami</a></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-461940">playable</a></td>
+    <td>May 6, 2020</td>
+    <td></td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/23230">Kairo</a></td>
@@ -84,6 +114,12 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-461913">playable</a></td>
     <td>May 6, 2020</td>
     <td>reported to mess up Steam UI (<a href="https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=240989">futexes</a>?)</td>
+  </tr>
+  <tr>
+    <td><a href="https://store.steampowered.com/app/300380">Road Redemption</a></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-461940">meh</a></td>
+    <td>May 6, 2020</td>
+    <td>unstable</td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/234650">Shadowrun Returns</a></td>
