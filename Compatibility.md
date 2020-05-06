@@ -6,10 +6,16 @@
     <th>Notes</th>
   </tr>
   <tr>
+    <td><a href="https://store.steampowered.com/app/474030">The Abbey of Crime Extensum</a></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-461915">playable</a></td>
+    <td>May 6, 2020</td>
+    <td></td>
+  </tr>
+  <tr>
     <td><a href="https://store.steampowered.com/app/23230">Kairo</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-461913">meh</a></td>
     <td>May 6, 2020</td>
-    <td>no sound; reported to crash on exit</td>
+    <td>no sound (FMOD?); reported to crash on exit</td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/730">Counter-Strike: Global&nbsp;Offensive</a></td>
@@ -39,7 +45,7 @@
     <td><a href="https://store.steampowered.com/app/239430">Q.U.B.E: Director's Cut</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-461913">meh</a></td>
     <td>May 6, 2020</td>
-    <td>reported to mess up Steam UI</td>
+    <td>reported to mess up Steam UI (futexes?)</td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/212070">Star Conflict</a></td>
