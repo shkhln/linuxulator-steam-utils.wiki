@@ -48,6 +48,12 @@
     <td>no sound (<a href="https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=240043#c26">FMOD</a>?); reported to crash on exit</td>
   </tr>
   <tr>
+    <td><a href="https://store.steampowered.com/app/113020">Monaco</a></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-461919">meh</a></td>
+    <td>May 6, 2020</td>
+    <td>no sound</td>
+  </tr>
+  <tr>
     <td><a href="https://store.steampowered.com/app/239430">Q.U.B.E: Director's Cut</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-461913">playable</a></td>
     <td>May 6, 2020</td>
