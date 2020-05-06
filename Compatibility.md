@@ -1,11 +1,44 @@
-| App ID | Title                                 | State                  | Date              | Notes
-| ------ | ------------------------------------- | ---------------------- | ----------------- | -----
-| 730    | Counter-Strike: Global&nbsp;Offensive | meh                    | -                 | no VAC, so only bot matches actually work
-| 203770 | Crusader Kings&nbsp;2                 | broken                 | -                 | "version GLIBCXX_3.4.21 not defined in file libstdc++.so.6"
-| 70     | Half-Life                             | playable               | -                 | hangs on exit
-| 220    | Half-Life 2                           | playable               | -                 | hangs on exit
-| 212070 | Star Conflict                         | [playable][star_confl] | May&nbsp;1, 2020  |
-| 268500 | XCOM 2                                | [playable][xcom_2]     | Jan&nbsp;14, 2020 | set launch options to "LD_PRELOAD=webfix.so %command% --no-sandbox"
-
-[star_confl]: https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-461228
-[xcom_2]: https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-449904
+<table>
+  <tr>
+    <th>Title</th>
+    <th>State</th>
+    <th>Date</th>
+    <th>Notes</th>
+  </tr>
+  <tr>
+    <td><a href="https://store.steampowered.com/app/730">Counter-Strike: Global&nbsp;Offensive</a></td>
+    <td>meh</td>
+    <td>-</td>
+    <td>no VAC, so only bot matches actually work</td>
+  </tr>
+  <tr>
+    <td><a href="https://store.steampowered.com/app/203770">Crusader Kings&nbsp;2</a></td>
+    <td>broken</td>
+    <td>-</td>
+    <td>"version GLIBCXX_3.4.21 not defined in file libstdc++.so.6"</td>
+  </tr>
+  <tr>
+    <td><a href="https://store.steampowered.com/app/70">Half-Life</a></td>
+    <td>playable</td>
+    <td>-</td>
+    <td>hangs on exit</td>
+  </tr>
+  <tr>
+    <td><a href="https://store.steampowered.com/app/220">Half-Life 2</a></td>
+    <td>playable</td>
+    <td>-</td>
+    <td>hangs on exit</td>
+  </tr>
+  <tr>
+    <td><a href="https://store.steampowered.com/app/212070">Star Conflict</a></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-461228">playable</a></td>
+    <td>May&nbsp;1, 2020</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><a href="https://store.steampowered.com/app/268500">XCOM 2</a></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-449904">playable</a></td>
+    <td>Jan&nbsp;14, 2020</td>
+    <td>set launch options to "LD_PRELOAD=webfix.so %command% --no-sandbox"</td>
+  </tr>
+</table>
