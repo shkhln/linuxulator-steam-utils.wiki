@@ -22,7 +22,7 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
   <tr>
     <td><a href="https://store.steampowered.com/app/49520">Borderlands 2</a></td>
     <td>playable</td>
-    <td>-</td>
+    <td>May 6, 2020</td>
     <td>inconsistent performance; crashes Steam on exit</td>
   </tr>
   <tr>
@@ -130,13 +130,13 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
   <tr>
     <td><a href="https://store.steampowered.com/app/9480">Saints Row 2</a></td>
     <td>broken</td>
-    <td>-</td>
+    <td>May 6, 2020</td>
     <td></td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/564310">Serious Sam Fusion 2017 (beta)</a></td>
     <td>playable</td>
-    <td>-</td>
+    <td>May 6, 2020</td>
     <td>Nvidia needs libnvidia-glvkspirv.so; inconsistent performance</td>
   </tr>
   <tr>
