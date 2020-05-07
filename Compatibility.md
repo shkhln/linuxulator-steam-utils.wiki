@@ -167,6 +167,6 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td><a href="https://store.steampowered.com/app/268500">XCOM 2</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-449904">playable</a></td>
     <td>Jan&nbsp;14, 2020</td>
-    <td>set launch options to "LD_PRELOAD=webfix.so %command% --no-sandbox"</td>
+    <td>set launch options to <code>LD_PRELOAD=webfix.so %command% --no-sandbox</code></td>
   </tr>
 </table>
