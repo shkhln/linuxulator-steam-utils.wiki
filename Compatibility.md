@@ -113,7 +113,7 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td><a href="https://store.steampowered.com/app/286690">Metro 2033 Redux</a></td>
     <td>broken</td>
     <td>May 7, 2020</td>
-    <td>FreeBSD pretends it's a native binary</td>
+    <td>FreeBSD pretends it's a native executable</td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/113020">Monaco</a></td>
