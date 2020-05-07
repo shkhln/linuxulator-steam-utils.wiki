@@ -110,6 +110,12 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td>freeze at loading screen</td>
   </tr>
   <tr>
+    <td><a href="https://store.steampowered.com/app/286690">Metro 2033 Redux</a></td>
+    <td>broken</td>
+    <td>May 7, 2020</td>
+    <td>FreeBSD thinks it's a native binary</td>
+  </tr>
+  <tr>
     <td><a href="https://store.steampowered.com/app/113020">Monaco</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-461919">meh</a></td>
     <td>May 6, 2020</td>
