@@ -131,7 +131,7 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td><a href="https://store.steampowered.com/app/1089130">Quake 2 RTX</a></td>
     <td>playable</td>
     <td>-</td>
-    <td>Nvidia needs libnvidia-glvkspirv.so, libnvidia-cbl.so, libnvidia-rtcore.so; restart X11 if you see <code>Assertion `buf->memory != VK_NULL_HANDLE'</code> error</td>
+    <td>Nvidia needs libnvidia-glvkspirv.so, -cbl.so, -rtcore.so; restart X11 if you see <code>Assertion `buf->memory != VK_NULL_HANDLE'</code> error</td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/239430">Q.U.B.E: Director's Cut</a></td>
