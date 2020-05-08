@@ -20,7 +20,7 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td></td>
   </tr>
   <tr>
-    <td><a href="https://store.steampowered.com/app/257350">Baldur's Gate II: Enhanced Edition</a></td>
+    <td><a href="https://store.steampowered.com/app/257350">Baldur's Gate 2: Enhanced Edition</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462289">meh</a></td>
     <td>May 8, 2020</td>
     <td>saves don't work</td>
