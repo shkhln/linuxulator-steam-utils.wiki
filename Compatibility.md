@@ -140,7 +140,7 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td>no sound</td>
   </tr>
   <tr>
-    <td><a href="https://store.steampowered.com/app/704450">Neverwinter Nights Enhanced</a></td>
+    <td><a href="https://store.steampowered.com/app/704450">Neverwinter Nights: Enhanced Edition</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462289">broken</a></td>
     <td>May 8, 2020</td>
     <td>"version GLIBCXX_3.4.21 not defined in file libstdc++.so.6"</td>
@@ -188,7 +188,7 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td></td>
   </tr>
   <tr>
-    <td><a href="https://store.steampowered.com/app/200710">Torchlight II</a></td>
+    <td><a href="https://store.steampowered.com/app/200710">Torchlight 2</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462289">broken</a></td>
     <td>May 8, 2020</td>
     <td></td>
