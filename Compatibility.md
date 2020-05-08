@@ -20,6 +20,12 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td></td>
   </tr>
   <tr>
+    <td><a href="https://store.steampowered.com/app/257350">Baldur's Gate II: Enhanced Edition</a></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462289">meh</a></td>
+    <td>May 8, 2020</td>
+    <td>saves don't work</td>
+  </tr>
+  <tr>
     <td><a href="https://store.steampowered.com/app/49520">Borderlands 2</a></td>
     <td>playable</td>
     <td>May 6, 2020</td>
@@ -98,6 +104,12 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td></td>
   </tr>
   <tr>
+    <td><a href="https://store.steampowered.com/app/321800">Icewind Dale: Enhanced Edition</a></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462289">meh</a></td>
+    <td>May 8, 2020</td>
+    <td>saves don't work</td>
+  </tr>
+  <tr>
     <td><a href="https://store.steampowered.com/app/23230">Kairo</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-461913">meh</a></td>
     <td>May 6, 2020</td>
@@ -126,6 +138,12 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-461919">meh</a></td>
     <td>May 6, 2020</td>
     <td>no sound</td>
+  </tr>
+  <tr>
+    <td><a href="https://store.steampowered.com/app/704450">Neverwinter Nights Enhanced</a></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462289">broken</a></td>
+    <td>May 8, 2020</td>
+    <td>"version GLIBCXX_3.4.21 not defined in file libstdc++.so.6"</td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/1089130">Quake 2 RTX</a></td>
@@ -167,6 +185,12 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td><a href="https://store.steampowered.com/app/212070">Star Conflict</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-461228">playable</a></td>
     <td>May&nbsp;1, 2020</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><a href="https://store.steampowered.com/app/200710">Torchlight II</a></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462289">broken</a></td>
+    <td>May 8, 2020</td>
     <td></td>
   </tr>
   <tr>
