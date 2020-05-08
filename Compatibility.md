@@ -113,13 +113,13 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td><a href="https://store.steampowered.com/app/286690">Metro 2033 Redux</a></td>
     <td>broken</td>
     <td>May 7, 2020</td>
-    <td><a href="https://github.com/freebsd/freebsd/blob/ed66bb4aaa1a8deb8e05ee526791cbeb36af21fa/sys/kern/imgact_elf.c#L1088">"Program headers not in the first page"</a>, FreeBSD pretends it's a native executable</td>
+    <td><a href="https://github.com/freebsd/freebsd/blob/ed66bb4aaa1a8deb8e05ee526791cbeb36af21fa/sys/kern/imgact_elf.c#L1085-L1090">"Program headers not in the first page"</a>, FreeBSD pretends it's a native executable</td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/287390">Metro Last Light Redux</a></td>
     <td>broken</td>
     <td>May 7, 2020</td>
-    <td><a href="https://github.com/freebsd/freebsd/blob/ed66bb4aaa1a8deb8e05ee526791cbeb36af21fa/sys/kern/imgact_elf.c#L1088">"Program headers not in the first page"</a>, FreeBSD pretends it's a native executable</td>
+    <td><a href="https://github.com/freebsd/freebsd/blob/ed66bb4aaa1a8deb8e05ee526791cbeb36af21fa/sys/kern/imgact_elf.c#L1085-L1090">"Program headers not in the first page"</a>, FreeBSD pretends it's a native executable</td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/113020">Monaco</a></td>
