@@ -50,6 +50,12 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td></td>
   </tr>
   <tr>
+    <td><a href="https://store.steampowered.com/app/255710">Cities: Skylines</a></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462379">broken</a></td>
+    <td>May 9, 2020</td>
+    <td></td>
+  </tr>
+  <tr>
     <td><a href="https://store.steampowered.com/app/730">Counter-Strike: Global&nbsp;Offensive</a></td>
     <td>meh</td>
     <td>-</td>
@@ -138,6 +144,12 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-461919">meh</a></td>
     <td>May 6, 2020</td>
     <td>no sound</td>
+  </tr>
+  <tr>
+    <td><a href="https://store.steampowered.com/app/48700">Mount and Blade: Warband</a></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462379">broken</a></td>
+    <td>May 9, 2020</td>
+    <td>"libGLEW.so.2.1: cannot open shared object file: No such file or directory"</td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/704450">Neverwinter Nights: Enhanced Edition</a></td>
