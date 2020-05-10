@@ -86,7 +86,7 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td></td>
   </tr>
   <tr>
-    <td><a href="https://store.steampowered.com/app/224760">Fez</a></td>
+    <td><a href="https://store.steampowered.com/app/224760">FEZ</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-461919">broken</a></td>
     <td>May 6, 2020</td>
     <td></td>
