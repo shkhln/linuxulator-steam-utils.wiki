@@ -21,9 +21,9 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/257350">Baldur's Gate 2: Enhanced Edition</a></td>
-    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462289">meh</a></td>
-    <td>May 8, 2020</td>
-    <td>saves don't work</td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462493">playable</a></td>
+    <td>May 10, 2020</td>
+    <td><code>sudo mkdir /compat/linux/usr/home</code>,<br/><code>sudo mount_nullfs /usr/home /compat/linux/usr/home</code>,<br/>set launch options to <code>HOME=/usr/home/${USER} %command%</code></td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/49520">Borderlands 2</a></td>
@@ -112,7 +112,7 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
   <tr>
     <td><a href="https://store.steampowered.com/app/321800">Icewind Dale: Enhanced Edition</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462493">playable</a></td>
-    <td>May 8, 2020</td>
+    <td>May 10, 2020</td>
     <td><code>sudo mkdir /compat/linux/usr/home</code>,<br/><code>sudo mount_nullfs /usr/home /compat/linux/usr/home</code>,<br/>set launch options to <code>HOME=/usr/home/${USER} %command%</code></td>
   </tr>
   <tr>
