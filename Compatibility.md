@@ -201,9 +201,9 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/200710">Torchlight 2</a></td>
-    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462289">broken</a></td>
-    <td>May 8, 2020</td>
-    <td></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462599">playble</a></td>
+    <td>May 11, 2020</td>
+    <td><code>sudo mkdir /compat/linux/usr/home</code>,<br/><code>sudo mount_nullfs /usr/home /compat/linux/usr/home</code>,<br/>set launch options to <code>DBUS_SESSION_BUS_ADDRESS=nope HOME=/usr/home/${USER} LD_PRELOAD=fmodfix.so %command%</code></td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/268500">XCOM 2</a></td>
