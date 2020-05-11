@@ -68,6 +68,12 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td>"version GLIBCXX_3.4.21 not defined in file libstdc++.so.6"</td>
   </tr>
   <tr>
+    <td><a href="https://store.steampowered.com/app/262060">Darkest Dungeon</a></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462599">playble</a></td>
+    <td>May 11, 2020</td>
+    <td></td>
+  </tr>
+  <tr>
     <td><a href="https://store.steampowered.com/app/236090">Dust: An Elysian Tail</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-461919">broken</a></td>
     <td>May 6, 2020</td>
