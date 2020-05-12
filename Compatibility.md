@@ -1,3 +1,4 @@
+
 A non-exhaustive list of games tested on FreeBSD with Linux emulation:
 
 <table>
@@ -23,7 +24,11 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td><a href="https://store.steampowered.com/app/257350">Baldur's Gate 2: Enhanced Edition</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462493">playable</a></td>
     <td>May 10, 2020</td>
-    <td><code>sudo mkdir /compat/linux/usr/home</code>,<br/><code>sudo mount_nullfs /usr/home /compat/linux/usr/home</code>,<br/>set launch options to <code>HOME=/usr/home/${USER} %command%</code></td>
+    <td>
+      <code>sudo mkdir /compat/linux/usr/home</code>,<br/>
+      <code>sudo mount_nullfs /usr/home /compat/linux/usr/home</code>,<br/>
+      set launch options to <code>HOME=/usr/home/${USER} %command%</code>
+    </td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/49520">Borderlands 2</a></td>
@@ -119,7 +124,11 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td><a href="https://store.steampowered.com/app/321800">Icewind Dale: Enhanced Edition</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462493">playable</a></td>
     <td>May 10, 2020</td>
-    <td><code>sudo mkdir /compat/linux/usr/home</code>,<br/><code>sudo mount_nullfs /usr/home /compat/linux/usr/home</code>,<br/>set launch options to <code>HOME=/usr/home/${USER} %command%</code></td>
+    <td>
+      <code>sudo mkdir /compat/linux/usr/home</code>,<br/>
+      <code>sudo mount_nullfs /usr/home /compat/linux/usr/home</code>,<br/>
+      set launch options to <code>HOME=/usr/home/${USER} %command%</code>
+    </td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/23230">Kairo</a></td>
@@ -137,13 +146,19 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td><a href="https://store.steampowered.com/app/286690">Metro 2033 Redux</a></td>
     <td>broken</td>
     <td>May 7, 2020</td>
-    <td><a href="https://github.com/freebsd/freebsd/blob/ed66bb4aaa1a8deb8e05ee526791cbeb36af21fa/sys/kern/imgact_elf.c#L1085-L1090">"Program headers not in the first page"</a>, FreeBSD pretends it's a native executable</td>
+    <td>
+      <a href="https://github.com/freebsd/freebsd/blob/ed66bb4aaa1a8deb8e05ee526791cbeb36af21fa/sys/kern/imgact_elf.c#L1085-L1090">"Program headers not in the first page"</a>,
+      FreeBSD pretends it's a native executable
+    </td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/287390">Metro Last Light Redux</a></td>
     <td>broken</td>
     <td>May 7, 2020</td>
-    <td><a href="https://github.com/freebsd/freebsd/blob/ed66bb4aaa1a8deb8e05ee526791cbeb36af21fa/sys/kern/imgact_elf.c#L1085-L1090">"Program headers not in the first page"</a>, FreeBSD pretends it's a native executable</td>
+    <td>
+      <a href="https://github.com/freebsd/freebsd/blob/ed66bb4aaa1a8deb8e05ee526791cbeb36af21fa/sys/kern/imgact_elf.c#L1085-L1090">"Program headers not in the first page"</a>,
+      FreeBSD pretends it's a native executable
+    </td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/113020">Monaco</a></td>
@@ -164,16 +179,16 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td>"version GLIBCXX_3.4.21 not defined in file libstdc++.so.6"</td>
   </tr>
   <tr>
-    <td><a href="https://store.steampowered.com/app/1089130">Quake 2 RTX</a></td>
-    <td>playable</td>
-    <td>-</td>
-    <td>Nvidia needs libnvidia-glvkspirv.so, -cbl.so, -rtcore.so; restart X11 if you see <code>Assertion `buf->memory != VK_NULL_HANDLE'</code> error</td>
-  </tr>
-  <tr>
     <td><a href="https://store.steampowered.com/app/239430">Q.U.B.E: Director's Cut</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-461913">playable</a></td>
     <td>May 6, 2020</td>
     <td>reported to mess up Steam UI (<a href="https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=240989">futexes</a>?)</td>
+  </tr>
+  <tr>
+    <td><a href="https://store.steampowered.com/app/1089130">Quake 2 RTX</a></td>
+    <td>playable</td>
+    <td>-</td>
+    <td>Nvidia needs libnvidia-glvkspirv.so, -cbl.so, -rtcore.so; restart X11 if you see <code>Assertion `buf-&gt;memory != VK_NULL_HANDLE'</code> error</td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/300380">Road Redemption</a></td>
@@ -209,7 +224,11 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td><a href="https://store.steampowered.com/app/200710">Torchlight 2</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462599">playble</a></td>
     <td>May 11, 2020</td>
-    <td><code>sudo mkdir /compat/linux/usr/home</code>,<br/><code>sudo mount_nullfs /usr/home /compat/linux/usr/home</code>,<br/>set launch options to <code>DBUS_SESSION_BUS_ADDRESS=nope HOME=/usr/home/${USER} LD_PRELOAD=fmodfix.so %command%</code></td>
+    <td>
+      <code>sudo mkdir /compat/linux/usr/home</code>,<br/>
+      <code>sudo mount_nullfs /usr/home /compat/linux/usr/home</code>,<br/>
+      set launch options to <code>DBUS_SESSION_BUS_ADDRESS=nope HOME=/usr/home/${USER} LD_PRELOAD=fmodfix.so %command%</code>
+    </td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/268500">XCOM 2</a></td>
