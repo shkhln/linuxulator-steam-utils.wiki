@@ -9,15 +9,45 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <th>Notes</th>
   </tr>
   <tr>
+    <td><a href="https://store.steampowered.com/app/330820">2064: Read Only Memories</a></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">broken</a></td>
+    <td>May 10, 2020</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><a href="https://store.steampowered.com/app/234940">The 39 Steps</a></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">playable</a></td>
+    <td>May 10, 2020</td>
+    <td>set launch options to <code>LD_PRELOAD=fmodfix.so %command%</code></td>
+  </tr>
+  <tr>
     <td><a href="https://store.steampowered.com/app/474030">The Abbey of Crime Extensum</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-461915">playable</a></td>
     <td>May 6, 2020</td>
     <td></td>
   </tr>
   <tr>
+    <td><a href="https://store.steampowered.com/app/57300">Amnesia: The Dark Descent</a></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">playable</a></td>
+    <td>May 10, 2020</td>
+    <td></td>
+  </tr>
+  <tr>
     <td><a href="https://store.steampowered.com/app/219890">Antichamber</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-461940">playable</a></td>
     <td>May 6, 2020</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><a href="https://store.steampowered.com/app/24420">Aquaria</a></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">playable</a></td>
+    <td>May 10, 2020</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><a href="https://store.steampowered.com/app/332200">Axiom Verge</a></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">broken</a></td>
+    <td>May 10, 2020</td>
     <td></td>
   </tr>
   <tr>
@@ -29,6 +59,42 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
       <code>sudo mount_nullfs /usr/home /compat/linux/usr/home</code>,<br/>
       set launch options to <code>HOME=/usr/home/${USER} %command%</code>
     </td>
+  </tr>
+  <tr>
+    <td><a href="https://store.steampowered.com/app/41900">The Bard's Tale</a></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">playable</a></td>
+    <td>May 10, 2020</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><a href="https://store.steampowered.com/app/107100">Bastion</a></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">broken</a></td>
+    <td>May 10, 2020</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><a href="https://store.steampowered.com/app/80350">Blackwell Convergence</a></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">playable</a></td>
+    <td>May 10, 2020</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><a href="https://store.steampowered.com/app/80330">The Blackwell Legacy</a></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">playable</a></td>
+    <td>May 10, 2020</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><a href="https://store.steampowered.com/app/80340">Blackwell Unbound</a></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">playable</a></td>
+    <td>May 10, 2020</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><a href="https://store.steampowered.com/app/221830">The Book of Unwritten Tales: The Critter Chronicles</a></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">playable</a></td>
+    <td>May 10, 2020</td>
+    <td></td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/49520">Borderlands 2</a></td>
@@ -43,10 +109,22 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td></td>
   </tr>
   <tr>
+    <td><a href="https://store.steampowered.com/app/204240">The Bridge</a></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">playable</a></td>
+    <td>May 10, 2020</td>
+    <td>set launch options to <code>LD_PRELOAD=fmodfix.so %command%</code></td>
+  </tr>
+  <tr>
     <td><a href="https://store.steampowered.com/app/95300">Capsized</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-461940">broken</a></td>
     <td>May 6, 2020</td>
     <td></td>
+  </tr>
+  <tr>
+    <td><a href="https://store.steampowered.com/app/221810">The Cave</a></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">meh</a></td>
+    <td>May 10, 2020</td>
+    <td>no audio</td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/200900">Cave Story+</a></td>
@@ -73,9 +151,45 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td>"version GLIBCXX_3.4.21 not defined in file libstdc++.so.6"</td>
   </tr>
   <tr>
+    <td><a href="https://store.steampowered.com/app/247080">Crypt of the NecroDancer</a></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">playable</a></td>
+    <td>May 10, 2020</td>
+    <td>set launch options to <code>LD_PRELOAD=fmodfix.so %command%</code></td>
+  </tr>
+  <tr>
     <td><a href="https://store.steampowered.com/app/262060">Darkest Dungeon</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462599">playble</a></td>
     <td>May 11, 2020</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><a href="https://store.steampowered.com/app/328940">The Deer God</a></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">playable</a></td>
+    <td>May 10, 2020</td>
+    <td>set launch options to <code>LD_PRELOAD=fmodfix.so %command%</code></td>
+  </tr>
+  <tr>
+    <td><a href="https://store.steampowered.com/app/214340">Deponia</a></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">broken</a></td>
+    <td>May 10, 2020</td>
+    <td>"configtool needs a working Qt5 environment."</td>
+  </tr>
+  <tr>
+    <td><a href="https://store.steampowered.com/app/260730">Desperados: Wanted Dead or Alive</a></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">broken</a></td>
+    <td>May 10, 2020</td>
+    <td>"version GLIBCXX_3.4.21 not defined in file libstdc++.so.6"</td>
+  </tr>
+  <tr>
+    <td><a href="https://store.steampowered.com/app/274350">Dropsy</a></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">broken</a></td>
+    <td>May 10, 2020</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><a href="https://store.steampowered.com/app/254320">Duskers</a></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">broken</a></td>
+    <td>May 10, 2020</td>
     <td></td>
   </tr>
   <tr>
@@ -91,15 +205,75 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td></td>
   </tr>
   <tr>
+    <td><a href="https://store.steampowered.com/app/400110">Else Heart.Break()</a></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">playable</a></td>
+    <td>May 10, 2020</td>
+    <td>set launch options to <code>LD_PRELOAD=fmodfix.so %command%</code></td>
+  </tr>
+  <tr>
+    <td><a href="https://store.steampowered.com/app/298630">The Escapists</a></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">playable</a></td>
+    <td>May 10, 2020</td>
+    <td></td>
+  </tr>
+  <tr>
     <td><a href="https://store.steampowered.com/app/33680">Eversion</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-461940">broken</a></td>
     <td>May 6, 2020</td>
     <td></td>
   </tr>
   <tr>
+    <td><a href="https://store.steampowered.com/app/233470">Evoland</a></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">broken</a></td>
+    <td>May 10, 2020</td>
+    <td>"Flash Player PPAPI not detected"</td>
+  </tr>
+  <tr>
     <td><a href="https://store.steampowered.com/app/224760">FEZ</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-461919">broken</a></td>
     <td>May 6, 2020</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><a href="https://store.steampowered.com/app/212680">FTL: Faster Than Light</a></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">playable</a></td>
+    <td>May 10, 2020</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><a href="https://store.steampowered.com/app/98200">Frozen Synapse</a></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">meh</a></td>
+    <td>May 10, 2020</td>
+    <td>no audio</td>
+  </tr>
+  <tr>
+    <td><a href="https://store.steampowered.com/app/239820">Game Dev Tycoon</a></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">broken</a></td>
+    <td>May 10, 2020</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><a href="https://store.steampowered.com/app/80310">Gemini Rue</a></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">playable</a></td>
+    <td>May 10, 2020</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><a href="https://store.steampowered.com/app/323320">Grow Home</a></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">playable</a></td>
+    <td>May 10, 2020</td>
+    <td>set launch options to <code>LD_PRELOAD=fmodfix.so %command%</code></td>
+  </tr>
+  <tr>
+    <td><a href="https://store.steampowered.com/app/214770">Guacamelee! Gold Edition</a></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">broken</a></td>
+    <td>May 10, 2020</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><a href="https://store.steampowered.com/app/206190">Gunpoint</a></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">playable</a></td>
+    <td>May 10, 2020</td>
     <td></td>
   </tr>
   <tr>
@@ -115,10 +289,22 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td>hangs on exit</td>
   </tr>
   <tr>
+    <td><a href="https://store.steampowered.com/app/253390">Hot Tin Roof: The Cat That Wore A Fedora</a></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">playable</a></td>
+    <td>May 10, 2020</td>
+    <td>set launch options to <code>LD_PRELOAD=fmodfix.so %command%</code></td>
+  </tr>
+  <tr>
     <td><a href="https://store.steampowered.com/app/219150">Hotline Miami</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-461940">playable</a></td>
     <td>May 6, 2020</td>
     <td></td>
+  </tr>
+  <tr>
+    <td><a href="https://store.steampowered.com/app/274170">Hotline Miami 2: Wrong Number</a></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">meh</a></td>
+    <td>May 10, 2020</td>
+    <td>no audio</td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/321800">Icewind Dale: Enhanced Edition</a></td>
@@ -131,16 +317,52 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     </td>
   </tr>
   <tr>
+    <td><a href="https://store.steampowered.com/app/241320">Ittle Dew</a></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">broken</a></td>
+    <td>May 10, 2020</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><a href="https://store.steampowered.com/app/283270">Jagged Alliance 1: Gold Edition</a></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">playable</a></td>
+    <td>May 10, 2020</td>
+    <td></td>
+  </tr>
+  <tr>
     <td><a href="https://store.steampowered.com/app/23230">Kairo</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462647">playable</a></td>
     <td>May 11, 2020</td>
     <td>set launch options to <code>LD_PRELOAD=fmodfix.so %command%</code>; reported to crash on exit</td>
   </tr>
   <tr>
+    <td><a href="https://store.steampowered.com/app/231200">Kentucky Route Zero</a></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">playable</a></td>
+    <td>May 10, 2020</td>
+    <td>set launch options to <code>LD_PRELOAD=fmodfix.so %command%</code></td>
+  </tr>
+  <tr>
+    <td><a href="https://store.steampowered.com/app/248190">Knytt Underground</a></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">broken</a></td>
+    <td>May 10, 2020</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><a href="https://store.steampowered.com/app/207170">Legend of Grimrock</a></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">playable</a></td>
+    <td>May 10, 2020</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><a href="https://store.steampowered.com/app/48000">Limbo</a></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">playable</a></td>
+    <td>May 10, 2020</td>
+    <td></td>
+  </tr>
+  <tr>
     <td><a href="https://store.steampowered.com/app/214560">Mark of the Ninja</a></td>
-    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-461919">broken</a></td>
-    <td>May 6, 2020</td>
-    <td>freeze at loading screen</td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">playable</a></td>
+    <td>May 10, 2020</td>
+    <td>set launch options to <code>LD_PRELOAD=fmodfix.so %command%</code></td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/286690">Metro 2033 Redux</a></td>
@@ -179,6 +401,42 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td>"version GLIBCXX_3.4.21 not defined in file libstdc++.so.6"</td>
   </tr>
   <tr>
+    <td><a href="https://store.steampowered.com/app/99700">NightSky</a></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">broken</a></td>
+    <td>May 10, 2020</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><a href="https://store.steampowered.com/app/233740">Organ Trail: Director's Cut</a></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">broken</a></td>
+    <td>May 10, 2020</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><a href="https://store.steampowered.com/app/239030">Papers, Please</a></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">playable</a></td>
+    <td>May 10, 2020</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><a href="https://store.steampowered.com/app/264140">Pixel Piracy</a></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">playable</a></td>
+    <td>May 10, 2020</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><a href="https://store.steampowered.com/app/367450">Poly Bridge</a></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">broken</a></td>
+    <td>May 10, 2020</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><a href="https://store.steampowered.com/app/219680">Proteus</a></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">broken</a></td>
+    <td>May 10, 2020</td>
+    <td></td>
+  </tr>
+  <tr>
     <td><a href="https://store.steampowered.com/app/239430">Q.U.B.E: Director's Cut</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-461913">playable</a></td>
     <td>May 6, 2020</td>
@@ -191,15 +449,45 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td>Nvidia needs libnvidia-glvkspirv.so, -cbl.so, -rtcore.so; restart X11 if you see <code>Assertion `buf-&gt;memory != VK_NULL_HANDLE'</code> error</td>
   </tr>
   <tr>
+    <td><a href="https://store.steampowered.com/app/204630">Retro City Rampage DX</a></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">playable</a></td>
+    <td>May 10, 2020</td>
+    <td></td>
+  </tr>
+  <tr>
     <td><a href="https://store.steampowered.com/app/300380">Road Redemption</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-461940">meh</a></td>
     <td>May 6, 2020</td>
     <td>unstable</td>
   </tr>
   <tr>
+    <td><a href="https://store.steampowered.com/app/107800">Rochard</a></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">broken</a></td>
+    <td>May 10, 2020</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><a href="https://store.steampowered.com/app/241600">Rogue Legacy</a></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">broken</a></td>
+    <td>May 10, 2020</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><a href="https://store.steampowered.com/app/253790">Rymdkapsel</a></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">playable</a></td>
+    <td>May 10, 2020</td>
+    <td></td>
+  </tr>
+  <tr>
     <td><a href="https://store.steampowered.com/app/9480">Saints Row 2</a></td>
     <td>broken</td>
     <td>May 6, 2020</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><a href="https://store.steampowered.com/app/268870">Satellite Reign</a></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">broken</a></td>
+    <td>May 10, 2020</td>
     <td></td>
   </tr>
   <tr>
@@ -209,15 +497,69 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td>Nvidia needs libnvidia-glvkspirv.so; inconsistent performance</td>
   </tr>
   <tr>
+    <td><a href="https://store.steampowered.com/app/335120">Serpent in the Staglands</a></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">broken</a></td>
+    <td>May 10, 2020</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><a href="https://store.steampowered.com/app/294440">Shadowgate</a></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">playable</a></td>
+    <td>May 10, 2020</td>
+    <td>set launch options to <code>LD_PRELOAD=fmodfix.so %command%</code></td>
+  </tr>
+  <tr>
     <td><a href="https://store.steampowered.com/app/234650">Shadowrun Returns</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-461919">broken</a></td>
     <td>May 6, 2020</td>
     <td></td>
   </tr>
   <tr>
+    <td><a href="https://store.steampowered.com/app/107200">Space Pirates and Zombies</a></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462640">playable</a></td>
+    <td>May 11, 2020</td>
+    <td></td>
+  </tr>
+  <tr>
     <td><a href="https://store.steampowered.com/app/212070">Star Conflict</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-461228">playable</a></td>
     <td>May&nbsp;1, 2020</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><a href="https://store.steampowered.com/app/380150">Stasis</a></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">broken</a></td>
+    <td>May 10, 2020</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><a href="https://store.steampowered.com/app/209190">Stealth Bastard Deluxe</a></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">broken</a></td>
+    <td>May 10, 2020</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><a href="https://store.steampowered.com/app/252410">SteamWorld Dig</a></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">playable</a></td>
+    <td>May 10, 2020</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><a href="https://store.steampowered.com/app/40800">Super Meat Boy</a></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">broken</a></td>
+    <td>May 10, 2020</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><a href="https://store.steampowered.com/app/231160">The Swapper</a></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">broken</a></td>
+    <td>May 10, 2020</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><a href="https://store.steampowered.com/app/105600">Terraria</a></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">broken</a></td>
+    <td>May 10, 2020</td>
     <td></td>
   </tr>
   <tr>
@@ -229,6 +571,30 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
       <code>sudo mount_nullfs /usr/home /compat/linux/usr/home</code>,<br/>
       set launch options to <code>DBUS_SESSION_BUS_ADDRESS=nope HOME=/usr/home/${USER} LD_PRELOAD=fmodfix.so %command%</code>
     </td>
+  </tr>
+  <tr>
+    <td><a href="https://store.steampowered.com/app/391540">Undertale</a></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">broken</a></td>
+    <td>May 10, 2020</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><a href="https://store.steampowered.com/app/211180">Unmechanical</a></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">playable</a></td>
+    <td>May 10, 2020</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><a href="https://store.steampowered.com/app/227200">Waking Mars</a></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">playable</a></td>
+    <td>May 10, 2020</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><a href="https://store.steampowered.com/app/259130">Wasteland 1 - The Original Classic</a></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">playable</a></td>
+    <td>May 10, 2020</td>
+    <td></td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/268500">XCOM 2</a></td>
