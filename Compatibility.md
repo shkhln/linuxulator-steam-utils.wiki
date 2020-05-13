@@ -353,6 +353,18 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td></td>
   </tr>
   <tr>
+    <td><a href="https://store.steampowered.com/app/231910">Leisure Suit Larry: Reloaded</a></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">playable</a></td>
+    <td>May 10, 2020</td>
+    <td>set launch options to <code>LD_PRELOAD=fmodfix.so %command%</code></td>
+  </tr>
+  <tr>
+    <td><a href="https://store.steampowered.com/app/261530">Lifeless Planet Premier Edition</a></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">broken</a></td>
+    <td>May 10, 2020</td>
+    <td></td>
+  </tr>
+  <tr>
     <td><a href="https://store.steampowered.com/app/48000">Limbo</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">playable</a></td>
     <td>May 10, 2020</td>
@@ -405,6 +417,12 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">broken</a></td>
     <td>May 10, 2020</td>
     <td></td>
+  </tr>
+  <tr>
+    <td><a href="https://store.steampowered.com/app/299780">Noir Syndrome</a></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">broken</a></td>
+    <td>May 10, 2020</td>
+    <td>"line 8: exec: java: not found"</td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/233740">Organ Trail: Director's Cut</a></td>
