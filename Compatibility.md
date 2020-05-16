@@ -27,6 +27,12 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td></td>
   </tr>
   <tr>
+    <td><a href="https://store.steampowered.com/app/214490">Alien: Isolation</a></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462929">playable</a></td>
+    <td>May 12, 2020</td>
+    <td></td>
+  </tr>
+  <tr>
     <td><a href="https://store.steampowered.com/app/57300">Amnesia: The Dark Descent</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">playable</a></td>
     <td>May 10, 2020</td>
@@ -112,6 +118,12 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td><a href="https://store.steampowered.com/app/204240">The Bridge</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">playable</a></td>
     <td>May 10, 2020</td>
+    <td>set launch options to <code>LD_PRELOAD=${LD_PRELOAD}:fmodfix.so %command%</code></td>
+  </tr>
+  <tr>
+    <td><a href="https://store.steampowered.com/app/232790">Broken Age</a></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-463398">playable</a></td>
+    <td>May 16, 2020</td>
     <td>set launch options to <code>LD_PRELOAD=${LD_PRELOAD}:fmodfix.so %command%</code></td>
   </tr>
   <tr>
