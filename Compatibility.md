@@ -18,7 +18,7 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td><a href="https://store.steampowered.com/app/234940">The 39 Steps</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">playable</a></td>
     <td>May 10, 2020</td>
-    <td>set launch options to <code>LD_PRELOAD=fmodfix.so %command%</code></td>
+    <td>set launch options to <code>LD_PRELOAD=${LD_PRELOAD}:fmodfix.so %command%</code></td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/474030">The Abbey of Crime Extensum</a></td>
@@ -112,7 +112,7 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td><a href="https://store.steampowered.com/app/204240">The Bridge</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">playable</a></td>
     <td>May 10, 2020</td>
-    <td>set launch options to <code>LD_PRELOAD=fmodfix.so %command%</code></td>
+    <td>set launch options to <code>LD_PRELOAD=${LD_PRELOAD}:fmodfix.so %command%</code></td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/95300">Capsized</a></td>
@@ -154,7 +154,7 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td><a href="https://store.steampowered.com/app/247080">Crypt of the NecroDancer</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">playable</a></td>
     <td>May 10, 2020</td>
-    <td>set launch options to <code>LD_PRELOAD=fmodfix.so %command%</code></td>
+    <td>set launch options to <code>LD_PRELOAD=${LD_PRELOAD}:fmodfix.so %command%</code></td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/262060">Darkest Dungeon</a></td>
@@ -166,7 +166,7 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td><a href="https://store.steampowered.com/app/328940">The Deer God</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">playable</a></td>
     <td>May 10, 2020</td>
-    <td>set launch options to <code>LD_PRELOAD=fmodfix.so %command%</code></td>
+    <td>set launch options to <code>LD_PRELOAD=${LD_PRELOAD}:fmodfix.so %command%</code></td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/214340">Deponia</a></td>
@@ -208,7 +208,7 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td><a href="https://store.steampowered.com/app/400110">Else Heart.Break()</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">playable</a></td>
     <td>May 10, 2020</td>
-    <td>set launch options to <code>LD_PRELOAD=fmodfix.so %command%</code></td>
+    <td>set launch options to <code>LD_PRELOAD=${LD_PRELOAD}:fmodfix.so %command%</code></td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/298630">The Escapists</a></td>
@@ -262,7 +262,7 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td><a href="https://store.steampowered.com/app/323320">Grow Home</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">playable</a></td>
     <td>May 10, 2020</td>
-    <td>set launch options to <code>LD_PRELOAD=fmodfix.so %command%</code></td>
+    <td>set launch options to <code>LD_PRELOAD=${LD_PRELOAD}:fmodfix.so %command%</code></td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/214770">Guacamelee! Gold Edition</a></td>
@@ -292,7 +292,7 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td><a href="https://store.steampowered.com/app/253390">Hot Tin Roof: The Cat That Wore A Fedora</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">playable</a></td>
     <td>May 10, 2020</td>
-    <td>set launch options to <code>LD_PRELOAD=fmodfix.so %command%</code></td>
+    <td>set launch options to <code>LD_PRELOAD=${LD_PRELOAD}:fmodfix.so %command%</code></td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/219150">Hotline Miami</a></td>
@@ -332,13 +332,13 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td><a href="https://store.steampowered.com/app/23230">Kairo</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462647">playable</a></td>
     <td>May 11, 2020</td>
-    <td>set launch options to <code>LD_PRELOAD=fmodfix.so %command%</code>; reported to crash on exit</td>
+    <td>set launch options to <code>LD_PRELOAD=${LD_PRELOAD}:fmodfix.so %command%</code>; reported to crash on exit</td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/231200">Kentucky Route Zero</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">playable</a></td>
     <td>May 10, 2020</td>
-    <td>set launch options to <code>LD_PRELOAD=fmodfix.so %command%</code></td>
+    <td>set launch options to <code>LD_PRELOAD=${LD_PRELOAD}:fmodfix.so %command%</code></td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/248190">Knytt Underground</a></td>
@@ -356,7 +356,7 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td><a href="https://store.steampowered.com/app/231910">Leisure Suit Larry: Reloaded</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">playable</a></td>
     <td>May 10, 2020</td>
-    <td>set launch options to <code>LD_PRELOAD=fmodfix.so %command%</code></td>
+    <td>set launch options to <code>LD_PRELOAD=${LD_PRELOAD}:fmodfix.so %command%</code></td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/261530">Lifeless Planet Premier Edition</a></td>
@@ -374,7 +374,7 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td><a href="https://store.steampowered.com/app/214560">Mark of the Ninja</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">playable</a></td>
     <td>May 10, 2020</td>
-    <td>set launch options to <code>LD_PRELOAD=fmodfix.so %command%</code></td>
+    <td>set launch options to <code>LD_PRELOAD=${LD_PRELOAD}:fmodfix.so %command%</code></td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/286690">Metro 2033 Redux</a></td>
@@ -524,7 +524,7 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td><a href="https://store.steampowered.com/app/294440">Shadowgate</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">playable</a></td>
     <td>May 10, 2020</td>
-    <td>set launch options to <code>LD_PRELOAD=fmodfix.so %command%</code></td>
+    <td>set launch options to <code>LD_PRELOAD=${LD_PRELOAD}:fmodfix.so %command%</code></td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/234650">Shadowrun Returns</a></td>
@@ -587,7 +587,7 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td>
       <code>sudo mkdir /compat/linux/usr/home</code>,<br/>
       <code>sudo mount_nullfs /usr/home /compat/linux/usr/home</code>,<br/>
-      set launch options to <code>DBUS_SESSION_BUS_ADDRESS=nope HOME=/usr/home/${USER} LD_PRELOAD=fmodfix.so %command%</code>
+      set launch options to <code>DBUS_SESSION_BUS_ADDRESS=nope HOME=/usr/home/${USER} LD_PRELOAD=${LD_PRELOAD}:fmodfix.so %command%</code>
     </td>
   </tr>
   <tr>
@@ -618,6 +618,6 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td><a href="https://store.steampowered.com/app/268500">XCOM 2</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-449904">playable</a></td>
     <td>Jan&nbsp;14, 2020</td>
-    <td>set launch options to <code>LD_PRELOAD=webfix.so %command% --no-sandbox</code></td>
+    <td>set launch options to <code>LD_PRELOAD=${LD_PRELOAD}:webfix.so %command% --no-sandbox</code></td>
   </tr>
 </table>
