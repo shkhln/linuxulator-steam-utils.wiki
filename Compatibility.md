@@ -211,6 +211,12 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td></td>
   </tr>
   <tr>
+    <td><a href="https://store.steampowered.com/app/239140">Dying Light</a></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-463467">playable</a></td>
+    <td>May 16, 2020</td>
+    <td>set launch options to <code>LD_PRELOAD=${LD_PRELOAD}:fmodfix.so %command%</code></td>
+  </tr>
+  <tr>
     <td><a href="https://store.steampowered.com/app/38740">EDGE</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-461940">broken</a></td>
     <td>May 6, 2020</td>
