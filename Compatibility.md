@@ -170,7 +170,7 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/262060">Darkest Dungeon</a></td>
-    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462599">playble</a></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462599">playable</a></td>
     <td>May 11, 2020</td>
     <td></td>
   </tr>
@@ -587,6 +587,12 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td></td>
   </tr>
   <tr>
+    <td><a href="https://store.steampowered.com/app/444000">Super Night Riders</a></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-465957">playable</a></td>
+    <td>Jun 10, 2020</td>
+    <td>set launch options to <code>LD_PRELOAD=${LD_PRELOAD}:fmodfix.so %command%</code></td>
+  </tr>
+  <tr>
     <td><a href="https://store.steampowered.com/app/231160">The Swapper</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">broken</a></td>
     <td>May 10, 2020</td>
@@ -600,7 +606,7 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/200710">Torchlight 2</a></td>
-    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462599">playble</a></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462599">playable</a></td>
     <td>May 11, 2020</td>
     <td>
       <code>sudo mkdir /compat/linux/usr/home</code>,<br/>
