@@ -193,6 +193,12 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td>"version GLIBCXX_3.4.21 not defined in file libstdc++.so.6"</td>
   </tr>
   <tr>
+    <td><a href="https://store.steampowered.com/app/337000">Deus Ex: Mankind Divided</a></td>
+    <td>broken</td>
+    <td>Jun 13, 2020</td>
+    <td>set launch options to <code>LD_PRELOAD=${LD_PRELOAD}:webfix.so %command% --no-sandbox</code>; unstable</td>
+  </tr>
+  <tr>
     <td><a href="https://store.steampowered.com/app/274350">Dropsy</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">broken</a></td>
     <td>May 10, 2020</td>
