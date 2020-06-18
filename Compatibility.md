@@ -21,6 +21,12 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td>set launch options to <code>LD_PRELOAD=${LD_PRELOAD}:fmodfix.so %command%</code></td>
   </tr>
   <tr>
+    <td><a href="https://store.steampowered.com/app/407530">ARK: Survival Of The Fittest</a></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-466574">playable</a></td>
+    <td>Jun 18, 2020</td>
+    <td></td>
+  </tr>
+  <tr>
     <td><a href="https://store.steampowered.com/app/474030">The Abbey of Crime Extensum</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-461915">playable</a></td>
     <td>May 6, 2020</td>
@@ -465,6 +471,12 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">playable</a></td>
     <td>May 10, 2020</td>
     <td></td>
+  </tr>
+  <tr>
+    <td><a href="https://store.steampowered.com/app/723790">The Pirate: Plague of the Dead</a></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-466574">playable</a></td>
+    <td>Jun 18, 2020</td>
+    <td>set launch options to <code>LD_PRELOAD=${LD_PRELOAD}:fmodfix.so %command%</code></td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/264140">Pixel Piracy</a></td>
