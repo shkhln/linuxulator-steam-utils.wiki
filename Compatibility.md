@@ -353,6 +353,12 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     </td>
   </tr>
   <tr>
+    <td><a href="https://store.steampowered.com/app/1046030">Islanders</a></td>
+    <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/17">broken</a></td>
+    <td>Jun 28, 2020</td>
+    <td>hangs</td>
+  </tr>
+  <tr>
     <td><a href="https://store.steampowered.com/app/241320">Ittle Dew</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">broken</a></td>
     <td>May 10, 2020</td>
@@ -375,6 +381,12 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">playable</a></td>
     <td>May 10, 2020</td>
     <td>set launch options to <code>LD_PRELOAD=${LD_PRELOAD}:fmodfix.so %command%</code></td>
+  </tr>
+  <tr>
+    <td><a href="https://store.steampowered.com/app/220200">Kerbal Space Program</a></td>
+    <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/14">broken</a></td>
+    <td>Jun 28, 2020</td>
+    <td></td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/248190">Knytt Underground</a></td>
@@ -476,6 +488,12 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td><a href="https://store.steampowered.com/app/239030">Papers, Please</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">playable</a></td>
     <td>May 10, 2020</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><a href="https://store.steampowered.com/app/528250">Patchwork</a></td>
+    <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/13">playable</a></td>
+    <td>Jun 28, 2020</td>
     <td></td>
   </tr>
   <tr>
@@ -581,6 +599,12 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td></td>
   </tr>
   <tr>
+    <td><a href="https://store.steampowered.com/app/235620">Small World</a></td>
+    <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/12#issue-647003386">broken</a></td>
+    <td>Jun 28, 2020</td>
+    <td>menu shows up, no video tutorial, crashes when trying to start a new game</td>
+  </tr>
+  <tr>
     <td><a href="https://store.steampowered.com/app/107200">Space Pirates and Zombies</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462640">playable</a></td>
     <td>May 11, 2020</td>
@@ -621,6 +645,12 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-465957">playable</a></td>
     <td>Jun 10, 2020</td>
     <td>set launch options to <code>LD_PRELOAD=${LD_PRELOAD}:fmodfix.so %command%</code></td>
+  </tr>
+  <tr>
+    <td><a href="https://store.steampowered.com/app/464920">Surviving Mars</a></td>
+    <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/11">playable</a></td>
+    <td>Jun 28, 2020</td>
+    <td></td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/231160">The Swapper</a></td>
