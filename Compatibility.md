@@ -319,6 +319,12 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td>hangs on exit</td>
   </tr>
   <tr>
+    <td><a href="https://store.steampowered.com/app/290930">Half-Life 2: Update</a></td>
+    <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/10#issue-646984997">playable</a></td>
+    <td>Jun 28, 2020</td>
+    <td>hangs on exit</td>
+  </tr>
+  <tr>
     <td><a href="https://store.steampowered.com/app/253390">Hot Tin Roof: The Cat That Wore A Fedora</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">playable</a></td>
     <td>May 10, 2020</td>
