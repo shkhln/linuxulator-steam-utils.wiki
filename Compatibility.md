@@ -533,6 +533,12 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td>Nvidia needs libnvidia-glvkspirv.so, -cbl.so, -rtcore.so; restart X11 if you see <code>Assertion `buf-&gt;memory != VK_NULL_HANDLE'</code> error</td>
   </tr>
   <tr>
+    <td><a href="https://store.steampowered.com/app/636480">Ravenfield</a></td>
+    <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/19">meh</a></td>
+    <td>Jun 29, 2020</td>
+    <td>set launch options to <code>LD_PRELOAD=${LD_PRELOAD}:fmodfix.so %command%</code>; eventually hangs</td>
+  </tr>
+  <tr>
     <td><a href="https://store.steampowered.com/app/204630">Retro City Rampage DX</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">playable</a></td>
     <td>May 10, 2020</td>
