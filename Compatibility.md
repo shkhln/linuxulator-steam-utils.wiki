@@ -515,6 +515,12 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td></td>
   </tr>
   <tr>
+    <td><a href="https://store.steampowered.com/app/620">Portal 2</a></td>
+    <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/16#issuecomment-651696115">playable</a></td>
+    <td>Jun 30, 2020</td>
+    <td>delete <code>Portal 2/bin/libSDL2-2.0.so.0</code>; disable overlay if quitting game crashes Steam</td>
+  </tr>
+  <tr>
     <td><a href="https://store.steampowered.com/app/219680">Proteus</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">broken</a></td>
     <td>May 10, 2020</td>
