@@ -319,6 +319,12 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td>hangs on exit</td>
   </tr>
   <tr>
+    <td><a href="https://store.steampowered.com/app/320">Half-Life 2: Deathmatch</a></td>
+    <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/30">playable</a></td>
+    <td>Jun 30, 2020</td>
+    <td>somebody needs to actually test multiplayer</td>
+  </tr>
+  <tr>
     <td><a href="https://store.steampowered.com/app/380">Half-Life 2: Episode One</a></td>
     <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/29">playable</a></td>
     <td>Jun 30, 2020</td>
@@ -341,6 +347,12 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/10#issue-646984997">playable</a></td>
     <td>Jun 28, 2020</td>
     <td>hangs on exit</td>
+  </tr>
+  <tr>
+    <td><a href="https://store.steampowered.com/app/360">Half-Life Deathmatch: Source</a></td>
+    <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/26">meh</a></td>
+    <td>Jun 30, 2020</td>
+    <td>multiplayer crashes (VAC?)</td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/130">Half-Life: Blue Shift</a></td>
