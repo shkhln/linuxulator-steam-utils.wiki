@@ -16,7 +16,15 @@ Note that SDL's evdev backend relies on udev for device discovery, which obvious
 
 ### Proton
 
-???
+#### Linux Proton
+
+Needs a Linux python3 executable: https://gist.github.com/shkhln/b5f9daf67d0a8a9b7d068d795eff68ad. Notably missing 32-bit support: [247327](https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=247327).
+
+#### Native Proton
+
+It's also possible to compile the Valve's Wine fork natively. Running Proton with it requires steamclient.so, which is a closed source binary distributed with the Linux Steam client. We _can_ load steamclient.so with a [glibc ABI shim](https://github.com/shkhln/nvshim), however some Steam functionality, such as futex-based IPC, is a bit too impractical to support that way.
+
+Implementing a sane WoW64 Wine building process is necessary to add this to the Ports. See https://reviews.freebsd.org/D16830 for a rough idea.
 
 ### Valve Anti-Cheat
 
