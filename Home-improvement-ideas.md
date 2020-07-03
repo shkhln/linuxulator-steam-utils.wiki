@@ -40,6 +40,6 @@ As observed with Counter-Strike GO, when the Steam client starts scanning the ga
 102054: SIGNAL 11 (SIGSEGV) code=SEGV_MAPERR trapno=12 addr=0x0
 ```
 
-To reproduce: use GOTV to observe matches as a spectator, wait ~20 minutes.
+To reproduce: use GOTV to watch matches as a spectator, wait ~20 minutes.
 
 Other relevant bugs (fixed on CURRENT): [240992](https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=240992), [243155](https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=243155).
