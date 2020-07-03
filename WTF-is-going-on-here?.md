@@ -1,0 +1,37 @@
+## Write-and-forget to-do list
+
+(Would be nice for somebody else to work on this. Unlikely to be done otherwise.)
+
+### Controller support
+
+For evdev _multimedia/webcamd_ needs a small adjustment patch to 32-bit compat (how small exactly should it be?), _sysutils/iichid_ needs a full 32-bit compat implementation; for direct USB access, as required for Steam Controller and, presumably, DualShock, _devel/linux_libusb_ should be fixed to include both 32-bit and 64-bit libraries.
+
+Note that SDL's evdev backend relies on udev for device discovery, which obviously doesn't work under Linuxulator, thus setting the SDL_JOYSTICK_DEVICE environment variable is necessary.
+
+### Misc game issues
+
+1. Need to extract the Counter-Strike GO startup [fix](https://github.com/shkhln/linuxulator-steam-utils/blob/89b379600511546fe971a1693f1cd104b57e5a34/src/steamfix.c#L262-L300) into a standalone test case.
+1. Running Borderlands 2 (32-bit, Unreal 3) / Portal 2 (32-bit, Source) with Steam overlay crashes the Steam client on game exit.
+1. Some old HL and HL2-based games hang on exit. Low impact.
+
+### Proton
+
+???
+
+### Valve Anti-Cheat
+
+As observed with Counter-Strike GO, when the Steam client starts scanning the game process memory that doesn't end well for it:
+
+```
+102054: linux_open("/proc/59273/maps",0x0,0666)     = 107 (0x6b)
+102054: linux_open("/proc/59273/mem",0x8000,04441643610) = 108 (0x6c)
+102054: linux_fstat64(0x6b,0x41600a10)         = 0 (0x0)
+102054: linux_mmap2(0x0,0x1000,0x3,0x22,0xffffffff,0x0) = 604811264 (0x240cb000)
+102054: read(107,"00400000-00401000 r-xp 00003000 "...,4096) = 4096 (0x1000)
+102054: linux_pread(0x6c,0x2488a3a0,0x4000,0x400000) ERR#-14 'Bad address'
+102054: SIGNAL 11 (SIGSEGV) code=SEGV_MAPERR trapno=12 addr=0x0
+```
+
+To reproduce: use GOTV to observe matches as a spectator, wait ~20 minutes.
+
+Other relevant bugs (fixed on CURRENT): [240992](https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=240992), [243155](https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=243155).
