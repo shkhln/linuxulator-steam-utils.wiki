@@ -1,4 +1,4 @@
-## Write-and-forget to-do list
+## Not quite to-do list
 
 (Would be nice for somebody else to work on this. Unlikely to be done otherwise.)
 
