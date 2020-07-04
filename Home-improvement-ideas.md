@@ -24,7 +24,7 @@ Needs a Linux python3 executable: https://gist.github.com/shkhln/b5f9daf67d0a8a9
 
 It's also possible to compile the Valve's Wine fork natively. Running Proton with it requires steamclient.so, which is a closed source binary distributed with the Linux Steam client. We _can_ load steamclient.so with a [glibc ABI shim](https://github.com/shkhln/nvshim), however some Steam functionality, such as futex-based IPC, is a bit too impractical to support that way.
 
-Implementing a sane WoW64 Wine building process is necessary to add this to the Ports. See https://reviews.freebsd.org/D16830 for a rough idea.
+Implementing a _sane_ WoW64 Wine building process is necessary to add this to the Ports. See https://reviews.freebsd.org/D16830 for a rough idea.
 
 ### Valve Anti-Cheat
 
