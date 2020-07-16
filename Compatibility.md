@@ -196,7 +196,7 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td><a href="https://store.steampowered.com/app/214340">Deponia</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">broken</a></td>
     <td>May 10, 2020</td>
-    <td>"configtool needs a working Qt5 environment."</td>
+    <td>should work on CURRENT</td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/260730">Desperados: Wanted Dead or Alive</a></td>
