@@ -4,13 +4,13 @@
 
 ### Controller support
 
-For evdev <s>_multimedia/webcamd_ needs a small adjustment [patch](https://gist.github.com/shkhln/12e11fb2980196a42d88ad032051c29b) to 32-bit compat (how small exactly should it be?)</s>, _sysutils/iichid_ needs a 32-bit compat implementation; for direct USB access, as required for Steam Controller and, presumably, DualShock, _devel/linux_libusb_ should be fixed to include both 32-bit and 64-bit libraries.
+For evdev <s>_multimedia/webcamd_ needs a small adjustment [patch](https://gist.github.com/shkhln/12e11fb2980196a42d88ad032051c29b) to 32-bit compat (how small exactly should it be?)</s>, <s>_sysutils/iichid_ needs a 32-bit compat implementation</s>; for direct USB access, as required for Steam Controller and, presumably, DualShock, _devel/linux_libusb_ should be fixed to include both 32-bit and 64-bit libraries.
 
 Note that SDL's evdev backend relies on udev for device discovery, which obviously doesn't work under Linuxulator, thus setting the SDL_JOYSTICK_DEVICE environment variable is necessary.
 
 ### Misc game issues
 
-1. Need to extract the Counter-Strike GO startup [fix](https://github.com/shkhln/linuxulator-steam-utils/blob/89b379600511546fe971a1693f1cd104b57e5a34/src/steamfix.c#L262-L300) into a standalone test case.
+1. <s>Need to extract the Counter-Strike GO startup [fix](https://github.com/shkhln/linuxulator-steam-utils/blob/89b379600511546fe971a1693f1cd104b57e5a34/src/steamfix.c#L262-L300) into a standalone test case</s>.
 1. Running Borderlands 2 (32-bit, Unreal 3) / Portal 2 (32-bit, Source) with Steam overlay crashes the Steam client on game exit. Probably worth an investigation.
 1. Some old HL and HL2-based games hang on exit. Low impact.
 
