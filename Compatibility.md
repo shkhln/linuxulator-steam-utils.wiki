@@ -277,6 +277,12 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td></td>
   </tr>
   <tr>
+    <td><a href="https://store.steampowered.com/app/390560">Fantasy Strike</a></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-470604">playable</a></td>
+    <td>Jul 23, 2020</td>
+    <td>set launch options to <code>LD_PRELOAD=${LD_PRELOAD}:fmodfix.so %command%</code></td>
+  </tr>
+  <tr>
     <td><a href="https://store.steampowered.com/app/98200">Frozen Synapse</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">meh</a></td>
     <td>May 10, 2020</td>
