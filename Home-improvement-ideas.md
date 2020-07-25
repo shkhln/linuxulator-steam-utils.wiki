@@ -42,4 +42,4 @@ As observed with Counter-Strike GO, when the Steam client starts scanning the ga
 
 To reproduce: use GOTV to watch matches as a spectator, wait ~20 minutes.
 
-Relevant bugs: [240992](https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=240992) (fixed on CURRENT), [243155](https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=243155) (fixed on CURRENT), [248216](https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=248216), [248223](https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=248223).
+Relevant bugs: [240992](https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=240992) (fixed), [243155](https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=243155) (fixed), [248216](https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=248216), [248223](https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=248223).
