@@ -594,7 +594,7 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td><a href="https://store.steampowered.com/app/1089130">Quake 2 RTX</a></td>
     <td>playable</td>
     <td>-</td>
-    <td>Nvidia needs libnvidia-glvkspirv.so, -cbl.so, -rtcore.so; restart X11 if you see <code>Assertion `buf-&gt;memory != VK_NULL_HANDLE'</code> error</td>
+    <td>restart X11 if you see <code>Assertion `buf-&gt;memory != VK_NULL_HANDLE'</code> error</td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/636480">Ravenfield</a></td>
@@ -648,7 +648,7 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td><a href="https://store.steampowered.com/app/564310">Serious Sam Fusion 2017 (beta)</a></td>
     <td>playable</td>
     <td>May 6, 2020</td>
-    <td>Nvidia needs libnvidia-glvkspirv.so; inconsistent performance</td>
+    <td>inconsistent performance</td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/335120">Serpent in the Staglands</a></td>
