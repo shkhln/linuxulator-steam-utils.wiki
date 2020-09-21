@@ -66,11 +66,7 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td><a href="https://store.steampowered.com/app/257350">Baldur's Gate 2: Enhanced Edition</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462493">playable</a></td>
     <td>May 10, 2020</td>
-    <td>
-      <code>sudo mkdir /compat/linux/usr/home</code>,<br/>
-      <code>sudo mount_nullfs /usr/home /compat/linux/usr/home</code>,<br/>
-      set launch options to <code>HOME=/usr/home/${USER} %command%</code>
-    </td>
+    <td>set launch options to <code>LD_PRELOAD=${LD_PRELOAD}:pathfix.so %command%</code></td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/41900">The Bard's Tale</a></td>
@@ -406,11 +402,7 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td><a href="https://store.steampowered.com/app/321800">Icewind Dale: Enhanced Edition</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462493">playable</a></td>
     <td>May 10, 2020</td>
-    <td>
-      <code>sudo mkdir /compat/linux/usr/home</code>,<br/>
-      <code>sudo mount_nullfs /usr/home /compat/linux/usr/home</code>,<br/>
-      set launch options to <code>HOME=/usr/home/${USER} %command%</code>
-    </td>
+    <td>set launch options to <code>LD_PRELOAD=${LD_PRELOAD}:pathfix.so %command%</code></td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/1046030">Islanders</a></td>
@@ -758,11 +750,7 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td><a href="https://store.steampowered.com/app/200710">Torchlight 2</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462599">playable</a></td>
     <td>May 11, 2020</td>
-    <td>
-      <code>sudo mkdir /compat/linux/usr/home</code>,<br/>
-      <code>sudo mount_nullfs /usr/home /compat/linux/usr/home</code>,<br/>
-      set launch options to <code>DBUS_SESSION_BUS_ADDRESS=nope HOME=/usr/home/${USER} LD_PRELOAD=${LD_PRELOAD}:fmodfix.so %command%</code>
-    </td>
+    <td>set launch options to <code>DBUS_SESSION_BUS_ADDRESS=nope LD_PRELOAD=${LD_PRELOAD}:fmodfix.so:pathfix.so %command%</code></td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/391540">Undertale</a></td>
