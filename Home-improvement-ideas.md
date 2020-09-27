@@ -4,7 +4,7 @@
 
 ### Controller support
 
-For evdev <s>_multimedia/webcamd_ needs a small adjustment [patch](https://gist.github.com/shkhln/12e11fb2980196a42d88ad032051c29b) to 32-bit compat (how small exactly should it be?)</s>, <s>_sysutils/iichid_ needs a 32-bit compat implementation</s>; <s>for direct USB access, as required for Steam Controller and, presumably, DualShock, _devel/linux_libusb_ should be fixed to include both 32-bit and 64-bit libraries.</s>
+For evdev <s>_multimedia/webcamd_ needs a small adjustment [patch](https://gist.github.com/shkhln/12e11fb2980196a42d88ad032051c29b) to 32-bit compat (how small exactly should it be?)</s>, <s>_sysutils/iichid_ needs a 32-bit compat implementation</s>; for direct USB access, as required for Steam Controller and, presumably, DualShock, <s>_devel/linux_libusb_ should be fixed to include both 32-bit and 64-bit libraries.</s>
 
 Note that SDL's evdev backend relies on udev for device discovery, which obviously doesn't work under Linuxulator, thus setting the SDL_JOYSTICK_DEVICE environment variable is necessary.
 
