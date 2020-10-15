@@ -154,8 +154,8 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/255710">Cities: Skylines</a></td>
-    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462379">broken</a></td>
-    <td>May 9, 2020</td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-481080">playable</a></td>
+    <td>Oct 13, 2020</td>
     <td></td>
   </tr>
   <tr>
@@ -595,6 +595,12 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td>playable</td>
     <td>-</td>
     <td>restart X11 if you see <code>Assertion `buf-&gt;memory != VK_NULL_HANDLE'</code> error</td>
+  </tr>
+  <tr>
+    <td><a href="https://store.steampowered.com/app/253030">Race The Sun</a></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-481080">playable</a></td>
+    <td>Oct 13, 2020</td>
+    <td></td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/636480">Ravenfield</a></td>
