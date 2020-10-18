@@ -1,0 +1,360 @@
+<compat>
+  <header>
+    A non-exhaustive list of games tested on FreeBSD with Linux emulation:
+  </header>
+  <reports>
+    <report date="-">
+      <entry appid="730"     state="meh"      title="Counter-Strike: Global&nbsp;Offensive">
+        broken VAC, so only bot matches actually work
+      </entry>
+      <entry appid="70"      state="playable" title="Half-Life">hangs on exit</entry>
+      <entry appid="220"     state="playable" title="Half-Life 2">hangs on exit</entry>
+      <entry appid="1089130" state="playable" title="Quake 2 RTX">
+        restart X11 if you see <code>Assertion `buf->memory != VK_NULL_HANDLE'</code> error
+      </entry>
+    </report>
+
+    <report date="May 6, 2020">
+      <entry appid="49520"  state="playable" title="Borderlands 2">
+        inconsistent performance
+      </entry>
+      <entry appid="203770" state="broken"   title="Crusader Kings&nbsp;2">
+        "version GLIBCXX_3.4.21 not defined in file libstdc++.so.6"
+      </entry>
+      <entry appid="9480"   state="broken"   title="Saints Row 2">
+        32-bit, <a href="https://en.wikipedia.org/wiki/Virtual_Programming_(company)">eON</a>; movl %fs:0x18, %edx -> SIGNAL 11 (SIGSEGV) code=SEGV_MAPERR trapno=12 addr=0x18
+      </entry>
+      <entry appid="564310" state="playable" title="Serious Sam Fusion 2017 (beta)">
+        inconsistent performance
+      </entry>
+    </report>
+
+    <report date="May 7, 2020">
+      <entry appid="286690" state="broken" title="Metro 2033 Redux">
+        <a href="https://github.com/freebsd/freebsd/blob/ed66bb4aaa1a8deb8e05ee526791cbeb36af21fa/sys/kern/imgact_elf.c#L1085-L1090">"Program headers not in the first page"</a>,
+        FreeBSD pretends it's a native executable
+      </entry>
+      <entry appid="287390" state="broken" title="Metro Last Light Redux">
+        <a href="https://github.com/freebsd/freebsd/blob/ed66bb4aaa1a8deb8e05ee526791cbeb36af21fa/sys/kern/imgact_elf.c#L1085-L1090">"Program headers not in the first page"</a>,
+        FreeBSD pretends it's a native executable
+      </entry>
+    </report>
+
+    <report date="Jun 13, 2020">
+      <entry appid="337000" state="broken" title="Deus Ex: Mankind Divided">
+        set launch options to <code>LD_PRELOAD=${LD_PRELOAD}:pathfix.so:webfix.so %command% --no-sandbox</code>;
+        unstable, seems to crash right after FUTEX_LOCK_PI_PRIVATE
+      </entry>
+    </report>
+
+    <report date="Jul 16, 2020">
+      <entry appid="8870" state="broken" title="BioShock Infinite">
+        32-bit, <a href="https://en.wikipedia.org/wiki/Virtual_Programming_(company)">eON</a>; movl %fs:0x18, %edx -> SIGNAL 11 (SIGSEGV) code=SEGV_MAPERR trapno=12 addr=0x18
+      </entry>
+    </report>
+
+    <!-- dch@ -->
+    <report source="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-449904" date="Jan&nbsp;14, 2020">
+      <entry appid="268500" state="playable" title="XCOM 2">
+        set launch options to <code>LD_PRELOAD=${LD_PRELOAD}:webfix.so %command% --no-sandbox</code>
+      </entry>
+    </report>
+
+    <!-- shuryanc -->
+    <report source="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-461228" date="May&nbsp;1, 2020">
+      <entry appid="212070" state="playable" title="Star Conflict"/>
+    </report>
+
+    <!-- Menelkir -->
+    <report source="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-461913" date="May 6, 2020">
+      <entry appid="239430" state="playable" title="Q.U.B.E: Director's Cut">
+        reported to mess up Steam UI (<a href="https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=240989">futexes</a>?)
+      </entry>
+    </report>
+
+    <!-- Menelkir -->
+    <report source="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-461915" date="May 6, 2020">
+      <entry appid="474030" state="playable" title="The Abbey of Crime Extensum"/>
+    </report>
+
+    <!-- Menelkir -->
+    <report source="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-461919" date="May 6, 2020">
+      <entry appid="26800"  state="broken" title="Braid"/>
+      <entry appid="200900" state="broken" title="Cave Story+"/>
+      <entry appid="236090" state="broken" title="Dust: An Elysian Tail"/>
+      <entry appid="224760" state="broken" title="FEZ"/>
+      <entry appid="214560" state="broken" title="Mark of the Ninja">
+        freeze at loading screen
+      </entry>
+      <entry appid="113020" state="meh"    title="Monaco">
+        no sound
+      </entry>
+      <entry appid="234650" state="broken" title="Shadowrun Returns"/>
+    </report>
+
+    <!-- Menelkir -->
+    <report source="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-461940" date="May 6, 2020">
+      <entry appid="219890" state="playable" title="Antichamber"/>
+      <entry appid="95300"  state="broken"   title="Capsized"/>
+      <entry appid="38740"  state="broken"   title="EDGE"/>
+      <entry appid="33680"  state="broken"   title="Eversion"/>
+      <entry appid="219150" state="playable" title="Hotline Miami"/>
+      <entry appid="300380" state="meh"      title="Road Redemption">
+        unstable
+      </entry>
+    </report>
+
+    <!-- VaderShark -->
+    <report source="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462289" date="May 8, 2020">
+      <entry appid="704450" state="broken" title="Neverwinter Nights: Enhanced Edition">
+        "version GLIBCXX_3.4.21 not defined in file libstdc++.so.6"
+      </entry>
+    </report>
+
+    <!-- shuryanc -->
+    <report source="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462379" date="May 9, 2020">
+      <entry appid="255710" state="broken" title="Cities: Skylines"/>
+      <entry appid="48700"  state="broken" title="Mount and Blade: Warband">
+        "libGLEW.so.2.1: cannot open shared object file: No such file or directory"
+      </entry>
+    </report>
+
+    <!-- VaderShark -->
+    <report source="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462493" date="May 10, 2020">
+      <entry appid="257350" state="playable" title="Baldur's Gate 2: Enhanced Edition">
+        set launch options to <code>LD_PRELOAD=${LD_PRELOAD}:pathfix.so %command%</code>
+      </entry>
+      <entry appid="321800" state="playable" title="Icewind Dale: Enhanced Edition">
+        set launch options to <code>LD_PRELOAD=${LD_PRELOAD}:pathfix.so %command%</code>
+      </entry>
+    </report>
+
+    <!-- VaderShark -->
+    <report source="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462599" date="May 11, 2020">
+      <entry appid="262060" state="playable" title="Darkest Dungeon"/>
+      <entry appid="200710" state="playable" title="Torchlight 2">
+        set launch options to <code>DBUS_SESSION_BUS_ADDRESS=nope LD_PRELOAD=${LD_PRELOAD}:fmodfix.so:pathfix.so %command%</code>
+      </entry>
+    </report>
+
+    <!-- Menelkir -->
+    <report source="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462647" date="May 11, 2020">
+      <entry appid="23230" state="playable" title="Kairo">
+        set launch options to <code>LD_PRELOAD=${LD_PRELOAD}:fmodfix.so %command%</code>; reported to crash on exit
+      </entry>
+    </report>
+
+    <!-- frakswe -->
+    <report source="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578" date="May 10, 2020">
+      <entry appid="234940" state="playable" title="The 39 Steps">set launch options to <code>LD_PRELOAD=${LD_PRELOAD}:fmodfix.so %command%</code></entry>
+      <entry appid="24420"  state="playable" title="Aquaria"></entry>
+      <entry appid="57300"  state="playable" title="Amnesia: The Dark Descent"></entry>
+      <entry appid="41900"  state="playable" title="The Bard's Tale"></entry>
+      <entry appid="80350"  state="playable" title="Blackwell Convergence"></entry>
+      <entry appid="80330"  state="playable" title="The Blackwell Legacy"></entry>
+      <entry appid="80340"  state="playable" title="Blackwell Unbound"></entry>
+      <entry appid="221830" state="playable" title="The Book of Unwritten Tales: The Critter Chronicles"></entry>
+      <entry appid="204240" state="playable" title="The Bridge">set launch options to <code>LD_PRELOAD=${LD_PRELOAD}:fmodfix.so %command%</code></entry>
+      <entry appid="221810" state="meh"      title="The Cave">no audio</entry>
+      <entry appid="247080" state="playable" title="Crypt of the NecroDancer">set launch options to <code>LD_PRELOAD=${LD_PRELOAD}:fmodfix.so %command%</code></entry>
+      <entry appid="328940" state="playable" title="The Deer God">set launch options to <code>LD_PRELOAD=${LD_PRELOAD}:fmodfix.so %command%</code></entry>
+      <entry appid="400110" state="playable" title="Else Heart.Break()">set launch options to <code>LD_PRELOAD=${LD_PRELOAD}:fmodfix.so %command%</code></entry>
+      <entry appid="298630" state="playable" title="The Escapists"></entry>
+      <entry appid="98200"  state="meh"      title="Frozen Synapse">no audio</entry>
+      <entry appid="212680" state="playable" title="FTL: Faster Than Light"></entry>
+      <entry appid="80310"  state="playable" title="Gemini Rue"></entry>
+      <entry appid="206190" state="playable" title="Gunpoint"></entry>
+      <entry appid="323320" state="playable" title="Grow Home">set launch options to <code>LD_PRELOAD=${LD_PRELOAD}:fmodfix.so %command%</code></entry>
+      <entry appid="253390" state="playable" title="Hot Tin Roof: The Cat That Wore A Fedora">set launch options to <code>LD_PRELOAD=${LD_PRELOAD}:fmodfix.so %command%</code></entry>
+      <entry appid="274170" state="meh"      title="Hotline Miami 2: Wrong Number">no audio</entry>
+      <entry appid="283270" state="playable" title="Jagged Alliance 1: Gold Edition"></entry>
+      <entry appid="231200" state="playable" title="Kentucky Route Zero">set launch options to <code>LD_PRELOAD=${LD_PRELOAD}:fmodfix.so %command%</code></entry>
+      <entry appid="207170" state="playable" title="Legend of Grimrock"></entry>
+      <entry appid="48000"  state="playable" title="Limbo"></entry>
+      <entry appid="214560" state="playable" title="Mark of the Ninja">set launch options to <code>LD_PRELOAD=${LD_PRELOAD}:fmodfix.so %command%</code></entry>
+      <entry appid="239030" state="playable" title="Papers, Please"></entry>
+      <entry appid="264140" state="playable" title="Pixel Piracy"></entry>
+      <entry appid="204630" state="playable" title="Retro City Rampage DX"></entry>
+      <entry appid="253790" state="playable" title="Rymdkapsel"></entry>
+      <entry appid="294440" state="playable" title="Shadowgate">set launch options to <code>LD_PRELOAD=${LD_PRELOAD}:fmodfix.so %command%</code></entry>
+      <entry appid="252410" state="playable" title="SteamWorld Dig"></entry>
+      <entry appid="211180" state="playable" title="Unmechanical"></entry>
+      <entry appid="227200" state="playable" title="Waking Mars"></entry>
+      <entry appid="259130" state="playable" title="Wasteland 1 - The Original Classic"></entry>
+      <entry appid="330820" state="broken"   title="2064: Read Only Memories"></entry>
+      <entry appid="332200" state="broken"   title="Axiom Verge"></entry>
+      <entry appid="107100" state="broken"   title="Bastion"></entry>
+      <entry appid="214340" state="broken"   title="Deponia">should work on CURRENT</entry>
+      <entry appid="260730" state="broken"   title="Desperados: Wanted Dead or Alive">"version GLIBCXX_3.4.21 not defined in file libstdc++.so.6"</entry>
+      <entry appid="254320" state="broken"   title="Duskers"></entry>
+      <entry appid="274350" state="broken"   title="Dropsy"></entry>
+      <entry appid="233470" state="broken"   title="Evoland">"Flash Player PPAPI not detected"</entry>
+      <entry appid="239820" state="broken"   title="Game Dev Tycoon"></entry>
+      <entry appid="214770" state="broken"   title="Guacamelee! Gold Edition"></entry>
+      <entry appid="241320" state="broken"   title="Ittle Dew"></entry>
+      <entry appid="248190" state="broken"   title="Knytt Underground"></entry>
+      <entry appid="99700"  state="broken"   title="NightSky"></entry>
+      <entry appid="233740" state="broken"   title="Organ Trail: Director's Cut"></entry>
+      <entry appid="367450" state="broken"   title="Poly Bridge"></entry>
+      <entry appid="219680" state="broken"   title="Proteus"></entry>
+      <entry appid="107800" state="broken"   title="Rochard" demo="true"></entry>
+      <entry appid="241600" state="broken"   title="Rogue Legacy"></entry>
+      <entry appid="268870" state="broken"   title="Satellite Reign"></entry>
+      <entry appid="335120" state="broken"   title="Serpent in the Staglands"></entry>
+      <entry appid="40800"  state="broken"   title="Super Meat Boy"></entry>
+      <entry appid="380150" state="broken"   title="Stasis"></entry>
+      <entry appid="209190" state="broken"   title="Stealth Bastard Deluxe"></entry>
+      <entry appid="105600" state="broken"   title="Terraria"></entry>
+      <entry appid="231160" state="broken"   title="The Swapper"></entry>
+      <entry appid="391540" state="broken"   title="Undertale"></entry>
+      <entry appid="299780" state="broken"   title="Noir Syndrome">"line 8: exec: java: not found"</entry>
+      <entry appid="231910" state="playable" title="Leisure Suit Larry: Reloaded">set launch options to <code>LD_PRELOAD=${LD_PRELOAD}:fmodfix.so %command%</code></entry>
+      <entry appid="261530" state="broken"   title="Lifeless Planet Premier Edition"></entry>
+    </report>
+
+    <!-- frakswe -->
+    <report source="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462640" date="May 11, 2020">
+      <entry appid="107200" state="playable" title="Space Pirates and Zombies"></entry>
+    </report>
+
+    <!-- frakswe -->
+    <report source="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462929" date="May 12, 2020">
+      <entry appid="214490" state="playable" title="Alien: Isolation"/>
+    </report>
+
+    <!-- frakswe -->
+    <report source="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-463398" date="May 16, 2020">
+      <entry appid="232790" state="playable" title="Broken Age">set launch options to <code>LD_PRELOAD=${LD_PRELOAD}:fmodfix.so %command%</code></entry>
+    </report>
+
+    <!-- shuryanc -->
+    <report source="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-463467" date="May 16, 2020">
+      <entry appid="239140" state="playable" title="Dying Light">set launch options to <code>LD_PRELOAD=${LD_PRELOAD}:fmodfix.so %command%</code></entry>
+    </report>
+
+    <!-- scratchi -->
+    <report source="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-465872" date="Jun 10, 2020">
+      <entry appid="550" state="meh" title="Left 4 Dead 2">broken VAC</entry>
+      <entry appid="440" state="meh" title="Team Fortress 2">broken VAC</entry>
+    </report>
+
+    <!-- scratchi -->
+    <report source="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-465957" date="Jun 10, 2020">
+      <entry appid="444000" state="playable" title="Super Night Riders">set launch options to <code>LD_PRELOAD=${LD_PRELOAD}:fmodfix.so %command%</code></entry>
+    </report>
+
+    <!-- shuryanc -->
+    <report source="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-466574" date="Jun 18, 2020">
+      <entry appid="407530" state="playable" title="ARK: Survival Of The Fittest"></entry>
+      <entry appid="723790" state="playable" title="The Pirate: Plague of the Dead">set launch options to <code>LD_PRELOAD=${LD_PRELOAD}:fmodfix.so %command%</code></entry>
+    </report>
+
+    <!-- netchild@ -->
+    <report source="https://github.com/shkhln/linuxulator-steam-utils/issues/10#issue-646984997" date="Jun 28, 2020">
+      <entry appid="290930" state="playable" title="Half-Life 2: Update">hangs on exit</entry>
+    </report>
+
+    <!-- netchild@ -->
+    <report source="https://github.com/shkhln/linuxulator-steam-utils/issues/11" date="Jun 28, 2020">
+      <entry appid="464920" state="playable" title="Surviving Mars"></entry>
+    </report>
+
+    <!-- netchild@ -->
+    <report source="https://github.com/shkhln/linuxulator-steam-utils/issues/12#issue-647003386" date="Jun 28, 2020">
+      <entry appid="235620" state="broken" title="Small World">menu shows up, no video tutorial, crashes when trying to start a new game</entry>
+    </report>
+
+    <!-- netchild@ -->
+    <report source="https://github.com/shkhln/linuxulator-steam-utils/issues/13" date="Jun 28, 2020">
+      <entry appid="528250" state="playable" title="Patchwork"></entry>
+    </report>
+
+    <!-- netchild@ -->
+    <report source="https://github.com/shkhln/linuxulator-steam-utils/issues/14" date="Jun 28, 2020">
+      <entry appid="220200" state="broken" title="Kerbal Space Program"></entry>
+    </report>
+
+    <!-- netchild@ -->
+    <report source="https://github.com/shkhln/linuxulator-steam-utils/issues/17" date="Jun 28, 2020">
+      <entry appid="1046030" state="broken" title="Islanders">hangs</entry>
+    </report>
+
+    <!-- ra1nst0rm3d -->
+    <report source="https://github.com/shkhln/linuxulator-steam-utils/issues/19" date="Jun 29, 2020">
+      <entry appid="636480" state="meh" title="Ravenfield">set launch options to <code>LD_PRELOAD=${LD_PRELOAD}:fmodfix.so %command%</code>; eventually hangs</entry>
+    </report>
+
+    <!-- netchild@ -->
+    <report source="https://github.com/shkhln/linuxulator-steam-utils/issues/16#issuecomment-651696115" date="Jun 30, 2020">
+      <entry appid="620" state="playable" title="Portal 2">delete <code>Portal 2/bin/libSDL2-2.0.so.0</code></entry>
+    </report>
+
+    <!-- netchild@ -->
+    <report source="https://github.com/shkhln/linuxulator-steam-utils/issues/21" date="Jun 30, 2020">
+      <entry appid="20" state="playable" title="Team Fortress Classic">hangs on exit</entry>
+    </report>
+
+    <!-- netchild@ -->
+    <report source="https://github.com/shkhln/linuxulator-steam-utils/issues/22" date="Jun 30, 2020">
+      <entry appid="788420" state="playable" title="Potion Explosion">FMOD workaround might be required</entry>
+    </report>
+
+    <!-- netchild@ -->
+    <report source="https://github.com/shkhln/linuxulator-steam-utils/issues/23" date="Jun 30, 2020">
+      <entry appid="280" state="playable" title="Half-Life: Source">hangs on exit</entry>
+    </report>
+
+    <!-- netchild@ -->
+    <report source="https://github.com/shkhln/linuxulator-steam-utils/issues/24" date="Jun 30, 2020">
+      <entry appid="50" state="playable" title="Half-Life: Opposing Force">hangs on exit</entry>
+    </report>
+
+    <!-- netchild@ -->
+    <report source="https://github.com/shkhln/linuxulator-steam-utils/issues/25" date="Jun 30, 2020">
+      <entry appid="130" state="playable" title="Half-Life: Blue Shift">hangs on exit</entry>
+    </report>
+
+    <!-- netchild@ -->
+    <report source="https://github.com/shkhln/linuxulator-steam-utils/issues/26" date="Jun 30, 2020">
+      <entry appid="360" state="meh" title="Half-Life Deathmatch: Source">multiplayer crashes (VAC?)</entry>
+    </report>
+
+    <!-- netchild@ -->
+    <report source="https://github.com/shkhln/linuxulator-steam-utils/issues/27" date="Jun 30, 2020">
+      <entry appid="420" state="playable" title="Half-Life 2: Episode Two">hangs on exit</entry>
+    </report>
+
+    <!-- netchild@ -->
+    <report source="https://github.com/shkhln/linuxulator-steam-utils/issues/28" date="Jun 30, 2020">
+      <entry appid="340" state="playable" title="Half-Life 2: Lost Coast">hangs on exit</entry>
+    </report>
+
+    <!-- netchild@ -->
+    <report source="https://github.com/shkhln/linuxulator-steam-utils/issues/29" date="Jun 30, 2020">
+      <entry appid="380" state="playable" title="Half-Life 2: Episode One">hangs on exit</entry>
+    </report>
+
+    <!-- netchild@ -->
+    <report source="https://github.com/shkhln/linuxulator-steam-utils/issues/30" date="Jun 30, 2020">
+      <entry appid="320" state="playable" title="Half-Life 2: Deathmatch">somebody needs to actually test multiplayer</entry>
+    </report>
+
+    <!-- scratchi -->
+    <report source="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-469520" date="Jul 16, 2020">
+      <entry appid="345180" state="playable" title="Victor Vran"/>
+    </report>
+
+    <!-- scratchi -->
+    <report source="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-470604" date="Jul 23, 2020">
+      <entry appid="390560" state="playable" title="Fantasy Strike">
+        set launch options to <code>LD_PRELOAD=${LD_PRELOAD}:fmodfix.so %command%</code>
+      </entry>
+    </report>
+
+    <!-- scratchi -->
+    <report source="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-481080", date="Oct 13, 2020">
+      <entry appid="255710" state="playable" title="Cities: Skylines"/>
+      <entry appid="253030" state="playable" title="Race The Sun"/>
+    </report>
+  </reports>
+</compat>
