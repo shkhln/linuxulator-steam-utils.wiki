@@ -31,12 +31,10 @@
 
     <report date="May 7, 2020">
       <entry appid="286690" state="broken" title="Metro 2033 Redux">
-        <a href="https://github.com/freebsd/freebsd/blob/ed66bb4aaa1a8deb8e05ee526791cbeb36af21fa/sys/kern/imgact_elf.c#L1085-L1090">"Program headers not in the first page"</a>,
-        FreeBSD pretends it's a native executable
+        <a href="https://github.com/freebsd/freebsd/blob/ed66bb4aaa1a8deb8e05ee526791cbeb36af21fa/sys/kern/imgact_elf.c#L1085-L1090">"Program headers not in the first page"</a>
       </entry>
       <entry appid="287390" state="broken" title="Metro Last Light Redux">
-        <a href="https://github.com/freebsd/freebsd/blob/ed66bb4aaa1a8deb8e05ee526791cbeb36af21fa/sys/kern/imgact_elf.c#L1085-L1090">"Program headers not in the first page"</a>,
-        FreeBSD pretends it's a native executable
+        <a href="https://github.com/freebsd/freebsd/blob/ed66bb4aaa1a8deb8e05ee526791cbeb36af21fa/sys/kern/imgact_elf.c#L1085-L1090">"Program headers not in the first page"</a>
       </entry>
     </report>
 
