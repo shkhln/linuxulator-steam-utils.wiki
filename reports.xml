@@ -131,20 +131,18 @@
     <report source="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462599" date="May 11, 2020">
       <entry appid="262060" state="playable" title="Darkest Dungeon"/>
       <entry appid="200710" state="playable" title="Torchlight 2">
-        set launch options to <code>DBUS_SESSION_BUS_ADDRESS=nope LD_PRELOAD=${LD_PRELOAD}:fmodfix.so:pathfix.so %command%</code>
+        set launch options to <code>DBUS_SESSION_BUS_ADDRESS=nope LD_PRELOAD=${LD_PRELOAD}:pathfix.so %command%</code>
       </entry>
     </report>
 
     <!-- Menelkir -->
     <report source="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462647" date="May 11, 2020">
-      <entry appid="23230" state="playable" title="Kairo">
-        set launch options to <code>LD_PRELOAD=${LD_PRELOAD}:fmodfix.so %command%</code>; reported to crash on exit
-      </entry>
+      <entry appid="23230" state="playable" title="Kairo">reported to crash on exit</entry>
     </report>
 
     <!-- frakswe -->
     <report source="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578" date="May 10, 2020">
-      <entry appid="234940" state="playable" title="The 39 Steps">set launch options to <code>LD_PRELOAD=${LD_PRELOAD}:fmodfix.so %command%</code></entry>
+      <entry appid="234940" state="playable" title="The 39 Steps"></entry>
       <entry appid="24420"  state="playable" title="Aquaria"></entry>
       <entry appid="57300"  state="playable" title="Amnesia: The Dark Descent"></entry>
       <entry appid="41900"  state="playable" title="The Bard's Tale"></entry>
@@ -152,29 +150,29 @@
       <entry appid="80330"  state="playable" title="The Blackwell Legacy"></entry>
       <entry appid="80340"  state="playable" title="Blackwell Unbound"></entry>
       <entry appid="221830" state="playable" title="The Book of Unwritten Tales: The Critter Chronicles"></entry>
-      <entry appid="204240" state="playable" title="The Bridge">set launch options to <code>LD_PRELOAD=${LD_PRELOAD}:fmodfix.so %command%</code></entry>
+      <entry appid="204240" state="playable" title="The Bridge"></entry>
       <entry appid="221810" state="meh"      title="The Cave">no audio</entry>
-      <entry appid="247080" state="playable" title="Crypt of the NecroDancer">set launch options to <code>LD_PRELOAD=${LD_PRELOAD}:fmodfix.so %command%</code></entry>
-      <entry appid="328940" state="playable" title="The Deer God">set launch options to <code>LD_PRELOAD=${LD_PRELOAD}:fmodfix.so %command%</code></entry>
-      <entry appid="400110" state="playable" title="Else Heart.Break()">set launch options to <code>LD_PRELOAD=${LD_PRELOAD}:fmodfix.so %command%</code></entry>
+      <entry appid="247080" state="playable" title="Crypt of the NecroDancer"></entry>
+      <entry appid="328940" state="playable" title="The Deer God"></entry>
+      <entry appid="400110" state="playable" title="Else Heart.Break()"></entry>
       <entry appid="298630" state="playable" title="The Escapists"></entry>
       <entry appid="98200"  state="meh"      title="Frozen Synapse">no audio</entry>
       <entry appid="212680" state="playable" title="FTL: Faster Than Light"></entry>
       <entry appid="80310"  state="playable" title="Gemini Rue"></entry>
       <entry appid="206190" state="playable" title="Gunpoint"></entry>
-      <entry appid="323320" state="playable" title="Grow Home">set launch options to <code>LD_PRELOAD=${LD_PRELOAD}:fmodfix.so %command%</code></entry>
-      <entry appid="253390" state="playable" title="Hot Tin Roof: The Cat That Wore A Fedora">set launch options to <code>LD_PRELOAD=${LD_PRELOAD}:fmodfix.so %command%</code></entry>
+      <entry appid="323320" state="playable" title="Grow Home"></entry>
+      <entry appid="253390" state="playable" title="Hot Tin Roof: The Cat That Wore A Fedora"></entry>
       <entry appid="274170" state="meh"      title="Hotline Miami 2: Wrong Number">no audio</entry>
       <entry appid="283270" state="playable" title="Jagged Alliance 1: Gold Edition"></entry>
-      <entry appid="231200" state="playable" title="Kentucky Route Zero">set launch options to <code>LD_PRELOAD=${LD_PRELOAD}:fmodfix.so %command%</code></entry>
+      <entry appid="231200" state="playable" title="Kentucky Route Zero"></entry>
       <entry appid="207170" state="playable" title="Legend of Grimrock"></entry>
       <entry appid="48000"  state="playable" title="Limbo"></entry>
-      <entry appid="214560" state="playable" title="Mark of the Ninja">set launch options to <code>LD_PRELOAD=${LD_PRELOAD}:fmodfix.so %command%</code></entry>
+      <entry appid="214560" state="playable" title="Mark of the Ninja"></entry>
       <entry appid="239030" state="playable" title="Papers, Please"></entry>
       <entry appid="264140" state="playable" title="Pixel Piracy"></entry>
       <entry appid="204630" state="playable" title="Retro City Rampage DX"></entry>
       <entry appid="253790" state="playable" title="Rymdkapsel"></entry>
-      <entry appid="294440" state="playable" title="Shadowgate">set launch options to <code>LD_PRELOAD=${LD_PRELOAD}:fmodfix.so %command%</code></entry>
+      <entry appid="294440" state="playable" title="Shadowgate"></entry>
       <entry appid="252410" state="playable" title="SteamWorld Dig"></entry>
       <entry appid="211180" state="playable" title="Unmechanical"></entry>
       <entry appid="227200" state="playable" title="Waking Mars"></entry>
@@ -206,7 +204,7 @@
       <entry appid="231160" state="broken"   title="The Swapper"></entry>
       <entry appid="391540" state="broken"   title="Undertale"></entry>
       <entry appid="299780" state="broken"   title="Noir Syndrome">"line 8: exec: java: not found"</entry>
-      <entry appid="231910" state="playable" title="Leisure Suit Larry: Reloaded">set launch options to <code>LD_PRELOAD=${LD_PRELOAD}:fmodfix.so %command%</code></entry>
+      <entry appid="231910" state="playable" title="Leisure Suit Larry: Reloaded"></entry>
       <entry appid="261530" state="broken"   title="Lifeless Planet Premier Edition"></entry>
     </report>
 
@@ -222,12 +220,12 @@
 
     <!-- frakswe -->
     <report source="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-463398" date="May 16, 2020">
-      <entry appid="232790" state="playable" title="Broken Age">set launch options to <code>LD_PRELOAD=${LD_PRELOAD}:fmodfix.so %command%</code></entry>
+      <entry appid="232790" state="playable" title="Broken Age"></entry>
     </report>
 
     <!-- shuryanc -->
     <report source="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-463467" date="May 16, 2020">
-      <entry appid="239140" state="playable" title="Dying Light">set launch options to <code>LD_PRELOAD=${LD_PRELOAD}:fmodfix.so %command%</code></entry>
+      <entry appid="239140" state="playable" title="Dying Light"></entry>
     </report>
 
     <!-- scratchi -->
@@ -238,13 +236,13 @@
 
     <!-- scratchi -->
     <report source="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-465957" date="Jun 10, 2020">
-      <entry appid="444000" state="playable" title="Super Night Riders">set launch options to <code>LD_PRELOAD=${LD_PRELOAD}:fmodfix.so %command%</code></entry>
+      <entry appid="444000" state="playable" title="Super Night Riders"></entry>
     </report>
 
     <!-- shuryanc -->
     <report source="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-466574" date="Jun 18, 2020">
       <entry appid="407530" state="playable" title="ARK: Survival Of The Fittest"></entry>
-      <entry appid="723790" state="playable" title="The Pirate: Plague of the Dead">set launch options to <code>LD_PRELOAD=${LD_PRELOAD}:fmodfix.so %command%</code></entry>
+      <entry appid="723790" state="playable" title="The Pirate: Plague of the Dead"></entry>
     </report>
 
     <!-- netchild@ -->
@@ -279,7 +277,7 @@
 
     <!-- ra1nst0rm3d -->
     <report source="https://github.com/shkhln/linuxulator-steam-utils/issues/19" date="Jun 29, 2020">
-      <entry appid="636480" state="meh" title="Ravenfield">set launch options to <code>LD_PRELOAD=${LD_PRELOAD}:fmodfix.so %command%</code>; eventually hangs</entry>
+      <entry appid="636480" state="meh" title="Ravenfield">; eventually hangs</entry>
     </report>
 
     <!-- netchild@ -->
@@ -294,7 +292,7 @@
 
     <!-- netchild@ -->
     <report source="https://github.com/shkhln/linuxulator-steam-utils/issues/22" date="Jun 30, 2020">
-      <entry appid="788420" state="playable" title="Potion Explosion">FMOD workaround might be required</entry>
+      <entry appid="788420" state="playable" title="Potion Explosion"></entry>
     </report>
 
     <!-- netchild@ -->
@@ -344,9 +342,7 @@
 
     <!-- scratchi -->
     <report source="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-470604" date="Jul 23, 2020">
-      <entry appid="390560" state="playable" title="Fantasy Strike">
-        set launch options to <code>LD_PRELOAD=${LD_PRELOAD}:fmodfix.so %command%</code>
-      </entry>
+      <entry appid="390560" state="playable" title="Fantasy Strike"></entry>
     </report>
 
     <!-- scratchi -->
