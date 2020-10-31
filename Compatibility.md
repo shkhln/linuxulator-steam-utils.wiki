@@ -603,7 +603,7 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td><a href="https://store.steampowered.com/app/636480">Ravenfield</a></td>
     <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/19">meh</a></td>
     <td>Jun 29, 2020</td>
-    <td>; eventually hangs</td>
+    <td>eventually hangs</td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/204630">Retro City Rampage DX</a></td>

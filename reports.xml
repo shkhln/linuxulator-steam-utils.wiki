@@ -277,7 +277,7 @@
 
     <!-- ra1nst0rm3d -->
     <report source="https://github.com/shkhln/linuxulator-steam-utils/issues/19" date="Jun 29, 2020">
-      <entry appid="636480" state="meh" title="Ravenfield">; eventually hangs</entry>
+      <entry appid="636480" state="meh" title="Ravenfield">eventually hangs</entry>
     </report>
 
     <!-- netchild@ -->
