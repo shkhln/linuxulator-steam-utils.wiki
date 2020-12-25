@@ -321,13 +321,13 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td><a href="https://store.steampowered.com/app/70">Half-Life</a></td>
     <td>playable</td>
     <td>-</td>
-    <td>hangs on exit</td>
+    <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/10#issuecomment-663812349">hangs on exit</a></td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/220">Half-Life 2</a></td>
     <td>playable</td>
     <td>-</td>
-    <td>hangs on exit</td>
+    <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/10#issuecomment-663812349">hangs on exit</a></td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/320">Half-Life 2: Deathmatch</a></td>
@@ -339,25 +339,25 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td><a href="https://store.steampowered.com/app/380">Half-Life 2: Episode One</a></td>
     <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/29">playable</a></td>
     <td>Jun 30, 2020</td>
-    <td>hangs on exit</td>
+    <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/10#issuecomment-663812349">hangs on exit</a></td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/420">Half-Life 2: Episode Two</a></td>
     <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/27">playable</a></td>
     <td>Jun 30, 2020</td>
-    <td>hangs on exit</td>
+    <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/10#issuecomment-663812349">hangs on exit</a></td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/340">Half-Life 2: Lost Coast</a></td>
     <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/28">playable</a></td>
     <td>Jun 30, 2020</td>
-    <td>hangs on exit</td>
+    <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/10#issuecomment-663812349">hangs on exit</a></td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/290930">Half-Life 2: Update</a></td>
     <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/10#issue-646984997">playable</a></td>
     <td>Jun 28, 2020</td>
-    <td>hangs on exit</td>
+    <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/10#issuecomment-663812349">hangs on exit</a></td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/360">Half-Life Deathmatch: Source</a></td>
@@ -369,19 +369,19 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td><a href="https://store.steampowered.com/app/130">Half-Life: Blue Shift</a></td>
     <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/25">playable</a></td>
     <td>Jun 30, 2020</td>
-    <td>hangs on exit</td>
+    <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/10#issuecomment-663812349">hangs on exit</a></td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/50">Half-Life: Opposing Force</a></td>
     <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/24">playable</a></td>
     <td>Jun 30, 2020</td>
-    <td>hangs on exit</td>
+    <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/10#issuecomment-663812349">hangs on exit</a></td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/280">Half-Life: Source</a></td>
     <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/23">playable</a></td>
     <td>Jun 30, 2020</td>
-    <td>hangs on exit</td>
+    <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/10#issuecomment-663812349">hangs on exit</a></td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/253390">Hot Tin Roof: The Cat That Wore A Fedora</a></td>
@@ -741,7 +741,7 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td><a href="https://store.steampowered.com/app/20">Team Fortress Classic</a></td>
     <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/21">playable</a></td>
     <td>Jun 30, 2020</td>
-    <td>hangs on exit</td>
+    <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/10#issuecomment-663812349">hangs on exit</a></td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/105600">Terraria</a></td>

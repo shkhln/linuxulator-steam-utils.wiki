@@ -7,8 +7,12 @@
       <entry appid="730"     state="meh"      title="Counter-Strike: Global&nbsp;Offensive">
         broken VAC, so only bot matches actually work
       </entry>
-      <entry appid="70"      state="playable" title="Half-Life">hangs on exit</entry>
-      <entry appid="220"     state="playable" title="Half-Life 2">hangs on exit</entry>
+      <entry appid="70"      state="playable" title="Half-Life">
+        <a href="https://github.com/shkhln/linuxulator-steam-utils/issues/10#issuecomment-663812349">hangs on exit</a>
+      </entry>
+      <entry appid="220"     state="playable" title="Half-Life 2">
+        <a href="https://github.com/shkhln/linuxulator-steam-utils/issues/10#issuecomment-663812349">hangs on exit</a>
+      </entry>
       <entry appid="1089130" state="playable" title="Quake 2 RTX">
         restart X11 if you see <code>Assertion `buf->memory != VK_NULL_HANDLE'</code> error
       </entry>
@@ -247,7 +251,9 @@
 
     <!-- netchild@ -->
     <report source="https://github.com/shkhln/linuxulator-steam-utils/issues/10#issue-646984997" date="Jun 28, 2020">
-      <entry appid="290930" state="playable" title="Half-Life 2: Update">hangs on exit</entry>
+      <entry appid="290930" state="playable" title="Half-Life 2: Update">
+        <a href="https://github.com/shkhln/linuxulator-steam-utils/issues/10#issuecomment-663812349">hangs on exit</a>
+      </entry>
     </report>
 
     <!-- netchild@ -->
@@ -287,7 +293,9 @@
 
     <!-- netchild@ -->
     <report source="https://github.com/shkhln/linuxulator-steam-utils/issues/21" date="Jun 30, 2020">
-      <entry appid="20" state="playable" title="Team Fortress Classic">hangs on exit</entry>
+      <entry appid="20" state="playable" title="Team Fortress Classic">
+        <a href="https://github.com/shkhln/linuxulator-steam-utils/issues/10#issuecomment-663812349">hangs on exit</a>
+      </entry>
     </report>
 
     <!-- netchild@ -->
@@ -297,17 +305,23 @@
 
     <!-- netchild@ -->
     <report source="https://github.com/shkhln/linuxulator-steam-utils/issues/23" date="Jun 30, 2020">
-      <entry appid="280" state="playable" title="Half-Life: Source">hangs on exit</entry>
+      <entry appid="280" state="playable" title="Half-Life: Source">
+        <a href="https://github.com/shkhln/linuxulator-steam-utils/issues/10#issuecomment-663812349">hangs on exit</a>
+      </entry>
     </report>
 
     <!-- netchild@ -->
     <report source="https://github.com/shkhln/linuxulator-steam-utils/issues/24" date="Jun 30, 2020">
-      <entry appid="50" state="playable" title="Half-Life: Opposing Force">hangs on exit</entry>
+      <entry appid="50" state="playable" title="Half-Life: Opposing Force">
+        <a href="https://github.com/shkhln/linuxulator-steam-utils/issues/10#issuecomment-663812349">hangs on exit</a>
+      </entry>
     </report>
 
     <!-- netchild@ -->
     <report source="https://github.com/shkhln/linuxulator-steam-utils/issues/25" date="Jun 30, 2020">
-      <entry appid="130" state="playable" title="Half-Life: Blue Shift">hangs on exit</entry>
+      <entry appid="130" state="playable" title="Half-Life: Blue Shift">
+        <a href="https://github.com/shkhln/linuxulator-steam-utils/issues/10#issuecomment-663812349">hangs on exit</a>
+      </entry>
     </report>
 
     <!-- netchild@ -->
@@ -317,17 +331,23 @@
 
     <!-- netchild@ -->
     <report source="https://github.com/shkhln/linuxulator-steam-utils/issues/27" date="Jun 30, 2020">
-      <entry appid="420" state="playable" title="Half-Life 2: Episode Two">hangs on exit</entry>
+      <entry appid="420" state="playable" title="Half-Life 2: Episode Two">
+        <a href="https://github.com/shkhln/linuxulator-steam-utils/issues/10#issuecomment-663812349">hangs on exit</a>
+      </entry>
     </report>
 
     <!-- netchild@ -->
     <report source="https://github.com/shkhln/linuxulator-steam-utils/issues/28" date="Jun 30, 2020">
-      <entry appid="340" state="playable" title="Half-Life 2: Lost Coast">hangs on exit</entry>
+      <entry appid="340" state="playable" title="Half-Life 2: Lost Coast">
+        <a href="https://github.com/shkhln/linuxulator-steam-utils/issues/10#issuecomment-663812349">hangs on exit</a>
+      </entry>
     </report>
 
     <!-- netchild@ -->
     <report source="https://github.com/shkhln/linuxulator-steam-utils/issues/29" date="Jun 30, 2020">
-      <entry appid="380" state="playable" title="Half-Life 2: Episode One">hangs on exit</entry>
+      <entry appid="380" state="playable" title="Half-Life 2: Episode One">
+        <a href="https://github.com/shkhln/linuxulator-steam-utils/issues/10#issuecomment-663812349">hangs on exit</a>
+      </entry>
     </report>
 
     <!-- netchild@ -->
