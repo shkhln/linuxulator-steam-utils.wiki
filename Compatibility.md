@@ -384,6 +384,12 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/10#issuecomment-663812349">hangs on exit</a></td>
   </tr>
   <tr>
+    <td><a href="https://store.steampowered.com/app/389140">Horizon Chase Turbo</a></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-486819">playable</a></td>
+    <td>Dec 13, 2020</td>
+    <td></td>
+  </tr>
+  <tr>
     <td><a href="https://store.steampowered.com/app/253390">Hot Tin Roof: The Cat That Wore A Fedora</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">playable</a></td>
     <td>May 10, 2020</td>
@@ -477,6 +483,12 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td><a href="https://store.steampowered.com/app/48000">Limbo</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">playable</a></td>
     <td>May 10, 2020</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><a href="https://store.steampowered.com/app/264340">Major Mayhem</a></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-488177">playable</a></td>
+    <td>Dec 27, 2020</td>
     <td></td>
   </tr>
   <tr>

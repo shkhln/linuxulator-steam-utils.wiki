@@ -370,5 +370,15 @@
       <entry appid="255710" state="playable" title="Cities: Skylines"/>
       <entry appid="253030" state="playable" title="Race The Sun"/>
     </report>
+
+    <!-- scratchi -->
+    <report source="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-486819", date="Dec 13, 2020">
+      <entry appid="389140" state="playable" title="Horizon Chase Turbo"/>
+    </report>
+
+    <!-- scratchi -->
+    <report source="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-488177", date="Dec 27, 2020">
+      <entry appid="264340" state="playable" title="Major Mayhem"/>
+    </report>
   </reports>
 </compat>
