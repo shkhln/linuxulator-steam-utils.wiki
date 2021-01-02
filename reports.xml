@@ -16,6 +16,9 @@
       <entry appid="1089130" state="playable" title="Quake 2 RTX">
         restart X11 if you see <code>Assertion `buf->memory != VK_NULL_HANDLE'</code> error
       </entry>
+      <entry appid="264560" state="playable" title="Quest for Infamy">
+        made in AGS
+      </entry>
     </report>
 
     <report date="May 6, 2020">

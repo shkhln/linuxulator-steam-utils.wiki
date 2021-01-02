@@ -606,6 +606,12 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td>restart X11 if you see <code>Assertion `buf-&gt;memory != VK_NULL_HANDLE'</code> error</td>
   </tr>
   <tr>
+    <td><a href="https://store.steampowered.com/app/264560">Quest for Infamy</a></td>
+    <td>playable</td>
+    <td>-</td>
+    <td>made in AGS</td>
+  </tr>
+  <tr>
     <td><a href="https://store.steampowered.com/app/253030">Race The Sun</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-481080">playable</a></td>
     <td>Oct 13, 2020</td>
