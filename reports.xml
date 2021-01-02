@@ -196,7 +196,9 @@
       <entry appid="214770" state="broken"   title="Guacamelee! Gold Edition"></entry>
       <entry appid="241320" state="broken"   title="Ittle Dew"></entry>
       <entry appid="248190" state="broken"   title="Knytt Underground"></entry>
-      <entry appid="99700"  state="broken"   title="NightSky"></entry>
+      <entry appid="99700"  state="broken"   title="NightSky">
+        <a href="https://github.com/freebsd/freebsd/blob/ed66bb4aaa1a8deb8e05ee526791cbeb36af21fa/sys/kern/imgact_elf.c#L1085-L1090">"Program headers not in the first page"</a>
+      </entry>
       <entry appid="233740" state="broken"   title="Organ Trail: Director's Cut"></entry>
       <entry appid="367450" state="broken"   title="Poly Bridge"></entry>
       <entry appid="219680" state="broken"   title="Proteus"></entry>
