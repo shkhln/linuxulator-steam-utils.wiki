@@ -392,7 +392,7 @@
         set launch options to <code>DBUS_SESSION_BUS_ADDRESS=nope %command%</code>
       </entry>
       <entry appid="38740"  title="EDGE"  state="playable">
-        set launch options to <code>LD_PRELOAD=${LD_PRELOAD}:pathfix.so %command%</code>
+        set launch options to <code>DBUS_SESSION_BUS_ADDRESS=nope LD_PRELOAD=${LD_PRELOAD}:pathfix.so %command%</code>
       </entry>
       <entry appid="248190" title="Knytt Underground"        state="playable"/>
       <entry appid="335120" title="Serpent in the Staglands" state="playable">leaves a core dump on exit</entry>

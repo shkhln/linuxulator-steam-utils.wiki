@@ -237,7 +237,7 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td><a href="https://store.steampowered.com/app/38740">EDGE</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-488924">playable</a></td>
     <td>Jan 2, 2021</td>
-    <td>set launch options to <code>LD_PRELOAD=${LD_PRELOAD}:pathfix.so %command%</code></td>
+    <td>set launch options to <code>DBUS_SESSION_BUS_ADDRESS=nope LD_PRELOAD=${LD_PRELOAD}:pathfix.so %command%</code></td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/400110">Else Heart.Break()</a></td>
