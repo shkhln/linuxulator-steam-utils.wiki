@@ -118,9 +118,9 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/26800">Braid</a></td>
-    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-461919">broken</a></td>
-    <td>May 6, 2020</td>
-    <td></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-488924">playable</a></td>
+    <td>Jan 2, 2021</td>
+    <td>set launch options to <code>DBUS_SESSION_BUS_ADDRESS=nope %command%</code></td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/204240">The Bridge</a></td>
@@ -235,9 +235,9 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/38740">EDGE</a></td>
-    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-461940">broken</a></td>
-    <td>May 6, 2020</td>
-    <td></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-488924">playable</a></td>
+    <td>Jan 2, 2021</td>
+    <td>set launch options to <code>LD_PRELOAD=${LD_PRELOAD}:pathfix.so %command%</code></td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/400110">Else Heart.Break()</a></td>
@@ -451,8 +451,8 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/248190">Knytt Underground</a></td>
-    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">broken</a></td>
-    <td>May 10, 2020</td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-488924">playable</a></td>
+    <td>Jan 2, 2021</td>
     <td></td>
   </tr>
   <tr>
@@ -608,7 +608,7 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
   <tr>
     <td><a href="https://store.steampowered.com/app/264560">Quest for Infamy</a></td>
     <td>playable</td>
-    <td>-</td>
+    <td>Jan 2, 2021</td>
     <td>made in AGS</td>
   </tr>
   <tr>
@@ -673,9 +673,9 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/335120">Serpent in the Staglands</a></td>
-    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">broken</a></td>
-    <td>May 10, 2020</td>
-    <td></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-488924">playable</a></td>
+    <td>Jan 2, 2021</td>
+    <td>leaves a core dump on exit</td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/294440">Shadowgate</a></td>
@@ -715,8 +715,8 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/209190">Stealth Bastard Deluxe</a></td>
-    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">broken</a></td>
-    <td>May 10, 2020</td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-488924">playable</a></td>
+    <td>Jan 2, 2021</td>
     <td></td>
   </tr>
   <tr>
@@ -727,8 +727,8 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/40800">Super Meat Boy</a></td>
-    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">broken</a></td>
-    <td>May 10, 2020</td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-488924">playable</a></td>
+    <td>Jan 2, 2021</td>
     <td></td>
   </tr>
   <tr>

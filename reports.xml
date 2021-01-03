@@ -16,9 +16,6 @@
       <entry appid="1089130" state="playable" title="Quake 2 RTX">
         restart X11 if you see <code>Assertion `buf->memory != VK_NULL_HANDLE'</code> error
       </entry>
-      <entry appid="264560" state="playable" title="Quest for Infamy">
-        made in AGS
-      </entry>
     </report>
 
     <report date="May 6, 2020">
@@ -56,6 +53,10 @@
       <entry appid="8870" state="broken" title="BioShock Infinite">
         32-bit, <a href="https://en.wikipedia.org/wiki/Virtual_Programming_(company)">eON</a>; movl %fs:0x18, %edx -> SIGNAL 11 (SIGSEGV) code=SEGV_MAPERR trapno=12 addr=0x18
       </entry>
+    </report>
+
+    <report date="Jan 2, 2021">
+      <entry appid="264560" state="playable" title="Quest for Infamy">made in AGS</entry>
     </report>
 
     <!-- dch@ -->
@@ -384,6 +385,19 @@
     <!-- scratchi -->
     <report source="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-488177", date="Dec 27, 2020">
       <entry appid="264340" state="playable" title="Major Mayhem"/>
+    </report>
+
+    <report source="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-488924" date="Jan 2, 2021">
+      <entry appid="26800"  title="Braid" state="playable">
+        set launch options to <code>DBUS_SESSION_BUS_ADDRESS=nope %command%</code>
+      </entry>
+      <entry appid="38740"  title="EDGE"  state="playable">
+        set launch options to <code>LD_PRELOAD=${LD_PRELOAD}:pathfix.so %command%</code>
+      </entry>
+      <entry appid="248190" title="Knytt Underground"        state="playable"/>
+      <entry appid="335120" title="Serpent in the Staglands" state="playable">leaves a core dump on exit</entry>
+      <entry appid="209190" title="Stealth Bastard Deluxe"   state="playable"/>
+      <entry appid="40800"  title="Super Meat Boy"           state="playable"/>
     </report>
   </reports>
 </compat>
