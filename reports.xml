@@ -399,5 +399,11 @@
       <entry appid="209190" title="Stealth Bastard Deluxe"   state="playable"/>
       <entry appid="40800"  title="Super Meat Boy"           state="playable"/>
     </report>
+
+    <!-- scratchi -->
+    <report source="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-489152", date="Jan 5, 2021">
+      <entry appid="355050" state="playable" title="Sky Force Anniversary"/>
+      <entry appid="667600" state="playable" title="Sky Force Reloaded"/>
+    </report>
   </reports>
 </compat>

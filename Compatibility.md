@@ -690,6 +690,18 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td></td>
   </tr>
   <tr>
+    <td><a href="https://store.steampowered.com/app/355050">Sky Force Anniversary</a></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-489152">playable</a></td>
+    <td>Jan 5, 2021</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><a href="https://store.steampowered.com/app/667600">Sky Force Reloaded</a></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-489152">playable</a></td>
+    <td>Jan 5, 2021</td>
+    <td></td>
+  </tr>
+  <tr>
     <td><a href="https://store.steampowered.com/app/235620">Small World</a></td>
     <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/12#issue-647003386">broken</a></td>
     <td>Jun 28, 2020</td>
