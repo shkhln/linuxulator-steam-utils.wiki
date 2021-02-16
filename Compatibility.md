@@ -384,6 +384,12 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/10#issuecomment-663812349">hangs on exit</a></td>
   </tr>
   <tr>
+    <td><a href="https://store.steampowered.com/app/291190">Heroes of Steel RPG</a></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-493905">playable</a></td>
+    <td>Feb 12, 2021</td>
+    <td></td>
+  </tr>
+  <tr>
     <td><a href="https://store.steampowered.com/app/389140">Horizon Chase Turbo</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-486819">playable</a></td>
     <td>Dec 13, 2020</td>
@@ -720,6 +726,18 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td></td>
   </tr>
   <tr>
+    <td><a href="https://store.steampowered.com/app/334270">Star Traders: 4X Empires</a></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-493905">playable</a></td>
+    <td>Feb 12, 2021</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><a href="https://store.steampowered.com/app/335620">Star Traders: Frontiers</a></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-493905">playable</a></td>
+    <td>Feb 12, 2021</td>
+    <td></td>
+  </tr>
+  <tr>
     <td><a href="https://store.steampowered.com/app/380150">Stasis</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">broken</a></td>
     <td>May 10, 2020</td>
@@ -772,6 +790,12 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/21">playable</a></td>
     <td>Jun 30, 2020</td>
     <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/10#issuecomment-663812349">hangs on exit</a></td>
+  </tr>
+  <tr>
+    <td><a href="https://store.steampowered.com/app/370020">Templar Battleforce</a></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-493905">playable</a></td>
+    <td>Feb 12, 2021</td>
+    <td></td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/105600">Terraria</a></td>

@@ -405,5 +405,13 @@
       <entry appid="355050" state="playable" title="Sky Force Anniversary"/>
       <entry appid="667600" state="playable" title="Sky Force Reloaded"/>
     </report>
+
+    <!-- watch.out -->
+    <report source="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-493905", date="Feb 12, 2021">
+      <entry appid="334270" state="playable" title="Star Traders: 4X Empires"/>
+      <entry appid="335620" state="playable" title="Star Traders: Frontiers"/>
+      <entry appid="291190" state="playable" title="Heroes of Steel RPG"/>
+      <entry appid="370020" state="playable" title="Templar Battleforce"/>
+    </report>
   </reports>
 </compat>
