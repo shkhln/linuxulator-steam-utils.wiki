@@ -39,6 +39,12 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td></td>
   </tr>
   <tr>
+    <td><a href="https://store.steampowered.com/app/270880">American Truck Simulator</a></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-496103">playable</a></td>
+    <td>Feb 25, 2021</td>
+    <td></td>
+  </tr>
+  <tr>
     <td><a href="https://store.steampowered.com/app/57300">Amnesia: The Dark Descent</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">playable</a></td>
     <td>May 10, 2020</td>
@@ -249,6 +255,12 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td><a href="https://store.steampowered.com/app/298630">The Escapists</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">playable</a></td>
     <td>May 10, 2020</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><a href="https://store.steampowered.com/app/227300">Euro Truck Simulator 2</a></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-496103">playable</a></td>
+    <td>Feb 25, 2021</td>
     <td></td>
   </tr>
   <tr>

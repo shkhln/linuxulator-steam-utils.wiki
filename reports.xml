@@ -413,5 +413,11 @@
       <entry appid="291190" state="playable" title="Heroes of Steel RPG"/>
       <entry appid="370020" state="playable" title="Templar Battleforce"/>
     </report>
+
+    <!-- gferenc88 -->
+    <report source="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-496103", date="Feb 25, 2021">
+      <entry appid="227300" state="playable" title="Euro Truck Simulator 2"/>
+      <entry appid="270880" state="playable" title="American Truck Simulator"/>
+    </report>
   </reports>
 </compat>
