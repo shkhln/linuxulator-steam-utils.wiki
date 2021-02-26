@@ -294,7 +294,7 @@
 
     <!-- netchild@ -->
     <report source="https://github.com/shkhln/linuxulator-steam-utils/issues/16#issuecomment-651696115" date="Jun 30, 2020">
-      <entry appid="620" state="playable" title="Portal 2">delete <code>Portal 2/bin/libSDL2-2.0.so.0</code></entry>
+      <entry appid="620" state="playable" title="Portal 2"/>
     </report>
 
     <!-- netchild@ -->
