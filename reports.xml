@@ -225,8 +225,12 @@
         needs testing with <code>LD_PRELOAD=${LD_PRELOAD}:monofix.so %command%</code>
       </entry>
       <entry appid="219680" state="broken"   title="Proteus"></entry>
-      <entry appid="107800" state="broken"   title="Rochard"></entry>
-      <entry appid="241600" state="broken"   title="Rogue Legacy"></entry>
+      <entry appid="107800" state="broken"   title="Rochard">
+        needs testing with <code>LD_PRELOAD=${LD_PRELOAD}:monofix.so %command%</code>
+      </entry>
+      <entry appid="241600" state="broken"   title="Rogue Legacy">
+        needs testing with <code>LD_PRELOAD=${LD_PRELOAD}:monofix.so %command%</code>
+      </entry>
       <entry appid="268870" state="broken"   title="Satellite Reign">
         needs testing with <code>LD_PRELOAD=${LD_PRELOAD}:monofix.so %command%</code>
       </entry>

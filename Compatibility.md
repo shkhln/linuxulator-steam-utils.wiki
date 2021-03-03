@@ -657,13 +657,13 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td><a href="https://store.steampowered.com/app/107800">Rochard</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">broken</a></td>
     <td>May 10, 2020</td>
-    <td></td>
+    <td>needs testing with <code>LD_PRELOAD=${LD_PRELOAD}:monofix.so %command%</code></td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/241600">Rogue Legacy</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">broken</a></td>
     <td>May 10, 2020</td>
-    <td></td>
+    <td>needs testing with <code>LD_PRELOAD=${LD_PRELOAD}:monofix.so %command%</code></td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/253790">Rymdkapsel</a></td>
