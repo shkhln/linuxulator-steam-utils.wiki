@@ -207,7 +207,9 @@
       <entry appid="254320" state="broken"   title="Duskers">
         needs testing with <code>LD_PRELOAD=${LD_PRELOAD}:monofix.so %command%</code>
       </entry>
-      <entry appid="274350" state="broken"   title="Dropsy"></entry>
+      <entry appid="274350" state="broken"   title="Dropsy">
+        needs testing with <code>LD_PRELOAD=${LD_PRELOAD}:monofix.so %command%</code>
+      </entry>
       <entry appid="233470" state="broken"   title="Evoland">"Flash Player PPAPI not detected"</entry>
       <entry appid="239820" state="broken"   title="Game Dev Tycoon"></entry>
       <entry appid="214770" state="broken"   title="Guacamelee! Gold Edition"></entry>
