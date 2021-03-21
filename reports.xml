@@ -457,5 +457,10 @@
       <entry appid="227300" state="playable" title="Euro Truck Simulator 2"/>
       <entry appid="270880" state="playable" title="American Truck Simulator"/>
     </report>
+
+    <!-- freqlabs@ -->
+    <report source="https://github.com/shkhln/linuxulator-steam-utils/issues/34", date="Mar 21, 2021">
+      <entry appid="362890" state="playable" title="Black Mesa"/>
+    </report>
   </reports>
 </compat>

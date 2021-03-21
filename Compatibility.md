@@ -93,6 +93,12 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td>32-bit, <a href="https://en.wikipedia.org/wiki/Virtual_Programming_(company)">eON</a>; movl %fs:0x18, %edx -> SIGNAL 11 (SIGSEGV) code=SEGV_MAPERR trapno=12 addr=0x18</td>
   </tr>
   <tr>
+    <td><a href="https://store.steampowered.com/app/362890">Black Mesa</a></td>
+    <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/34">playable</a></td>
+    <td>Mar 21, 2021</td>
+    <td></td>
+  </tr>
+  <tr>
     <td><a href="https://store.steampowered.com/app/80350">Blackwell Convergence</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">playable</a></td>
     <td>May 10, 2020</td>
