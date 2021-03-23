@@ -174,7 +174,7 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td><a href="https://store.steampowered.com/app/730">Counter-Strike: Global&nbsp;Offensive</a></td>
     <td>meh</td>
     <td>-</td>
-    <td>broken VAC, so only bot matches actually work</td>
+    <td>multiplayer works on FreeBSD >= 13; might cause issues with your Trust Factor</td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/203770">Crusader Kings&nbsp;2</a></td>
