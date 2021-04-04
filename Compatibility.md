@@ -828,6 +828,12 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td>set launch options to <code>DBUS_SESSION_BUS_ADDRESS=nope LD_PRELOAD=${LD_PRELOAD}:pathfix.so %command%</code></td>
   </tr>
   <tr>
+    <td><a href="https://store.steampowered.com/app/353640">Train Valley</a></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-504212">playable</a></td>
+    <td>Apr 4, 2021</td>
+    <td></td>
+  </tr>
+  <tr>
     <td><a href="https://store.steampowered.com/app/391540">Undertale</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">broken</a></td>
     <td>May 10, 2020</td>

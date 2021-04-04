@@ -462,5 +462,10 @@
     <report source="https://github.com/shkhln/linuxulator-steam-utils/issues/34", date="Mar 21, 2021">
       <entry appid="362890" state="playable" title="Black Mesa"/>
     </report>
+
+    <!-- scratchi -->
+    <report source="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-504212", date="Apr 4, 2021">
+      <entry appid="353640" state="playable" title="Train Valley"/>
+    </report>
   </reports>
 </compat>
