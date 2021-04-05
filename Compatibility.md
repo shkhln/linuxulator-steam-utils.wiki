@@ -222,6 +222,12 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     </td>
   </tr>
   <tr>
+    <td><a href="https://store.steampowered.com/app/219740">Don't Starve</a></td>
+    <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/37">playable</a></td>
+    <td>Apr 5, 2021</td>
+    <td></td>
+  </tr>
+  <tr>
     <td><a href="https://store.steampowered.com/app/274350">Dropsy</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">broken</a></td>
     <td>May 10, 2020</td>
@@ -690,6 +696,12 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td>needs testing with <code>LD_PRELOAD=${LD_PRELOAD}:monofix.so %command%</code></td>
   </tr>
   <tr>
+    <td><a href="https://store.steampowered.com/app/428830">Save the Dodos</a></td>
+    <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/40">playable</a></td>
+    <td>Apr 5, 2021</td>
+    <td></td>
+  </tr>
+  <tr>
     <td><a href="https://store.steampowered.com/app/564310">Serious Sam Fusion 2017 (beta)</a></td>
     <td>playable</td>
     <td>May 6, 2020</td>
@@ -822,6 +834,12 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td>needs testing with <code>LD_PRELOAD=${LD_PRELOAD}:monofix.so %command%</code></td>
   </tr>
   <tr>
+    <td><a href="https://store.steampowered.com/app/286000">Tooth and Tail</a></td>
+    <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/38">playable</a></td>
+    <td>Apr 5, 2021</td>
+    <td>set launch options to <code>LD_PRELOAD=${LD_PRELOAD}:monofix.so %command%</code></td>
+  </tr>
+  <tr>
     <td><a href="https://store.steampowered.com/app/200710">Torchlight 2</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462599">playable</a></td>
     <td>May 11, 2020</td>
@@ -844,6 +862,12 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">playable</a></td>
     <td>May 10, 2020</td>
     <td></td>
+  </tr>
+  <tr>
+    <td><a href="https://store.steampowered.com/app/1016920">Unrailed</a></td>
+    <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/39">broken</a></td>
+    <td>Apr 5, 2021</td>
+    <td><code>version `GLIBC_2.27' not found</code></td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/345180">Victor Vran</a></td>

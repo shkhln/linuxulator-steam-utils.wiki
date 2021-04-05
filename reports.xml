@@ -410,18 +410,18 @@
     </report>
 
     <!-- scratchi -->
-    <report source="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-481080", date="Oct 13, 2020">
+    <report source="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-481080" date="Oct 13, 2020">
       <entry appid="255710" state="playable" title="Cities: Skylines"/>
       <entry appid="253030" state="playable" title="Race The Sun"/>
     </report>
 
     <!-- scratchi -->
-    <report source="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-486819", date="Dec 13, 2020">
+    <report source="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-486819" date="Dec 13, 2020">
       <entry appid="389140" state="playable" title="Horizon Chase Turbo"/>
     </report>
 
     <!-- scratchi -->
-    <report source="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-488177", date="Dec 27, 2020">
+    <report source="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-488177" date="Dec 27, 2020">
       <entry appid="264340" state="playable" title="Major Mayhem"/>
     </report>
 
@@ -439,13 +439,13 @@
     </report>
 
     <!-- scratchi -->
-    <report source="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-489152", date="Jan 5, 2021">
+    <report source="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-489152" date="Jan 5, 2021">
       <entry appid="355050" state="playable" title="Sky Force Anniversary"/>
       <entry appid="667600" state="playable" title="Sky Force Reloaded"/>
     </report>
 
     <!-- watch.out -->
-    <report source="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-493905", date="Feb 12, 2021">
+    <report source="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-493905" date="Feb 12, 2021">
       <entry appid="334270" state="playable" title="Star Traders: 4X Empires"/>
       <entry appid="335620" state="playable" title="Star Traders: Frontiers"/>
       <entry appid="291190" state="playable" title="Heroes of Steel RPG"/>
@@ -453,19 +453,43 @@
     </report>
 
     <!-- gferenc88 -->
-    <report source="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-496103", date="Feb 25, 2021">
+    <report source="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-496103" date="Feb 25, 2021">
       <entry appid="227300" state="playable" title="Euro Truck Simulator 2"/>
       <entry appid="270880" state="playable" title="American Truck Simulator"/>
     </report>
 
     <!-- freqlabs@ -->
-    <report source="https://github.com/shkhln/linuxulator-steam-utils/issues/34", date="Mar 21, 2021">
+    <report source="https://github.com/shkhln/linuxulator-steam-utils/issues/34" date="Mar 21, 2021">
       <entry appid="362890" state="playable" title="Black Mesa"/>
     </report>
 
     <!-- scratchi -->
-    <report source="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-504212", date="Apr 4, 2021">
+    <report source="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-504212" date="Apr 4, 2021">
       <entry appid="353640" state="playable" title="Train Valley"/>
+    </report>
+
+    <!-- adridg@ -->
+    <report source="https://github.com/shkhln/linuxulator-steam-utils/issues/37" date="Apr 5, 2021">
+      <entry appid="219740" state="playable" title="Don't Starve"/>
+    </report>
+
+    <!-- adridg@ -->
+    <report source="https://github.com/shkhln/linuxulator-steam-utils/issues/38" date="Apr 5, 2021">
+      <entry appid="286000" state="playable" title="Tooth and Tail">
+        set launch options to <code>LD_PRELOAD=${LD_PRELOAD}:monofix.so %command%</code>
+      </entry>
+    </report>
+
+    <!-- adridg@ -->
+    <report source="https://github.com/shkhln/linuxulator-steam-utils/issues/39" date="Apr 5, 2021">
+      <entry appid="1016920" state="broken" title="Unrailed">
+        <code>version `GLIBC_2.27' not found</code>
+      </entry>
+    </report>
+
+    <!-- adridg@ -->
+    <report source="https://github.com/shkhln/linuxulator-steam-utils/issues/40" date="Apr 5, 2021">
+      <entry appid="428830" state="playable" title="Save the Dodos"/>
     </report>
   </reports>
 </compat>
