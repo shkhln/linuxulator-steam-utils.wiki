@@ -618,6 +618,12 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td></td>
   </tr>
   <tr>
+    <td><a href="https://store.steampowered.com/app/108600">Project Zomboid</a></td>
+    <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/42">playable</a></td>
+    <td>May 4, 2021</td>
+    <td></td>
+  </tr>
+  <tr>
     <td><a href="https://store.steampowered.com/app/219680">Proteus</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">broken</a></td>
     <td>May 10, 2020</td>

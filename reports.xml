@@ -491,5 +491,10 @@
     <report source="https://github.com/shkhln/linuxulator-steam-utils/issues/40" date="Apr 5, 2021">
       <entry appid="428830" state="playable" title="Save the Dodos"/>
     </report>
+
+    <!-- hunteroone -->
+    <report source="https://github.com/shkhln/linuxulator-steam-utils/issues/42" date="May 4, 2021">
+      <entry appid="108600" state="playable" title="Project Zomboid"/>
+    </report>
   </reports>
 </compat>
