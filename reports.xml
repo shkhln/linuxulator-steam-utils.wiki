@@ -314,13 +314,6 @@
     </report>
 
     <!-- netchild@ -->
-    <report source="https://github.com/shkhln/linuxulator-steam-utils/issues/14" date="Jun 28, 2020">
-      <entry appid="220200" state="broken" title="Kerbal Space Program">
-        needs testing with <code>LD_PRELOAD=${LD_PRELOAD}:monofix.so %command%</code>
-      </entry>
-    </report>
-
-    <!-- netchild@ -->
     <report source="https://github.com/shkhln/linuxulator-steam-utils/issues/17" date="Jun 28, 2020">
       <entry appid="1046030" state="broken" title="Islanders">hangs, needs testing with <code>LD_PRELOAD=${LD_PRELOAD}:monofix.so %command%</code></entry>
     </report>
@@ -495,6 +488,13 @@
     <!-- hunteroone -->
     <report source="https://github.com/shkhln/linuxulator-steam-utils/issues/42" date="May 4, 2021">
       <entry appid="108600" state="playable" title="Project Zomboid"/>
+    </report>
+
+    <!-- adridg@ -->
+    <report source="https://github.com/shkhln/linuxulator-steam-utils/issues/14#issuecomment-841658822" date="May 15, 2021">
+      <entry appid="220200" state="playable" title="Kerbal Space Program">
+        set launch options to <code>LD_PRELOAD=${LD_PRELOAD}:monofix.so %command%</code>
+      </entry>
     </report>
   </reports>
 </compat>

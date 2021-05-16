@@ -475,9 +475,9 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/220200">Kerbal Space Program</a></td>
-    <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/14">broken</a></td>
-    <td>Jun 28, 2020</td>
-    <td>needs testing with <code>LD_PRELOAD=${LD_PRELOAD}:monofix.so %command%</code></td>
+    <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/14#issuecomment-841658822">playable</a></td>
+    <td>May 15, 2021</td>
+    <td>set launch options to <code>LD_PRELOAD=${LD_PRELOAD}:monofix.so %command%</code></td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/248190">Knytt Underground</a></td>
