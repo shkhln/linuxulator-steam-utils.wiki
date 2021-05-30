@@ -496,5 +496,10 @@
         set launch options to <code>LD_PRELOAD=${LD_PRELOAD}:monofix.so %command%</code>
       </entry>
     </report>
+
+    <!-- hunteroone -->
+    <report source="https://github.com/shkhln/linuxulator-steam-utils/issues/45" date="May 30, 2021">
+      <entry appid="211820" state="playable" title="Starbound"/>
+    </report>
   </reports>
 </compat>
