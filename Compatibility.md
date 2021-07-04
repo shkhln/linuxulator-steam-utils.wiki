@@ -841,9 +841,9 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/105600">Terraria</a></td>
-    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">broken</a></td>
-    <td>May 10, 2020</td>
-    <td>needs testing with <code>LD_PRELOAD=${LD_PRELOAD}:monofix.so %command%</code></td>
+    <td>playable</td>
+    <td>Jul 4, 2021</td>
+    <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/44#issuecomment-873571416">"OpenAudioDevice failed"?</a></td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/286000">Tooth and Tail</a></td>
