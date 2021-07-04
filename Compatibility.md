@@ -666,6 +666,12 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td></td>
   </tr>
   <tr>
+    <td><a href="https://store.steampowered.com/app/391220">Rise of the Tomb Raider</a></td>
+    <td>playable</td>
+    <td>Mar 21, 2021</td>
+    <td>set launch options to <code>LD_PRELOAD=${LD_PRELOAD}:pathfix.so:webfix.so %command% -no-sandbox</code></td>
+  </tr>
+  <tr>
     <td><a href="https://store.steampowered.com/app/300380">Road Redemption</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-461940">meh</a></td>
     <td>May 6, 2020</td>
@@ -844,6 +850,12 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td>playable</td>
     <td>Jul 4, 2021</td>
     <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/44#issuecomment-873571416">"OpenAudioDevice failed"?</a></td>
+  </tr>
+  <tr>
+    <td><a href="https://store.steampowered.com/app/203160">Tomb Raider (2013)</a></td>
+    <td>playable</td>
+    <td>Jun 19, 2021</td>
+    <td></td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/286000">Tooth and Tail</a></td>
