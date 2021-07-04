@@ -487,9 +487,9 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/550">Left 4 Dead 2</a></td>
-    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-465872">meh</a></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-465872">playable</a></td>
     <td>Jun 10, 2020</td>
-    <td>broken VAC</td>
+    <td></td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/207170">Legend of Grimrock</a></td>
@@ -825,7 +825,7 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td><a href="https://store.steampowered.com/app/440">Team Fortress 2</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-465872">meh</a></td>
     <td>Jun 10, 2020</td>
-    <td>broken VAC</td>
+    <td>broken VAC?</td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/20">Team Fortress Classic</a></td>

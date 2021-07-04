@@ -276,8 +276,8 @@
 
     <!-- scratchi -->
     <report source="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-465872" date="Jun 10, 2020">
-      <entry appid="550" state="meh" title="Left 4 Dead 2">broken VAC</entry>
-      <entry appid="440" state="meh" title="Team Fortress 2">broken VAC</entry>
+      <entry appid="550" state="playable" title="Left 4 Dead 2"></entry>
+      <entry appid="440" state="meh" title="Team Fortress 2">broken VAC?</entry>
     </report>
 
     <!-- scratchi -->
