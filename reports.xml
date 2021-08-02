@@ -514,5 +514,12 @@
     <report source="https://github.com/shkhln/linuxulator-steam-utils/issues/45" date="May 30, 2021">
       <entry appid="211820" state="playable" title="Starbound"/>
     </report>
+
+    <!-- netthier -->
+    <report source="https://github.com/shkhln/linuxulator-steam-utils/issues/53" date="Aug 1, 2021">
+      <entry appid="333640" state="playable" title="Caves of Qud">
+        set launch options to <code>LD_PRELOAD=${LD_PRELOAD}:monofix.so %command%</code>
+      </entry>
+    </report>
   </reports>
 </compat>

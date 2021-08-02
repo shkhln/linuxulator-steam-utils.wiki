@@ -165,6 +165,12 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td></td>
   </tr>
   <tr>
+    <td><a href="https://store.steampowered.com/app/333640">Caves of Qud</a></td>
+    <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/53">playable</a></td>
+    <td>Aug 1, 2021</td>
+    <td>set launch options to <code>LD_PRELOAD=${LD_PRELOAD}:monofix.so %command%</code></td>
+  </tr>
+  <tr>
     <td><a href="https://store.steampowered.com/app/255710">Cities: Skylines</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-481080">playable</a></td>
     <td>Oct 13, 2020</td>
