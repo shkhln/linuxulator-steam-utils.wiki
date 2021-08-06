@@ -521,5 +521,17 @@
         set launch options to <code>LD_PRELOAD=${LD_PRELOAD}:monofix.so %command%</code>
       </entry>
     </report>
+
+    <!-- netthier -->
+    <report source="https://github.com/shkhln/linuxulator-steam-utils/issues/55" date="Aug 6, 2021">
+      <entry appid="367520" state="playable" title="Hollow Knight">
+        set launch options to <code>LD_PRELOAD=${LD_PRELOAD}:monofix.so %command%</code>
+      </entry>
+      <entry appid="504230" state="playable" title="Celeste"/>
+      <entry appid="257850" state="playable" title="Hyper Light Drifter"/>
+      <entry appid="427520" state="broken"   title="Factorio"/>
+      <entry appid="588650" state="broken"   title="Dead Cells"/>
+      <entry appid="716490" state="broken"   title="EXAPUNKS"/>
+    </report>
   </reports>
 </compat>

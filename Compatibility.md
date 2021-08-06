@@ -171,6 +171,12 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td>set launch options to <code>LD_PRELOAD=${LD_PRELOAD}:monofix.so %command%</code></td>
   </tr>
   <tr>
+    <td><a href="https://store.steampowered.com/app/504230">Celeste</a></td>
+    <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/55">playable</a></td>
+    <td>Aug 6, 2021</td>
+    <td></td>
+  </tr>
+  <tr>
     <td><a href="https://store.steampowered.com/app/255710">Cities: Skylines</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-481080">playable</a></td>
     <td>Oct 13, 2020</td>
@@ -198,6 +204,12 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td><a href="https://store.steampowered.com/app/262060">Darkest Dungeon</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462599">playable</a></td>
     <td>May 11, 2020</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><a href="https://store.steampowered.com/app/588650">Dead Cells</a></td>
+    <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/55">broken</a></td>
+    <td>Aug 6, 2021</td>
     <td></td>
   </tr>
   <tr>
@@ -264,6 +276,12 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td>set launch options to <code>DBUS_SESSION_BUS_ADDRESS=nope LD_PRELOAD=${LD_PRELOAD}:pathfix.so %command%</code></td>
   </tr>
   <tr>
+    <td><a href="https://store.steampowered.com/app/716490">EXAPUNKS</a></td>
+    <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/55">broken</a></td>
+    <td>Aug 6, 2021</td>
+    <td></td>
+  </tr>
+  <tr>
     <td><a href="https://store.steampowered.com/app/400110">Else Heart.Break()</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">playable</a></td>
     <td>May 10, 2020</td>
@@ -303,6 +321,12 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td><a href="https://store.steampowered.com/app/212680">FTL: Faster Than Light</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">playable</a></td>
     <td>May 10, 2020</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><a href="https://store.steampowered.com/app/427520">Factorio</a></td>
+    <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/55">broken</a></td>
+    <td>Aug 6, 2021</td>
     <td></td>
   </tr>
   <tr>
@@ -420,6 +444,12 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td></td>
   </tr>
   <tr>
+    <td><a href="https://store.steampowered.com/app/367520">Hollow Knight</a></td>
+    <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/55">playable</a></td>
+    <td>Aug 6, 2021</td>
+    <td>set launch options to <code>LD_PRELOAD=${LD_PRELOAD}:monofix.so %command%</code></td>
+  </tr>
+  <tr>
     <td><a href="https://store.steampowered.com/app/389140">Horizon Chase Turbo</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-486819">playable</a></td>
     <td>Dec 13, 2020</td>
@@ -442,6 +472,12 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">meh</a></td>
     <td>May 10, 2020</td>
     <td>no audio</td>
+  </tr>
+  <tr>
+    <td><a href="https://store.steampowered.com/app/257850">Hyper Light Drifter</a></td>
+    <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/55">playable</a></td>
+    <td>Aug 6, 2021</td>
+    <td></td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/321800">Icewind Dale: Enhanced Edition</a></td>
