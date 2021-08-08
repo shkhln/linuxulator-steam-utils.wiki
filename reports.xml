@@ -533,5 +533,29 @@
       <entry appid="588650" state="broken"   title="Dead Cells"/>
       <entry appid="716490" state="broken"   title="EXAPUNKS"/>
     </report>
+
+    <!-- netthier -->
+    <report source="https://github.com/shkhln/linuxulator-steam-utils/issues/57" date="Aug 8, 2021">
+      <entry appid="383870" state="playable" title="Firewatch"/>
+      <entry appid="413150" state="playable" title="Stardew Valley"/>
+      <entry appid="286160" state="playable" title="Tabletop Simulator">
+        set launch options to <code>LD_PRELOAD=${LD_PRELOAD}:monofix.so %command%</code>
+      </entry>
+      <entry appid="447530" state="playable" title="VA-11 Hall-A: Cyberpunk Bartender Action"/>
+      <entry appid="346010" state="playable" title="Besiege"/>
+      <entry appid="576030" state="playable" title="MHRD"/>
+      <entry appid="300570" state="playable" title="Infinifactory"/>
+      <entry appid="257510" state="playable" title="The Talos Principle"/>
+      <entry appid="370360" state="playable" title="TIS-100"/>
+      <entry appid="619150" state="playable" title="while True: learn()"/>
+      <entry appid="953490" state="playable" title="CARRION"/>
+      <entry appid="326460" state="playable" title="ShellShock Live"/>
+      <entry appid="282140" state="playable" title="SOMA"/>
+      <entry appid="690040" state="broken"   title="SUPERHOT: MIND CONTROL DELETE"/>
+      <entry appid="240720" state="broken"   title="Getting Over It with Bennett Foddy"/>
+      <entry appid="310560" state="broken"   title="DiRT Rally"/>
+      <entry appid="980610" state="broken"   title="Quaver"/>
+      <entry appid="20920"  state="broken"   title="The Witcher 2: Assassins of Kings Enhanced Edition"/>
+    </report>
   </reports>
 </compat>
