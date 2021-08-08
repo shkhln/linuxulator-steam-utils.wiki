@@ -52,7 +52,7 @@ table << (
 
 stats = {playable: 0, broken: 0, meh: 0}
 
-for letter, group in entries.values.sort_by{|e| e[:title].gsub(/^The /, '')}.group_by{|e| e[:title].gsub(/^The /, '').chars.first}
+for letter, group in entries.values.sort_by{|e| e[:title].gsub(/^The /, '').downcase}.group_by{|e| e[:title].gsub(/^The /, '').chars.first.upcase}
 
   for entry, i in group.each_with_index
 

@@ -21,12 +21,6 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td></td>
   </tr>
   <tr>
-    <td><a href="https://store.steampowered.com/app/407530">ARK: Survival Of The Fittest</a></td>
-    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-466574">playable</a></td>
-    <td>Jun 18, 2020</td>
-    <td></td>
-  </tr>
-  <tr>
     <td><a href="https://store.steampowered.com/app/474030">The Abbey of Crime Extensum</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-461915">playable</a></td>
     <td>May 6, 2020</td>
@@ -60,6 +54,12 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td><a href="https://store.steampowered.com/app/24420">Aquaria</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">playable</a></td>
     <td>May 10, 2020</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><a href="https://store.steampowered.com/app/407530">ARK: Survival Of The Fittest</a></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-466574">playable</a></td>
+    <td>Jun 18, 2020</td>
     <td></td>
   </tr>
   <tr>
@@ -153,16 +153,16 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td></td>
   </tr>
   <tr>
-    <td><a href="https://store.steampowered.com/app/953490">CARRION</a></td>
-    <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/57">playable</a></td>
-    <td>Aug 8, 2021</td>
-    <td></td>
-  </tr>
-  <tr>
     <td><a href="https://store.steampowered.com/app/95300">Capsized</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-461940">broken</a></td>
     <td>May 6, 2020</td>
     <td>needs testing with <code>LD_PRELOAD=${LD_PRELOAD}:monofix.so %command%</code></td>
+  </tr>
+  <tr>
+    <td><a href="https://store.steampowered.com/app/953490">CARRION</a></td>
+    <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/57">playable</a></td>
+    <td>Aug 8, 2021</td>
+    <td></td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/221810">The Cave</a></td>
@@ -294,12 +294,6 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td>set launch options to <code>DBUS_SESSION_BUS_ADDRESS=nope LD_PRELOAD=${LD_PRELOAD}:pathfix.so %command%</code></td>
   </tr>
   <tr>
-    <td><a href="https://store.steampowered.com/app/716490">EXAPUNKS</a></td>
-    <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/55">broken</a></td>
-    <td>Aug 6, 2021</td>
-    <td></td>
-  </tr>
-  <tr>
     <td><a href="https://store.steampowered.com/app/400110">Else Heart.Break()</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">playable</a></td>
     <td>May 10, 2020</td>
@@ -330,15 +324,9 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td>"Flash Player PPAPI not detected"</td>
   </tr>
   <tr>
-    <td><a href="https://store.steampowered.com/app/224760">FEZ</a></td>
-    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-461919">broken</a></td>
-    <td>May 6, 2020</td>
-    <td>needs testing with <code>LD_PRELOAD=${LD_PRELOAD}:monofix.so %command%</code></td>
-  </tr>
-  <tr>
-    <td><a href="https://store.steampowered.com/app/212680">FTL: Faster Than Light</a></td>
-    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">playable</a></td>
-    <td>May 10, 2020</td>
+    <td><a href="https://store.steampowered.com/app/716490">EXAPUNKS</a></td>
+    <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/55">broken</a></td>
+    <td>Aug 6, 2021</td>
     <td></td>
   </tr>
   <tr>
@@ -354,6 +342,12 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td></td>
   </tr>
   <tr>
+    <td><a href="https://store.steampowered.com/app/224760">FEZ</a></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-461919">broken</a></td>
+    <td>May 6, 2020</td>
+    <td>needs testing with <code>LD_PRELOAD=${LD_PRELOAD}:monofix.so %command%</code></td>
+  </tr>
+  <tr>
     <td><a href="https://store.steampowered.com/app/383870">Firewatch</a></td>
     <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/57">playable</a></td>
     <td>Aug 8, 2021</td>
@@ -364,6 +358,12 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">meh</a></td>
     <td>May 10, 2020</td>
     <td>no audio</td>
+  </tr>
+  <tr>
+    <td><a href="https://store.steampowered.com/app/212680">FTL: Faster Than Light</a></td>
+    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">playable</a></td>
+    <td>May 10, 2020</td>
+    <td></td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/239820">Game Dev Tycoon</a></td>
@@ -594,12 +594,6 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td></td>
   </tr>
   <tr>
-    <td><a href="https://store.steampowered.com/app/576030">MHRD</a></td>
-    <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/57">playable</a></td>
-    <td>Aug 8, 2021</td>
-    <td></td>
-  </tr>
-  <tr>
     <td><a href="https://store.steampowered.com/app/264340">Major Mayhem</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-488177">playable</a></td>
     <td>Dec 27, 2020</td>
@@ -622,6 +616,12 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td>broken</td>
     <td>May 7, 2020</td>
     <td><a href="https://github.com/freebsd/freebsd/blob/ed66bb4aaa1a8deb8e05ee526791cbeb36af21fa/sys/kern/imgact_elf.c#L1085-L1090">"Program headers not in the first page"</a></td>
+  </tr>
+  <tr>
+    <td><a href="https://store.steampowered.com/app/576030">MHRD</a></td>
+    <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/57">playable</a></td>
+    <td>Aug 8, 2021</td>
+    <td></td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/113020">Monaco</a></td>
@@ -786,18 +786,6 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td></td>
   </tr>
   <tr>
-    <td><a href="https://store.steampowered.com/app/282140">SOMA</a></td>
-    <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/57">playable</a></td>
-    <td>Aug 8, 2021</td>
-    <td></td>
-  </tr>
-  <tr>
-    <td><a href="https://store.steampowered.com/app/690040">SUPERHOT: MIND CONTROL DELETE</a></td>
-    <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/57">broken</a></td>
-    <td>Aug 8, 2021</td>
-    <td></td>
-  </tr>
-  <tr>
     <td><a href="https://store.steampowered.com/app/9480">Saints Row 2</a></td>
     <td>broken</td>
     <td>May 6, 2020</td>
@@ -862,6 +850,12 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/12#issue-647003386">broken</a></td>
     <td>Jun 28, 2020</td>
     <td>menu shows up, no video tutorial, crashes when trying to start a new game</td>
+  </tr>
+  <tr>
+    <td><a href="https://store.steampowered.com/app/282140">SOMA</a></td>
+    <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/57">playable</a></td>
+    <td>Aug 8, 2021</td>
+    <td></td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/107200">Space Pirates and Zombies</a></td>
@@ -930,6 +924,12 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td></td>
   </tr>
   <tr>
+    <td><a href="https://store.steampowered.com/app/690040">SUPERHOT: MIND CONTROL DELETE</a></td>
+    <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/57">broken</a></td>
+    <td>Aug 8, 2021</td>
+    <td></td>
+  </tr>
+  <tr>
     <td><a href="https://store.steampowered.com/app/464920">Surviving Mars</a></td>
     <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/11">playable</a></td>
     <td>Jun 28, 2020</td>
@@ -940,12 +940,6 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">broken</a></td>
     <td>May 10, 2020</td>
     <td>needs testing with <code>LD_PRELOAD=${LD_PRELOAD}:monofix.so %command%</code></td>
-  </tr>
-  <tr>
-    <td><a href="https://store.steampowered.com/app/370360">TIS-100</a></td>
-    <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/57">playable</a></td>
-    <td>Aug 8, 2021</td>
-    <td></td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/286160">Tabletop Simulator</a></td>
@@ -982,6 +976,12 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td>playable</td>
     <td>Jul 4, 2021</td>
     <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/44#issuecomment-873571416">"OpenAudioDevice failed"?</a></td>
+  </tr>
+  <tr>
+    <td><a href="https://store.steampowered.com/app/370360">TIS-100</a></td>
+    <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/57">playable</a></td>
+    <td>Aug 8, 2021</td>
+    <td></td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/203160">Tomb Raider (2013)</a></td>
@@ -1050,6 +1050,12 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td></td>
   </tr>
   <tr>
+    <td><a href="https://store.steampowered.com/app/619150">while True: learn()</a></td>
+    <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/57">playable</a></td>
+    <td>Aug 8, 2021</td>
+    <td></td>
+  </tr>
+  <tr>
     <td><a href="https://store.steampowered.com/app/20920">The Witcher 2: Assassins of Kings Enhanced Edition</a></td>
     <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/57">broken</a></td>
     <td>Aug 8, 2021</td>
@@ -1060,11 +1066,5 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-449904">playable</a></td>
     <td>Jan&nbsp;14, 2020</td>
     <td>set launch options to <code>LD_PRELOAD=${LD_PRELOAD}:webfix.so %command% --no-sandbox</code></td>
-  </tr>
-  <tr>
-    <td><a href="https://store.steampowered.com/app/619150">while True: learn()</a></td>
-    <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/57">playable</a></td>
-    <td>Aug 8, 2021</td>
-    <td></td>
   </tr>
 </table>
