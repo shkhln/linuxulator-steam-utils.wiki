@@ -264,6 +264,12 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td></td>
   </tr>
   <tr>
+    <td><a href="https://store.steampowered.com/app/1046930">Dota Underlords</a></td>
+    <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/66">broken</a></td>
+    <td>Oct 31, 2021</td>
+    <td>requires EPOLLEXCLUSIVE</td>
+  </tr>
+  <tr>
     <td><a href="https://store.steampowered.com/app/274350">Dropsy</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">broken</a></td>
     <td>May 10, 2020</td>
