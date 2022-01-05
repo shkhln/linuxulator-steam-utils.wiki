@@ -218,7 +218,7 @@
       <entry appid="107100" state="broken"   title="Bastion">
         needs testing with <code>LD_PRELOAD=${LD_PRELOAD}:monofix.so %command%</code>
       </entry>
-      <entry appid="214340" state="broken"   title="Deponia">should work on CURRENT</entry>
+      <entry appid="214340" state="broken"   title="Deponia">should work on FreeBSD 13</entry>
       <entry appid="260730" state="broken"   title="Desperados: Wanted Dead or Alive">"version GLIBCXX_3.4.21 not defined in file libstdc++.so.6"</entry>
       <entry appid="254320" state="broken"   title="Duskers">
         needs testing with <code>LD_PRELOAD=${LD_PRELOAD}:monofix.so %command%</code>
@@ -228,7 +228,9 @@
       </entry>
       <entry appid="233470" state="broken"   title="Evoland">"Flash Player PPAPI not detected"</entry>
       <entry appid="239820" state="broken"   title="Game Dev Tycoon"></entry>
-      <entry appid="214770" state="broken"   title="Guacamelee! Gold Edition"></entry>
+      <entry appid="214770" state="broken"   title="Guacamelee! Gold Edition">
+        <a href="https://github.com/freebsd/freebsd/blob/ed66bb4aaa1a8deb8e05ee526791cbeb36af21fa/sys/kern/imgact_elf.c#L1085-L1090">"Program headers not in the first page"</a>
+      </entry>
       <entry appid="241320" state="broken"   title="Ittle Dew">
         needs testing with <code>LD_PRELOAD=${LD_PRELOAD}:monofix.so %command%</code>
       </entry>

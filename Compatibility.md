@@ -234,7 +234,7 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td><a href="https://store.steampowered.com/app/214340">Deponia</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">broken</a></td>
     <td>May 10, 2020</td>
-    <td>should work on CURRENT</td>
+    <td>should work on FreeBSD 13</td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/260730">Desperados: Wanted Dead or Alive</a></td>
@@ -399,7 +399,7 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td><a href="https://store.steampowered.com/app/214770">Guacamelee! Gold Edition</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">broken</a></td>
     <td>May 10, 2020</td>
-    <td></td>
+    <td><a href="https://github.com/freebsd/freebsd/blob/ed66bb4aaa1a8deb8e05ee526791cbeb36af21fa/sys/kern/imgact_elf.c#L1085-L1090">"Program headers not in the first page"</a></td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/206190">Gunpoint</a></td>
