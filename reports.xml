@@ -564,5 +564,10 @@
     <report source="https://github.com/shkhln/linuxulator-steam-utils/issues/66" date="Oct 31, 2021">
       <entry appid="1046930" state="broken" title="Dota Underlords">requires EPOLLEXCLUSIVE</entry>
     </report>
+
+    <!-- BostonBSD -->
+    <report source="https://github.com/shkhln/linuxulator-steam-utils/issues/80" date="Feb 14, 2022">
+      <entry appid="10500" state="playable" title="Total War: EMPIRE - Definitive Edition"/>
+    </report>
   </reports>
 </compat>
