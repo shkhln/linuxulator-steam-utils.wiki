@@ -569,5 +569,11 @@
     <report source="https://github.com/shkhln/linuxulator-steam-utils/issues/80" date="Feb 14, 2022">
       <entry appid="10500" state="playable" title="Total War: EMPIRE - Definitive Edition"/>
     </report>
+
+    <!-- SineLaude -->
+    <report source="https://github.com/shkhln/linuxulator-steam-utils/issues/97" date="Oct 24, 2022">
+      <entry appid="400"    state="playable" title="Portal"/>
+      <entry appid="504210" state="playable" title="SHENZHEN I/O"/>
+    </report>
   </reports>
 </compat>

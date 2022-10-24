@@ -696,6 +696,12 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td>needs testing with <code>LD_PRELOAD=${LD_PRELOAD}:monofix.so %command%</code></td>
   </tr>
   <tr>
+    <td><a href="https://store.steampowered.com/app/400">Portal</a></td>
+    <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/97">playable</a></td>
+    <td>Oct 24, 2022</td>
+    <td></td>
+  </tr>
+  <tr>
     <td><a href="https://store.steampowered.com/app/620">Portal 2</a></td>
     <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/16#issuecomment-651696115">playable</a></td>
     <td>Jun 30, 2020</td>
@@ -837,6 +843,12 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td><a href="https://store.steampowered.com/app/326460">ShellShock Live</a></td>
     <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/57">playable</a></td>
     <td>Aug 8, 2021</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><a href="https://store.steampowered.com/app/504210">SHENZHEN I/O</a></td>
+    <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/97">playable</a></td>
+    <td>Oct 24, 2022</td>
     <td></td>
   </tr>
   <tr>
