@@ -882,6 +882,12 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td></td>
   </tr>
   <tr>
+    <td><a href="https://store.steampowered.com/app/92800">SpaceChem</a></td>
+    <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/101">playable</a></td>
+    <td>Dec 1, 2022</td>
+    <td></td>
+  </tr>
+  <tr>
     <td><a href="https://store.steampowered.com/app/212070">Star Conflict</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-461228">playable</a></td>
     <td>May&nbsp;1, 2020</td>

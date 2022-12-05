@@ -575,5 +575,10 @@
       <entry appid="400"    state="playable" title="Portal"/>
       <entry appid="504210" state="playable" title="SHENZHEN I/O"/>
     </report>
+
+    <!-- 99kaits -->
+    <report source="https://github.com/shkhln/linuxulator-steam-utils/issues/101" date="Dec 1, 2022">
+      <entry appid="92800" state="playable" title="SpaceChem"/>
+    </report>
   </reports>
 </compat>
