@@ -580,5 +580,10 @@
     <report source="https://github.com/shkhln/linuxulator-steam-utils/issues/101" date="Dec 1, 2022">
       <entry appid="92800" state="playable" title="SpaceChem"/>
     </report>
+
+    <!-- drobban -->
+    <report source="https://github.com/shkhln/linuxulator-steam-utils/issues/109" date="Mar 18, 2023">
+      <entry appid="304410" state="playable" title="Hexcells Infinite"/>
+    </report>
   </reports>
 </compat>

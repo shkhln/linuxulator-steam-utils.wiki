@@ -480,6 +480,12 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td></td>
   </tr>
   <tr>
+    <td><a href="https://store.steampowered.com/app/304410">Hexcells Infinite</a></td>
+    <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/109">playable</a></td>
+    <td>Mar 18, 2023</td>
+    <td></td>
+  </tr>
+  <tr>
     <td><a href="https://store.steampowered.com/app/367520">Hollow Knight</a></td>
     <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/55">playable</a></td>
     <td>Aug 6, 2021</td>
