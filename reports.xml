@@ -10,11 +10,20 @@
       <entry appid="70"      state="playable" title="Half-Life">
         <a href="https://github.com/shkhln/linuxulator-steam-utils/issues/10#issuecomment-663812349">hangs on exit</a>
       </entry>
-      <entry appid="220"     state="playable" title="Half-Life 2">
-        <a href="https://github.com/shkhln/linuxulator-steam-utils/issues/10#issuecomment-663812349">hangs on exit</a>
-      </entry>
       <entry appid="1089130" state="playable" title="Quake 2 RTX">
         restart X11 if you see <code>Assertion `buf->memory != VK_NULL_HANDLE'</code> error
+      </entry>
+    </report>
+
+    <report date="Apr 10, 2023">
+      <entry appid="220" state="playable" title="Half-Life 2">
+        <a href="https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=267616">broken on FreeBSD 13.1</a>
+      </entry>
+      <entry appid="380" state="playable" title="Half-Life 2: Episode One">
+        <a href="https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=267616">broken on FreeBSD 13.1</a>
+      </entry>
+      <entry appid="420" state="playable" title="Half-Life 2: Episode Two">
+        <a href="https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=267616">broken on FreeBSD 13.1</a>
       </entry>
     </report>
 
@@ -382,22 +391,8 @@
     </report>
 
     <!-- netchild@ -->
-    <report source="https://github.com/shkhln/linuxulator-steam-utils/issues/27" date="Jun 30, 2020">
-      <entry appid="420" state="playable" title="Half-Life 2: Episode Two">
-        <a href="https://github.com/shkhln/linuxulator-steam-utils/issues/10#issuecomment-663812349">hangs on exit</a>
-      </entry>
-    </report>
-
-    <!-- netchild@ -->
     <report source="https://github.com/shkhln/linuxulator-steam-utils/issues/28" date="Jun 30, 2020">
       <entry appid="340" state="playable" title="Half-Life 2: Lost Coast">
-        <a href="https://github.com/shkhln/linuxulator-steam-utils/issues/10#issuecomment-663812349">hangs on exit</a>
-      </entry>
-    </report>
-
-    <!-- netchild@ -->
-    <report source="https://github.com/shkhln/linuxulator-steam-utils/issues/29" date="Jun 30, 2020">
-      <entry appid="380" state="playable" title="Half-Life 2: Episode One">
         <a href="https://github.com/shkhln/linuxulator-steam-utils/issues/10#issuecomment-663812349">hangs on exit</a>
       </entry>
     </report>
