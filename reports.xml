@@ -51,10 +51,9 @@
       </entry>
     </report>
 
-    <report date="Jun 13, 2020">
-      <entry appid="337000" state="broken" title="Deus Ex: Mankind Divided">
-        set launch options to <code>LD_PRELOAD=${LD_PRELOAD}:pathfix.so:webfix.so %command% --no-sandbox</code>;
-        unstable, seems to crash right after FUTEX_LOCK_PI_PRIVATE
+    <report date="Jul 2, 2023">
+      <entry appid="337000" state="playable" title="Deus Ex: Mankind Divided">
+        set launch options to <code>%command% --no-sandbox</code>
       </entry>
     </report>
 

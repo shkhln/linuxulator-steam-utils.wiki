@@ -244,12 +244,9 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/337000">Deus Ex: Mankind Divided</a></td>
-    <td>broken</td>
-    <td>Jun 13, 2020</td>
-    <td>
-      set launch options to <code>LD_PRELOAD=${LD_PRELOAD}:pathfix.so:webfix.so %command% --no-sandbox</code>;
-      unstable, seems to crash right after FUTEX_LOCK_PI_PRIVATE
-    </td>
+    <td>playable</td>
+    <td>Jul 2, 2023</td>
+    <td>set launch options to <code>%command% --no-sandbox</code></td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/310560">DiRT Rally</a></td>
