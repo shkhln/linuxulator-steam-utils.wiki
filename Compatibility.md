@@ -250,9 +250,9 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/310560">DiRT Rally</a></td>
-    <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/57">broken</a></td>
-    <td>Aug 8, 2021</td>
-    <td></td>
+    <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/115">playable</a></td>
+    <td>Jul 6, 2023</td>
+    <td>switch to the beta by using following code: feraldirtsupport</td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/219740">Don't Starve</a></td>
@@ -1062,6 +1062,12 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td><a href="https://store.steampowered.com/app/447530">VA-11 Hall-A: Cyberpunk Bartender Action</a></td>
     <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/57">playable</a></td>
     <td>Aug 8, 2021</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td><a href="https://store.steampowered.com/app/323220">Vagante</a></td>
+    <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/114">playable</a></td>
+    <td>Jul 6, 2023</td>
     <td></td>
   </tr>
   <tr>

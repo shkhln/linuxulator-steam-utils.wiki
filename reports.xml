@@ -579,5 +579,15 @@
     <report source="https://github.com/shkhln/linuxulator-steam-utils/issues/109" date="Mar 18, 2023">
       <entry appid="304410" state="playable" title="Hexcells Infinite"/>
     </report>
+
+    <!-- anixedn -->
+    <report source="https://github.com/shkhln/linuxulator-steam-utils/issues/114" date="Jul 6, 2023">
+      <entry appid="323220" state="playable" title="Vagante"/>
+    </report>
+
+    <!--  LukeHack  -->
+    <report source="https://github.com/shkhln/linuxulator-steam-utils/issues/115" date="Jul 6, 2023">
+      <entry appid="310560" state="playable" title="DiRT Rally">switch to the beta by using following code: feraldirtsupport</entry>
+    </report>
   </reports>
 </compat>
