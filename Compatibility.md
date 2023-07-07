@@ -12,7 +12,7 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td><a href="https://store.steampowered.com/app/330820">2064: Read Only Memories</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">broken</a></td>
     <td>May 10, 2020</td>
-    <td>needs testing with <code>LD_PRELOAD=${LD_PRELOAD}:monofix.so %command%</code></td>
+    <td>needs testing with FreeBSD 13.2</td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/234940">The 39 Steps</a></td>
@@ -66,7 +66,7 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td><a href="https://store.steampowered.com/app/332200">Axiom Verge</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">broken</a></td>
     <td>May 10, 2020</td>
-    <td>needs testing with <code>LD_PRELOAD=${LD_PRELOAD}:monofix.so %command%</code></td>
+    <td>needs testing with FreeBSD 13.2</td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/257350">Baldur's Gate 2: Enhanced Edition</a></td>
@@ -84,7 +84,7 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td><a href="https://store.steampowered.com/app/107100">Bastion</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">broken</a></td>
     <td>May 10, 2020</td>
-    <td>needs testing with <code>LD_PRELOAD=${LD_PRELOAD}:monofix.so %command%</code></td>
+    <td>needs testing with FreeBSD 13.2</td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/346010">Besiege</a></td>
@@ -156,7 +156,7 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td><a href="https://store.steampowered.com/app/95300">Capsized</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-461940">broken</a></td>
     <td>May 6, 2020</td>
-    <td>needs testing with <code>LD_PRELOAD=${LD_PRELOAD}:monofix.so %command%</code></td>
+    <td>needs testing with FreeBSD 13.2</td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/953490">CARRION</a></td>
@@ -180,7 +180,7 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td><a href="https://store.steampowered.com/app/333640">Caves of Qud</a></td>
     <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/53">playable</a></td>
     <td>Aug 1, 2021</td>
-    <td>set launch options to <code>LD_PRELOAD=${LD_PRELOAD}:monofix.so %command%</code></td>
+    <td></td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/504230">Celeste</a></td>
@@ -270,19 +270,19 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td><a href="https://store.steampowered.com/app/274350">Dropsy</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">broken</a></td>
     <td>May 10, 2020</td>
-    <td>needs testing with <code>LD_PRELOAD=${LD_PRELOAD}:monofix.so %command%</code></td>
+    <td>needs testing with FreeBSD 13.2</td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/254320">Duskers</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">broken</a></td>
     <td>May 10, 2020</td>
-    <td>needs testing with <code>LD_PRELOAD=${LD_PRELOAD}:monofix.so %command%</code></td>
+    <td>needs testing with FreeBSD 13.2</td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/236090">Dust: An Elysian Tail</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-461919">broken</a></td>
     <td>May 6, 2020</td>
-    <td>needs testing with <code>LD_PRELOAD=${LD_PRELOAD}:monofix.so %command%</code></td>
+    <td>needs testing with FreeBSD 13.2</td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/239140">Dying Light</a></td>
@@ -348,7 +348,7 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td><a href="https://store.steampowered.com/app/224760">FEZ</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-461919">broken</a></td>
     <td>May 6, 2020</td>
-    <td>needs testing with <code>LD_PRELOAD=${LD_PRELOAD}:monofix.so %command%</code></td>
+    <td>needs testing with FreeBSD 13.2</td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/383870">Firewatch</a></td>
@@ -486,7 +486,7 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td><a href="https://store.steampowered.com/app/367520">Hollow Knight</a></td>
     <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/55">playable</a></td>
     <td>Aug 6, 2021</td>
-    <td>set launch options to <code>LD_PRELOAD=${LD_PRELOAD}:monofix.so %command%</code></td>
+    <td></td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/389140">Horizon Chase Turbo</a></td>
@@ -534,13 +534,13 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td><a href="https://store.steampowered.com/app/1046030">Islanders</a></td>
     <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/17">broken</a></td>
     <td>Jun 28, 2020</td>
-    <td>hangs, needs testing with <code>LD_PRELOAD=${LD_PRELOAD}:monofix.so %command%</code></td>
+    <td>hangs, needs testing with FreeBSD 13.2</td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/241320">Ittle Dew</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">broken</a></td>
     <td>May 10, 2020</td>
-    <td>needs testing with <code>LD_PRELOAD=${LD_PRELOAD}:monofix.so %command%</code></td>
+    <td>needs testing with FreeBSD 13.2</td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/283270">Jagged Alliance 1: Gold Edition</a></td>
@@ -564,7 +564,7 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td><a href="https://store.steampowered.com/app/220200">Kerbal Space Program</a></td>
     <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/14#issuecomment-841658822">playable</a></td>
     <td>May 15, 2021</td>
-    <td>set launch options to <code>LD_PRELOAD=${LD_PRELOAD}:monofix.so %command%</code></td>
+    <td></td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/248190">Knytt Underground</a></td>
@@ -594,7 +594,7 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td><a href="https://store.steampowered.com/app/261530">Lifeless Planet Premier Edition</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">broken</a></td>
     <td>May 10, 2020</td>
-    <td>needs testing with <code>LD_PRELOAD=${LD_PRELOAD}:monofix.so %command%</code></td>
+    <td>needs testing with FreeBSD 13.2</td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/48000">Limbo</a></td>
@@ -666,7 +666,7 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td><a href="https://store.steampowered.com/app/233740">Organ Trail: Director's Cut</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">broken</a></td>
     <td>May 10, 2020</td>
-    <td>needs testing with <code>LD_PRELOAD=${LD_PRELOAD}:monofix.so %command%</code></td>
+    <td>needs testing with FreeBSD 13.2</td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/239030">Papers, Please</a></td>
@@ -696,7 +696,7 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td><a href="https://store.steampowered.com/app/367450">Poly Bridge</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">broken</a></td>
     <td>May 10, 2020</td>
-    <td>needs testing with <code>LD_PRELOAD=${LD_PRELOAD}:monofix.so %command%</code></td>
+    <td>needs testing with FreeBSD 13.2</td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/400">Portal</a></td>
@@ -786,13 +786,13 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td><a href="https://store.steampowered.com/app/107800">Rochard</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">broken</a></td>
     <td>May 10, 2020</td>
-    <td>needs testing with <code>LD_PRELOAD=${LD_PRELOAD}:monofix.so %command%</code></td>
+    <td>needs testing with FreeBSD 13.2</td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/241600">Rogue Legacy</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">broken</a></td>
     <td>May 10, 2020</td>
-    <td>needs testing with <code>LD_PRELOAD=${LD_PRELOAD}:monofix.so %command%</code></td>
+    <td>needs testing with FreeBSD 13.2</td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/253790">Rymdkapsel</a></td>
@@ -810,7 +810,7 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td><a href="https://store.steampowered.com/app/268870">Satellite Reign</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">broken</a></td>
     <td>May 10, 2020</td>
-    <td>needs testing with <code>LD_PRELOAD=${LD_PRELOAD}:monofix.so %command%</code></td>
+    <td>needs testing with FreeBSD 13.2</td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/428830">Save the Dodos</a></td>
@@ -840,7 +840,7 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td><a href="https://store.steampowered.com/app/234650">Shadowrun Returns</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-461919">broken</a></td>
     <td>May 6, 2020</td>
-    <td>needs testing with <code>LD_PRELOAD=${LD_PRELOAD}:monofix.so %command%</code></td>
+    <td>needs testing with FreeBSD 13.2</td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/326460">ShellShock Live</a></td>
@@ -966,13 +966,13 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td><a href="https://store.steampowered.com/app/231160">The Swapper</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">broken</a></td>
     <td>May 10, 2020</td>
-    <td>needs testing with <code>LD_PRELOAD=${LD_PRELOAD}:monofix.so %command%</code></td>
+    <td>needs testing with FreeBSD 13.2</td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/286160">Tabletop Simulator</a></td>
     <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/57">playable</a></td>
     <td>Aug 8, 2021</td>
-    <td>set launch options to <code>LD_PRELOAD=${LD_PRELOAD}:monofix.so %command%</code></td>
+    <td></td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/257510">The Talos Principle</a></td>
@@ -1020,7 +1020,7 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td><a href="https://store.steampowered.com/app/286000">Tooth and Tail</a></td>
     <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/38">playable</a></td>
     <td>Apr 5, 2021</td>
-    <td>set launch options to <code>LD_PRELOAD=${LD_PRELOAD}:monofix.so %command%</code></td>
+    <td></td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/200710">Torchlight 2</a></td>

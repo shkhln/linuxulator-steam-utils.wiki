@@ -112,10 +112,10 @@
       <entry appid="26800"  state="broken" title="Braid"/>
       <entry appid="200900" state="broken" title="Cave Story+"/>
       <entry appid="236090" state="broken" title="Dust: An Elysian Tail">
-        needs testing with <code>LD_PRELOAD=${LD_PRELOAD}:monofix.so %command%</code>
+        needs testing with FreeBSD 13.2
       </entry>
       <entry appid="224760" state="broken" title="FEZ">
-        needs testing with <code>LD_PRELOAD=${LD_PRELOAD}:monofix.so %command%</code>
+        needs testing with FreeBSD 13.2
       </entry>
       <entry appid="214560" state="broken" title="Mark of the Ninja">
         freeze at loading screen
@@ -124,7 +124,7 @@
         no sound
       </entry>
       <entry appid="234650" state="broken" title="Shadowrun Returns">
-        needs testing with <code>LD_PRELOAD=${LD_PRELOAD}:monofix.so %command%</code>
+        needs testing with FreeBSD 13.2
       </entry>
     </report>
 
@@ -132,7 +132,7 @@
     <report source="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-461940" date="May 6, 2020">
       <entry appid="219890" state="playable" title="Antichamber"/>
       <entry appid="95300"  state="broken"   title="Capsized">
-        needs testing with <code>LD_PRELOAD=${LD_PRELOAD}:monofix.so %command%</code>
+        needs testing with FreeBSD 13.2
       </entry>
       <entry appid="38740"  state="broken"   title="EDGE"/>
       <entry appid="33680"  state="broken"   title="Eversion"/>
@@ -218,21 +218,21 @@
       <entry appid="227200" state="playable" title="Waking Mars"></entry>
       <entry appid="259130" state="playable" title="Wasteland 1 - The Original Classic"></entry>
       <entry appid="330820" state="broken"   title="2064: Read Only Memories">
-        needs testing with <code>LD_PRELOAD=${LD_PRELOAD}:monofix.so %command%</code>
+        needs testing with FreeBSD 13.2
       </entry>
       <entry appid="332200" state="broken"   title="Axiom Verge">
-        needs testing with <code>LD_PRELOAD=${LD_PRELOAD}:monofix.so %command%</code>
+        needs testing with FreeBSD 13.2
       </entry>
       <entry appid="107100" state="broken"   title="Bastion">
-        needs testing with <code>LD_PRELOAD=${LD_PRELOAD}:monofix.so %command%</code>
+        needs testing with FreeBSD 13.2
       </entry>
       <entry appid="214340" state="broken"   title="Deponia">should work on FreeBSD 13</entry>
       <entry appid="260730" state="broken"   title="Desperados: Wanted Dead or Alive">"version GLIBCXX_3.4.21 not defined in file libstdc++.so.6"</entry>
       <entry appid="254320" state="broken"   title="Duskers">
-        needs testing with <code>LD_PRELOAD=${LD_PRELOAD}:monofix.so %command%</code>
+        needs testing with FreeBSD 13.2
       </entry>
       <entry appid="274350" state="broken"   title="Dropsy">
-        needs testing with <code>LD_PRELOAD=${LD_PRELOAD}:monofix.so %command%</code>
+        needs testing with FreeBSD 13.2
       </entry>
       <entry appid="233470" state="broken"   title="Evoland">"Flash Player PPAPI not detected"</entry>
       <entry appid="239820" state="broken"   title="Game Dev Tycoon"></entry>
@@ -240,40 +240,40 @@
         <a href="https://github.com/freebsd/freebsd/blob/ed66bb4aaa1a8deb8e05ee526791cbeb36af21fa/sys/kern/imgact_elf.c#L1085-L1090">"Program headers not in the first page"</a>
       </entry>
       <entry appid="241320" state="broken"   title="Ittle Dew">
-        needs testing with <code>LD_PRELOAD=${LD_PRELOAD}:monofix.so %command%</code>
+        needs testing with FreeBSD 13.2
       </entry>
       <entry appid="248190" state="broken"   title="Knytt Underground"></entry>
       <entry appid="99700"  state="broken"   title="NightSky">
         <a href="https://github.com/freebsd/freebsd/blob/ed66bb4aaa1a8deb8e05ee526791cbeb36af21fa/sys/kern/imgact_elf.c#L1085-L1090">"Program headers not in the first page"</a>
       </entry>
       <entry appid="233740" state="broken"   title="Organ Trail: Director's Cut">
-        needs testing with <code>LD_PRELOAD=${LD_PRELOAD}:monofix.so %command%</code>
+        needs testing with FreeBSD 13.2
       </entry>
       <entry appid="367450" state="broken"   title="Poly Bridge">
-        needs testing with <code>LD_PRELOAD=${LD_PRELOAD}:monofix.so %command%</code>
+        needs testing with FreeBSD 13.2
       </entry>
       <entry appid="219680" state="broken"   title="Proteus"></entry>
       <entry appid="107800" state="broken"   title="Rochard">
-        needs testing with <code>LD_PRELOAD=${LD_PRELOAD}:monofix.so %command%</code>
+        needs testing with FreeBSD 13.2
       </entry>
       <entry appid="241600" state="broken"   title="Rogue Legacy">
-        needs testing with <code>LD_PRELOAD=${LD_PRELOAD}:monofix.so %command%</code>
+        needs testing with FreeBSD 13.2
       </entry>
       <entry appid="268870" state="broken"   title="Satellite Reign">
-        needs testing with <code>LD_PRELOAD=${LD_PRELOAD}:monofix.so %command%</code>
+        needs testing with FreeBSD 13.2
       </entry>
       <entry appid="335120" state="broken"   title="Serpent in the Staglands"></entry>
       <entry appid="40800"  state="broken"   title="Super Meat Boy"></entry>
       <entry appid="380150" state="broken"   title="Stasis"></entry>
       <entry appid="209190" state="broken"   title="Stealth Bastard Deluxe"></entry>
       <entry appid="231160" state="broken"   title="The Swapper">
-        needs testing with <code>LD_PRELOAD=${LD_PRELOAD}:monofix.so %command%</code>
+        needs testing with FreeBSD 13.2
       </entry>
       <entry appid="391540" state="broken"   title="Undertale"></entry>
       <entry appid="299780" state="broken"   title="Noir Syndrome">"line 8: exec: java: not found"</entry>
       <entry appid="231910" state="playable" title="Leisure Suit Larry: Reloaded"></entry>
       <entry appid="261530" state="broken"   title="Lifeless Planet Premier Edition">
-        needs testing with <code>LD_PRELOAD=${LD_PRELOAD}:monofix.so %command%</code>
+        needs testing with FreeBSD 13.2
       </entry>
     </report>
 
@@ -338,7 +338,7 @@
 
     <!-- netchild@ -->
     <report source="https://github.com/shkhln/linuxulator-steam-utils/issues/17" date="Jun 28, 2020">
-      <entry appid="1046030" state="broken" title="Islanders">hangs, needs testing with <code>LD_PRELOAD=${LD_PRELOAD}:monofix.so %command%</code></entry>
+      <entry appid="1046030" state="broken" title="Islanders">hangs, needs testing with FreeBSD 13.2</entry>
     </report>
 
     <!-- ra1nst0rm3d -->
@@ -477,9 +477,7 @@
 
     <!-- adridg@ -->
     <report source="https://github.com/shkhln/linuxulator-steam-utils/issues/38" date="Apr 5, 2021">
-      <entry appid="286000" state="playable" title="Tooth and Tail">
-        set launch options to <code>LD_PRELOAD=${LD_PRELOAD}:monofix.so %command%</code>
-      </entry>
+      <entry appid="286000" state="playable" title="Tooth and Tail"/>
     </report>
 
     <!-- adridg@ -->
@@ -501,9 +499,7 @@
 
     <!-- adridg@ -->
     <report source="https://github.com/shkhln/linuxulator-steam-utils/issues/14#issuecomment-841658822" date="May 15, 2021">
-      <entry appid="220200" state="playable" title="Kerbal Space Program">
-        set launch options to <code>LD_PRELOAD=${LD_PRELOAD}:monofix.so %command%</code>
-      </entry>
+      <entry appid="220200" state="playable" title="Kerbal Space Program"/>
     </report>
 
     <!-- hunteroone -->
@@ -513,16 +509,12 @@
 
     <!-- netthier -->
     <report source="https://github.com/shkhln/linuxulator-steam-utils/issues/53" date="Aug 1, 2021">
-      <entry appid="333640" state="playable" title="Caves of Qud">
-        set launch options to <code>LD_PRELOAD=${LD_PRELOAD}:monofix.so %command%</code>
-      </entry>
+      <entry appid="333640" state="playable" title="Caves of Qud"/>
     </report>
 
     <!-- netthier -->
     <report source="https://github.com/shkhln/linuxulator-steam-utils/issues/55" date="Aug 6, 2021">
-      <entry appid="367520" state="playable" title="Hollow Knight">
-        set launch options to <code>LD_PRELOAD=${LD_PRELOAD}:monofix.so %command%</code>
-      </entry>
+      <entry appid="367520" state="playable" title="Hollow Knight"/>
       <entry appid="504230" state="playable" title="Celeste"/>
       <entry appid="257850" state="playable" title="Hyper Light Drifter"/>
       <entry appid="427520" state="broken"   title="Factorio"/>
@@ -534,9 +526,7 @@
     <report source="https://github.com/shkhln/linuxulator-steam-utils/issues/57" date="Aug 8, 2021">
       <entry appid="383870" state="playable" title="Firewatch"/>
       <entry appid="413150" state="playable" title="Stardew Valley"/>
-      <entry appid="286160" state="playable" title="Tabletop Simulator">
-        set launch options to <code>LD_PRELOAD=${LD_PRELOAD}:monofix.so %command%</code>
-      </entry>
+      <entry appid="286160" state="playable" title="Tabletop Simulator"/>
       <entry appid="447530" state="playable" title="VA-11 Hall-A: Cyberpunk Bartender Action"/>
       <entry appid="346010" state="playable" title="Besiege"/>
       <entry appid="576030" state="playable" title="MHRD"/>
