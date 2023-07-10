@@ -219,6 +219,12 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td></td>
   </tr>
   <tr>
+    <td><a href="https://store.steampowered.com/app/274520">Darkwood</a></td>
+    <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/117">playable</a></td>
+    <td>Jul 8, 2023</td>
+    <td></td>
+  </tr>
+  <tr>
     <td><a href="https://store.steampowered.com/app/588650">Dead Cells</a></td>
     <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/55">broken</a></td>
     <td>Aug 6, 2021</td>
@@ -1003,6 +1009,12 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td>playable</td>
     <td>Jul 4, 2021</td>
     <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/44#issuecomment-873571416">"OpenAudioDevice failed"?</a></td>
+  </tr>
+  <tr>
+    <td><a href="https://store.steampowered.com/app/282070">This War of Mine</a></td>
+    <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/116">playable</a></td>
+    <td>Jul 8, 2023</td>
+    <td></td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/370360">TIS-100</a></td>

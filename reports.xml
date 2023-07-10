@@ -579,5 +579,15 @@
     <report source="https://github.com/shkhln/linuxulator-steam-utils/issues/115" date="Jul 6, 2023">
       <entry appid="310560" state="playable" title="DiRT Rally">switch to the beta by using following code: feraldirtsupport</entry>
     </report>
+
+    <!--  LukeHack  -->
+    <report source="https://github.com/shkhln/linuxulator-steam-utils/issues/116" date="Jul 8, 2023">
+      <entry appid="282070" state="playable" title="This War of Mine"/>
+    </report>
+
+    <!--  LukeHack  -->
+    <report source="https://github.com/shkhln/linuxulator-steam-utils/issues/117" date="Jul 8, 2023">
+      <entry appid="274520" state="playable" title="Darkwood"/>
+    </report>
   </reports>
 </compat>
