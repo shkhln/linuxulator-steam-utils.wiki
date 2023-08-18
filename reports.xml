@@ -589,5 +589,10 @@
     <report source="https://github.com/shkhln/linuxulator-steam-utils/issues/117" date="Jul 8, 2023">
       <entry appid="274520" state="playable" title="Darkwood"/>
     </report>
+
+    <!--  LukeHack  -->
+    <report source="https://github.com/shkhln/linuxulator-steam-utils/issues/121" date="Aug 14, 2023">
+      <entry appid="343860" state="playable" title="Tacoma"/>
+    </report>
   </reports>
 </compat>

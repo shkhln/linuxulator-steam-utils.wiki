@@ -981,6 +981,12 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td></td>
   </tr>
   <tr>
+    <td><a href="https://store.steampowered.com/app/343860">Tacoma</a></td>
+    <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/121">playable</a></td>
+    <td>Aug 14, 2023</td>
+    <td></td>
+  </tr>
+  <tr>
     <td><a href="https://store.steampowered.com/app/257510">The Talos Principle</a></td>
     <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/57">playable</a></td>
     <td>Aug 8, 2021</td>
