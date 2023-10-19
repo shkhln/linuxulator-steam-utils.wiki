@@ -699,6 +699,12 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td></td>
   </tr>
   <tr>
+    <td><a href="https://store.steampowered.com/app/246620">Plague Inc: Evolved</a></td>
+    <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/124">playable</a></td>
+    <td>Oct 19, 2023</td>
+    <td></td>
+  </tr>
+  <tr>
     <td><a href="https://store.steampowered.com/app/367450">Poly Bridge</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">broken</a></td>
     <td>May 10, 2020</td>

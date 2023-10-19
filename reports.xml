@@ -594,5 +594,10 @@
     <report source="https://github.com/shkhln/linuxulator-steam-utils/issues/121" date="Aug 14, 2023">
       <entry appid="343860" state="playable" title="Tacoma"/>
     </report>
+
+    <!-- FreshDumbledore -->
+    <report source="https://github.com/shkhln/linuxulator-steam-utils/issues/124" date="Oct 19, 2023">
+      <entry appid="246620" state="playable" title="Plague Inc: Evolved"/>
+    </report>
   </reports>
 </compat>
