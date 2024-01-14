@@ -420,7 +420,7 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td><a href="https://store.steampowered.com/app/220">Half-Life 2</a></td>
     <td>playable</td>
     <td>Apr 10, 2023</td>
-    <td><a href="https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=267616">broken on FreeBSD 13.1</a></td>
+    <td></td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/320">Half-Life 2: Deathmatch</a></td>
@@ -432,13 +432,13 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td><a href="https://store.steampowered.com/app/380">Half-Life 2: Episode One</a></td>
     <td>playable</td>
     <td>Apr 10, 2023</td>
-    <td><a href="https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=267616">broken on FreeBSD 13.1</a></td>
+    <td></td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/420">Half-Life 2: Episode Two</a></td>
     <td>playable</td>
     <td>Apr 10, 2023</td>
-    <td><a href="https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=267616">broken on FreeBSD 13.1</a></td>
+    <td></td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/340">Half-Life 2: Lost Coast</a></td>
