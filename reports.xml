@@ -591,5 +591,10 @@
     <report source="https://github.com/shkhln/linuxulator-steam-utils/issues/124" date="Oct 19, 2023">
       <entry appid="246620" state="playable" title="Plague Inc: Evolved"/>
     </report>
+
+    <!-- UnixAwesome -->
+    <report source="https://github.com/shkhln/linuxulator-steam-utils/issues/126" date="Dec 31, 2023">
+      <entry appid="223470" state="playable" title="POSTAL 2"/>
+    </report>
   </reports>
 </compat>

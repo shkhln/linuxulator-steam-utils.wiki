@@ -723,6 +723,12 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
     <td></td>
   </tr>
   <tr>
+    <td><a href="https://store.steampowered.com/app/223470">POSTAL 2</a></td>
+    <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/126">playable</a></td>
+    <td>Dec 31, 2023</td>
+    <td></td>
+  </tr>
+  <tr>
     <td><a href="https://store.steampowered.com/app/788420">Potion Explosion</a></td>
     <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/22">playable</a></td>
     <td>Jun 30, 2020</td>
