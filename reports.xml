@@ -4,8 +4,8 @@
   </header>
   <reports>
     <report date="-">
-      <entry appid="730"     state="meh"      title="Counter-Strike: Global&nbsp;Offensive">
-        multiplayer works on FreeBSD &gt;= 13; might cause issues with your Trust Factor
+      <entry appid="730"     state="broken"   title="Counter-Strike 2">
+        requires EPOLLEXCLUSIVE
       </entry>
       <entry appid="70"      state="playable" title="Half-Life">
         <a href="https://github.com/shkhln/linuxulator-steam-utils/issues/10#issuecomment-663812349">hangs on exit</a>
