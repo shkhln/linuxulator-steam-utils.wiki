@@ -748,9 +748,9 @@ A non-exhaustive list of games tested on FreeBSD with Linux emulation:
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/1089130">Quake 2 RTX</a></td>
-    <td>playable</td>
+    <td>broken</td>
     <td>-</td>
-    <td>restart X11 if you see <code>Assertion `buf-&gt;memory != VK_NULL_HANDLE'</code> error</td>
+    <td></td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/980610">Quaver</a></td>

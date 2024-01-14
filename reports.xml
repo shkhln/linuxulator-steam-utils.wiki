@@ -10,9 +10,7 @@
       <entry appid="70"      state="playable" title="Half-Life">
         <a href="https://github.com/shkhln/linuxulator-steam-utils/issues/10#issuecomment-663812349">hangs on exit</a>
       </entry>
-      <entry appid="1089130" state="playable" title="Quake 2 RTX">
-        restart X11 if you see <code>Assertion `buf->memory != VK_NULL_HANDLE'</code> error
-      </entry>
+      <entry appid="1089130" state="broken" title="Quake 2 RTX"/>
     </report>
 
     <report date="Apr 10, 2023">
