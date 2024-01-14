@@ -7,9 +7,7 @@
       <entry appid="730"     state="broken"   title="Counter-Strike 2">
         requires EPOLLEXCLUSIVE
       </entry>
-      <entry appid="70"      state="playable" title="Half-Life">
-        <a href="https://github.com/shkhln/linuxulator-steam-utils/issues/10#issuecomment-663812349">hangs on exit</a>
-      </entry>
+      <entry appid="70"      state="playable" title="Half-Life"/>
       <entry appid="1089130" state="broken" title="Quake 2 RTX"/>
     </report>
 
@@ -308,9 +306,7 @@
 
     <!-- netchild@ -->
     <report source="https://github.com/shkhln/linuxulator-steam-utils/issues/10#issue-646984997" date="Jun 28, 2020">
-      <entry appid="290930" state="playable" title="Half-Life 2: Update">
-        <a href="https://github.com/shkhln/linuxulator-steam-utils/issues/10#issuecomment-663812349">hangs on exit</a>
-      </entry>
+      <entry appid="290930" state="playable" title="Half-Life 2: Update"/>
     </report>
 
     <!-- netchild@ -->
@@ -345,9 +341,7 @@
 
     <!-- netchild@ -->
     <report source="https://github.com/shkhln/linuxulator-steam-utils/issues/21" date="Jun 30, 2020">
-      <entry appid="20" state="playable" title="Team Fortress Classic">
-        <a href="https://github.com/shkhln/linuxulator-steam-utils/issues/10#issuecomment-663812349">hangs on exit</a>
-      </entry>
+      <entry appid="20" state="playable" title="Team Fortress Classic"/>
     </report>
 
     <!-- netchild@ -->
@@ -357,23 +351,17 @@
 
     <!-- netchild@ -->
     <report source="https://github.com/shkhln/linuxulator-steam-utils/issues/23" date="Jun 30, 2020">
-      <entry appid="280" state="playable" title="Half-Life: Source">
-        <a href="https://github.com/shkhln/linuxulator-steam-utils/issues/10#issuecomment-663812349">hangs on exit</a>
-      </entry>
+      <entry appid="280" state="playable" title="Half-Life: Source"/>
     </report>
 
     <!-- netchild@ -->
     <report source="https://github.com/shkhln/linuxulator-steam-utils/issues/24" date="Jun 30, 2020">
-      <entry appid="50" state="playable" title="Half-Life: Opposing Force">
-        <a href="https://github.com/shkhln/linuxulator-steam-utils/issues/10#issuecomment-663812349">hangs on exit</a>
-      </entry>
+      <entry appid="50" state="playable" title="Half-Life: Opposing Force"/>
     </report>
 
     <!-- netchild@ -->
     <report source="https://github.com/shkhln/linuxulator-steam-utils/issues/25" date="Jun 30, 2020">
-      <entry appid="130" state="playable" title="Half-Life: Blue Shift">
-        <a href="https://github.com/shkhln/linuxulator-steam-utils/issues/10#issuecomment-663812349">hangs on exit</a>
-      </entry>
+      <entry appid="130" state="playable" title="Half-Life: Blue Shift"/>
     </report>
 
     <!-- netchild@ -->
@@ -383,9 +371,7 @@
 
     <!-- netchild@ -->
     <report source="https://github.com/shkhln/linuxulator-steam-utils/issues/28" date="Jun 30, 2020">
-      <entry appid="340" state="playable" title="Half-Life 2: Lost Coast">
-        <a href="https://github.com/shkhln/linuxulator-steam-utils/issues/10#issuecomment-663812349">hangs on exit</a>
-      </entry>
+      <entry appid="340" state="playable" title="Half-Life 2: Lost Coast"/>
     </report>
 
     <!-- netchild@ -->
