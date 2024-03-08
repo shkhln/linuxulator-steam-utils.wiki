@@ -36,7 +36,7 @@ def tag(name, attrs = {})
 end
 
 out = Ox::Document.new
-out << Ox::Raw.new(document.locate('header').first.nodes.map{|n| n.kind_of?(String) ? n : Ox.dump(n)}.join.strip + "\n")
+out << Ox::Raw.new(document.locate('header').first.nodes.map{|n| n.kind_of?(String) ? n : Ox.dump(n)}.join.strip.gsub!(/\s+/, ' ') + "\n")
 #~ out << Ox::Raw.new(('A'..'Z').map{|a| "<a href=\"##{a}\">#{a}</a>"}.join(' ') + "\n")
 
 table = tag('table')
