@@ -27,27 +27,3 @@ Proton >= 5.13 depends on https://gitlab.steamos.cloud/steamrt/steam-runtime-too
 It's also possible to compile the Valve's Wine fork natively. Running Proton with it requires steamclient.so, which is a closed source binary distributed with the Linux Steam client. We _can_ load steamclient.so with a [glibc ABI shim](https://github.com/shkhln/nvshim), however some Steam functionality, such as futex-based IPC, is a bit too impractical to support that way.
 
 Implementing a _sane_ WoW64 Wine building process is necessary to add this to the Ports. See https://reviews.freebsd.org/D16830 for a rough idea.
-
-### Valve Anti-Cheat
-
-As observed with Counter-Strike GO, when the Steam client starts scanning the game process memory that doesn't end well for it:
-
-```
-102054: linux_open("/proc/59273/maps",0x0,0666)     = 107 (0x6b)
-102054: linux_open("/proc/59273/mem",0x8000,04441643610) = 108 (0x6c)
-102054: linux_fstat64(0x6b,0x41600a10)         = 0 (0x0)
-102054: linux_mmap2(0x0,0x1000,0x3,0x22,0xffffffff,0x0) = 604811264 (0x240cb000)
-102054: read(107,"00400000-00401000 r-xp 00003000 "...,4096) = 4096 (0x1000)
-102054: linux_pread(0x6c,0x2488a3a0,0x4000,0x400000) ERR#-14 'Bad address'
-102054: SIGNAL 11 (SIGSEGV) code=SEGV_MAPERR trapno=12 addr=0x0
-```
-
-To reproduce: use GOTV to watch matches as a spectator, wait ~20 minutes.
-
-Relevant bugs: <s>[240992](https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=240992)</s>, <s>[243155](https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=243155)</s>, [248216](https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=248216), [248223](https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=248223).
-
-### Mesa and the DRI3 segfault
-
-(aka the crash that happens without LIBGL_DRI3_DISABLE=1)
-
-See https://github.com/FreeBSDDesktop/kms-drm/issues/248.
