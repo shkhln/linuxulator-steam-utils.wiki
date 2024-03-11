@@ -8,12 +8,6 @@ For evdev <s>_multimedia/webcamd_ needs a small adjustment [patch](https://gist.
 
 Note that SDL's evdev backend relies on udev for device discovery, which obviously doesn't work under Linuxulator, thus setting the SDL_JOYSTICK_DEVICE environment variable is necessary.
 
-### Misc game issues
-
-1. <s>Need to extract the Counter-Strike GO startup [fix](https://github.com/shkhln/linuxulator-steam-utils/blob/89b379600511546fe971a1693f1cd104b57e5a34/src/steamfix.c#L262-L300) into a standalone test case</s>. PR [248065](https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=248065).
-1. <s>Running Borderlands 2 (32-bit, Unreal 3) / Portal 2 (32-bit, Source) with Steam overlay crashes the Steam client on game exit. Probably worth an investigation</s>. PR [248225](https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=248225).
-1. Some old HL and HL2-based games hang on exit. [Explanation](https://github.com/shkhln/linuxulator-steam-utils/issues/10#issuecomment-663812349). Closest existing PR: [174933](https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=174933).
-
 ### Proton
 
 #### Linux Proton
