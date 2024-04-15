@@ -205,9 +205,9 @@ This page contains a non-exhaustive list of games tested on FreeBSD with Linux e
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/203770">Crusader Kings&nbsp;2</a></td>
-    <td>broken</td>
+    <td>playable</td>
     <td>May 6, 2020</td>
-    <td>"version GLIBCXX_3.4.21 not defined in file libstdc++.so.6"</td>
+    <td>starts with chroot</td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/247080">Crypt of the NecroDancer</a></td>
@@ -852,7 +852,7 @@ This page contains a non-exhaustive list of games tested on FreeBSD with Linux e
     <td><a href="https://store.steampowered.com/app/564310">Serious Sam Fusion 2017 (beta)</a></td>
     <td>playable</td>
     <td>May 6, 2020</td>
-    <td>inconsistent performance</td>
+    <td></td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/335120">Serpent in the Staglands</a></td>

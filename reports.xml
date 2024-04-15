@@ -23,16 +23,12 @@
       <entry appid="49520"  state="playable" title="Borderlands 2">
         inconsistent performance
       </entry>
-      <entry appid="203770" state="broken"   title="Crusader Kings&nbsp;2">
-        "version GLIBCXX_3.4.21 not defined in file libstdc++.so.6"
-      </entry>
+      <entry appid="203770" state="playable" title="Crusader Kings&nbsp;2">starts with chroot</entry>
       <entry appid="9480"   state="broken"   title="Saints Row 2">
         <a href="https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=247327">247327</a>,
         <a href="https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=278366">278366</a>      
       </entry>
-      <entry appid="564310" state="playable" title="Serious Sam Fusion 2017 (beta)">
-        inconsistent performance
-      </entry>
+      <entry appid="564310" state="playable" title="Serious Sam Fusion 2017 (beta)"/>
     </report>
 
     <report date="May 7, 2020">
