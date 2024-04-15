@@ -198,7 +198,7 @@ This page contains a non-exhaustive list of games tested on FreeBSD with Linux e
     <td><a href="https://store.steampowered.com/app/730">Counter-Strike 2</a></td>
     <td>broken</td>
     <td>-</td>
-    <td>requires EPOLLEXCLUSIVE</td>
+    <td><a href="https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=278365">requires EPOLLEXCLUSIVE</a></td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/203770">Crusader Kings&nbsp;2</a></td>
@@ -267,10 +267,16 @@ This page contains a non-exhaustive list of games tested on FreeBSD with Linux e
     <td></td>
   </tr>
   <tr>
+    <td><a href="https://store.steampowered.com/app/570">Dota 2</a></td>
+    <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/129#issuecomment-2048526002">broken</a></td>
+    <td>Apr 11, 2024</td>
+    <td><a href="https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=278365">requires EPOLLEXCLUSIVE</a></td>
+  </tr>
+  <tr>
     <td><a href="https://store.steampowered.com/app/1046930">Dota Underlords</a></td>
     <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/66">broken</a></td>
     <td>Oct 31, 2021</td>
-    <td>requires EPOLLEXCLUSIVE</td>
+    <td><a href="https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=278365">requires EPOLLEXCLUSIVE</a></td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/274350">Dropsy</a></td>

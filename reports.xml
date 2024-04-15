@@ -7,7 +7,7 @@
   <reports>
     <report date="-">
       <entry appid="730"     state="broken"   title="Counter-Strike 2">
-        requires EPOLLEXCLUSIVE
+        <a href="https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=278365">requires EPOLLEXCLUSIVE</a>
       </entry>
       <entry appid="70"      state="playable" title="Half-Life"/>
       <entry appid="1089130" state="broken" title="Quake 2 RTX"/>
@@ -526,7 +526,9 @@
 
     <!-- todajackson -->
     <report source="https://github.com/shkhln/linuxulator-steam-utils/issues/66" date="Oct 31, 2021">
-      <entry appid="1046930" state="broken" title="Dota Underlords">requires EPOLLEXCLUSIVE</entry>
+      <entry appid="1046930" state="broken" title="Dota Underlords">
+        <a href="https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=278365">requires EPOLLEXCLUSIVE</a>
+      </entry>
     </report>
 
     <!-- BostonBSD -->
@@ -583,6 +585,13 @@
     <!-- UnixAwesome -->
     <report source="https://github.com/shkhln/linuxulator-steam-utils/issues/126" date="Dec 31, 2023">
       <entry appid="223470" state="playable" title="POSTAL 2"/>
+    </report>
+
+    <!-- nxjosephofficial -->
+    <report source="https://github.com/shkhln/linuxulator-steam-utils/issues/129#issuecomment-2048526002" date="Apr 11, 2024">
+      <entry appid="570" state="broken" title="Dota 2">
+        <a href="https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=278365">requires EPOLLEXCLUSIVE</a>
+      </entry>
     </report>
   </reports>
 </compat>
