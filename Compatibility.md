@@ -1140,7 +1140,7 @@ This page contains a non-exhaustive list of games tested on FreeBSD with Linux e
     <td><a href="https://store.steampowered.com/app/20920">The Witcher 2: Assassins of Kings Enhanced Edition</a></td>
     <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/57">broken</a></td>
     <td>Aug 8, 2021</td>
-    <td></td>
+    <td>"ELF interpreter /lib/ld-linux.so.2 not found, error 22"</td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/268500">XCOM 2</a></td>

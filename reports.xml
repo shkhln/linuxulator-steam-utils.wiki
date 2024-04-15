@@ -519,7 +519,9 @@
       <entry appid="240720" state="broken"   title="Getting Over It with Bennett Foddy"/>
       <entry appid="310560" state="broken"   title="DiRT Rally"/>
       <entry appid="980610" state="broken"   title="Quaver"/>
-      <entry appid="20920"  state="broken"   title="The Witcher 2: Assassins of Kings Enhanced Edition"/>
+      <entry appid="20920"  state="broken"   title="The Witcher 2: Assassins of Kings Enhanced Edition">
+        "ELF interpreter /lib/ld-linux.so.2 not found, error 22"
+      </entry>
     </report>
 
     <!-- todajackson -->
