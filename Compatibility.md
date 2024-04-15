@@ -96,7 +96,10 @@ This page contains a non-exhaustive list of games tested on FreeBSD with Linux e
     <td><a href="https://store.steampowered.com/app/8870">BioShock Infinite</a></td>
     <td>broken</td>
     <td>Jul 16, 2020</td>
-    <td>32-bit, <a href="https://en.wikipedia.org/wiki/Virtual_Programming_(company)">eON</a>; movl %fs:0x18, %edx -> SIGNAL 11 (SIGSEGV) code=SEGV_MAPERR trapno=12 addr=0x18</td>
+    <td>
+      <a href="https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=247327">247327</a>,
+      <a href="https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=278366">278366</a>
+    </td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/362890">Black Mesa</a></td>
@@ -828,7 +831,10 @@ This page contains a non-exhaustive list of games tested on FreeBSD with Linux e
     <td><a href="https://store.steampowered.com/app/9480">Saints Row 2</a></td>
     <td>broken</td>
     <td>May 6, 2020</td>
-    <td>32-bit, <a href="https://en.wikipedia.org/wiki/Virtual_Programming_(company)">eON</a>; movl %fs:0x18, %edx -> SIGNAL 11 (SIGSEGV) code=SEGV_MAPERR trapno=12 addr=0x18</td>
+    <td>
+      <a href="https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=247327">247327</a>,
+      <a href="https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=278366">278366</a>
+    </td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/268870">Satellite Reign</a></td>

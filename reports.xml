@@ -27,7 +27,8 @@
         "version GLIBCXX_3.4.21 not defined in file libstdc++.so.6"
       </entry>
       <entry appid="9480"   state="broken"   title="Saints Row 2">
-        32-bit, <a href="https://en.wikipedia.org/wiki/Virtual_Programming_(company)">eON</a>; movl %fs:0x18, %edx -> SIGNAL 11 (SIGSEGV) code=SEGV_MAPERR trapno=12 addr=0x18
+        <a href="https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=247327">247327</a>,
+        <a href="https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=278366">278366</a>      
       </entry>
       <entry appid="564310" state="playable" title="Serious Sam Fusion 2017 (beta)">
         inconsistent performance
@@ -51,7 +52,8 @@
 
     <report date="Jul 16, 2020">
       <entry appid="8870" state="broken" title="BioShock Infinite">
-        32-bit, <a href="https://en.wikipedia.org/wiki/Virtual_Programming_(company)">eON</a>; movl %fs:0x18, %edx -> SIGNAL 11 (SIGSEGV) code=SEGV_MAPERR trapno=12 addr=0x18
+        <a href="https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=247327">247327</a>,
+        <a href="https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=278366">278366</a>      
       </entry>
     </report>
 
