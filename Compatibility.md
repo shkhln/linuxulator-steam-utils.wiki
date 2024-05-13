@@ -206,7 +206,7 @@ This page contains a non-exhaustive list of games tested on FreeBSD with Linux e
   <tr>
     <td><a href="https://store.steampowered.com/app/203770">Crusader Kings&nbsp;2</a></td>
     <td>playable</td>
-    <td>May 6, 2020</td>
+    <td>Apr 15, 2024</td>
     <td>starts with chroot</td>
   </tr>
   <tr>
