@@ -1011,6 +1011,12 @@ This page contains a non-exhaustive list of games tested on FreeBSD with Linux e
     <td></td>
   </tr>
   <tr>
+    <td><a href="https://store.steampowered.com/app/1283410">Tails of Iron</a></td>
+    <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/139">playable</a></td>
+    <td>Jul 9, 2024</td>
+    <td>chroot</td>
+  </tr>
+  <tr>
     <td><a href="https://store.steampowered.com/app/257510">The Talos Principle</a></td>
     <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/57">playable</a></td>
     <td>Aug 8, 2021</td>

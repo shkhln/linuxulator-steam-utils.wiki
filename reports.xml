@@ -596,5 +596,10 @@
         <a href="https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=278365">requires EPOLLEXCLUSIVE</a>
       </entry>
     </report>
+
+    <!-- LukeHack -->
+    <report source="https://github.com/shkhln/linuxulator-steam-utils/issues/139" date="Jul 9, 2024">
+      <entry appid="1283410" state="playable" title="Tails of Iron">chroot</entry>
+    </report>
   </reports>
 </compat>
