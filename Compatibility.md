@@ -1143,6 +1143,12 @@ This page contains a non-exhaustive list of games tested on FreeBSD with Linux e
     <td></td>
   </tr>
   <tr>
+    <td><a href="https://store.steampowered.com/app/301560">White Night</a></td>
+    <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/140">playable</a></td>
+    <td>Jul 26, 2024</td>
+    <td></td>
+  </tr>
+  <tr>
     <td><a href="https://store.steampowered.com/app/20920">The Witcher 2: Assassins of Kings Enhanced Edition</a></td>
     <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/57">broken</a></td>
     <td>Aug 8, 2021</td>

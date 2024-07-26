@@ -601,5 +601,10 @@
     <report source="https://github.com/shkhln/linuxulator-steam-utils/issues/139" date="Jul 9, 2024">
       <entry appid="1283410" state="playable" title="Tails of Iron">chroot</entry>
     </report>
+
+    <!-- LukeHack -->
+    <report source="https://github.com/shkhln/linuxulator-steam-utils/issues/140" date="Jul 26, 2024">
+      <entry appid="301560" state="playable" title="White Night"></entry>
+    </report>
   </reports>
 </compat>
