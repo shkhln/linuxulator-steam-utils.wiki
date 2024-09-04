@@ -909,6 +909,12 @@ This page contains a non-exhaustive list of games tested on FreeBSD with Linux e
     <td></td>
   </tr>
   <tr>
+    <td><a href="https://store.steampowered.com/app/1449750">Space Commander: War and Trade</a></td>
+    <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/141">playable</a></td>
+    <td>Sep 4, 2024</td>
+    <td></td>
+  </tr>
+  <tr>
     <td><a href="https://store.steampowered.com/app/107200">Space Pirates and Zombies</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462640">playable</a></td>
     <td>May 11, 2020</td>

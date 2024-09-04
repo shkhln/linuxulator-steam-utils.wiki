@@ -604,7 +604,12 @@
 
     <!-- LukeHack -->
     <report source="https://github.com/shkhln/linuxulator-steam-utils/issues/140" date="Jul 26, 2024">
-      <entry appid="301560" state="playable" title="White Night"></entry>
+      <entry appid="301560" state="playable" title="White Night"/>
+    </report>
+
+    <!-- LukeHack -->
+    <report source="https://github.com/shkhln/linuxulator-steam-utils/issues/141" date="Sep 4, 2024">
+      <entry appid="1449750" state="playable" title="Space Commander: War and Trade"/>
     </report>
   </reports>
 </compat>
