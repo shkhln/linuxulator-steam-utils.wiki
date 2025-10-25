@@ -745,9 +745,9 @@ This page contains a non-exhaustive list of games tested on FreeBSD with Linux e
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/108600">Project Zomboid</a></td>
-    <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/42">playable</a></td>
-    <td>May 4, 2021</td>
-    <td></td>
+    <td><a href="https://forums.FreeBSD.org/threads/running-32-bit-steam-games.99697/">broken</a></td>
+    <td>Oct 22, 2025</td>
+    <td>"Failed to create Java VM"</td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/219680">Proteus</a></td>

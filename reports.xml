@@ -473,9 +473,9 @@
       <entry appid="428830" state="playable" title="Save the Dodos"/>
     </report>
 
-    <!-- hunteroone -->
-    <report source="https://github.com/shkhln/linuxulator-steam-utils/issues/42" date="May 4, 2021">
-      <entry appid="108600" state="playable" title="Project Zomboid"/>
+    <!-- bsg_tstor -->
+    <report source="https://forums.FreeBSD.org/threads/running-32-bit-steam-games.99697/" date="Oct 22, 2025">
+      <entry appid="108600" state="broken" title="Project Zomboid">"Failed to create Java VM"</entry>
     </report>
 
     <!-- adridg@ -->
