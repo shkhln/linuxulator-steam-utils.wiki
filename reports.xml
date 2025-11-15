@@ -10,7 +10,9 @@
         <a href="https://bugs.freebsd.org/bugzilla/show_bug.cgi?id=278365">requires EPOLLEXCLUSIVE</a>
       </entry>
       <entry appid="70"      state="playable" title="Half-Life"/>
-      <entry appid="1089130" state="broken" title="Quake 2 RTX"/>
+      <entry appid="1089130" state="playable" title="Quake 2 RTX">
+        <code>LD_PRELOAD=dummy-uvm.so %command%</code>, chroot
+      </entry>
     </report>
 
     <report date="Apr 10, 2023">

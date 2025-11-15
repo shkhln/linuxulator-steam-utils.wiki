@@ -763,9 +763,9 @@ This page contains a non-exhaustive list of games tested on FreeBSD with Linux e
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/1089130">Quake 2 RTX</a></td>
-    <td>broken</td>
+    <td>playable</td>
     <td>-</td>
-    <td></td>
+    <td><code>LD_PRELOAD=dummy-uvm.so %command%</code>, chroot</td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/980610">Quaver</a></td>
