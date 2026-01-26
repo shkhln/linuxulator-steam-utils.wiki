@@ -73,7 +73,9 @@
     </report>
 
     <report date="Jun 19, 2021">
-      <entry appid="203160" state="playable" title="Tomb Raider (2013)"/>
+      <entry appid="203160" state="playable" title="Tomb Raider (2013)">
+        <code>sysctl compat.linux.use_real_ifnames=1</code>
+      </entry>
     </report>
 
     <report date="Jul 4, 2021">
