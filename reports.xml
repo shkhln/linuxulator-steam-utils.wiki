@@ -613,5 +613,10 @@
     <report source="https://github.com/shkhln/linuxulator-steam-utils/issues/141" date="Sep 4, 2024">
       <entry appid="1449750" state="playable" title="Space Commander: War and Trade"/>
     </report>
+
+    <!-- GoldAno -->
+    <report source="https://github.com/shkhln/linuxulator-steam-utils/issues/160" date="Jan 17, 2026">
+      <entry appid="394360" state="playable" title="Hearts of Iron IV">skip launcher</entry>
+    </report>
   </reports>
 </compat>

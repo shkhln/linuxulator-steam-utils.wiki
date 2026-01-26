@@ -486,6 +486,12 @@ This page contains a non-exhaustive list of games tested on FreeBSD with Linux e
     <td></td>
   </tr>
   <tr>
+    <td><a href="https://store.steampowered.com/app/394360">Hearts of Iron IV</a></td>
+    <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/160">playable</a></td>
+    <td>Jan 17, 2026</td>
+    <td>skip launcher</td>
+  </tr>
+  <tr>
     <td><a href="https://store.steampowered.com/app/291190">Heroes of Steel RPG</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-493905">playable</a></td>
     <td>Feb 12, 2021</td>
