@@ -229,9 +229,9 @@ This page contains a non-exhaustive list of games tested on FreeBSD with Linux e
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/588650">Dead Cells</a></td>
-    <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/55">broken</a></td>
-    <td>Aug 6, 2021</td>
-    <td></td>
+    <td>playable</td>
+    <td>-</td>
+    <td>set launch options to <code>if [ -e deadcells ]; then mv deadcells deadcells.sh; fi; env -u LD_PRELOAD LD_LIBRARY_PATH=.:"$LD_LIBRARY_PATH" %command%</code></td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/328940">The Deer God</a></td>

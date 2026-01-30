@@ -13,9 +13,12 @@
       <entry appid="1089130" state="playable" title="Quake 2 RTX">
         <code>LD_PRELOAD=dummy-uvm.so %command%</code>, chroot
       </entry>
-      <entry appid="99700"  state="playable" title="NightSky">
+      <entry appid="99700"   state="playable" title="NightSky">
         <a href="https://github.com/freebsd/freebsd/blob/ed66bb4aaa1a8deb8e05ee526791cbeb36af21fa/sys/kern/imgact_elf.c#L1085-L1090">"Program headers not in the first page"</a>
         can be worked around with <code>%command%; LD_LIBRARY_PATH="lib64:$LD_LIBRARY_PATH" /lib64/ld-linux-x86-64.so.2 ./nightsky.x64</code>
+      </entry>
+      <entry appid="588650"  state="playable" title="Dead Cells">
+        set launch options to <code>if [ -e deadcells ]; then mv deadcells deadcells.sh; fi; env -u LD_PRELOAD LD_LIBRARY_PATH=.:"$LD_LIBRARY_PATH" %command%</code>
       </entry>
     </report>
 
@@ -503,7 +506,6 @@
       <entry appid="504230" state="playable" title="Celeste"/>
       <entry appid="257850" state="playable" title="Hyper Light Drifter"/>
       <entry appid="427520" state="broken"   title="Factorio"/>
-      <entry appid="588650" state="broken"   title="Dead Cells"/>
       <entry appid="716490" state="broken"   title="EXAPUNKS"/>
     </report>
 
