@@ -13,10 +13,6 @@
       <entry appid="1089130" state="playable" title="Quake 2 RTX">
         <code>LD_PRELOAD=dummy-uvm.so %command%</code>, chroot
       </entry>
-      <entry appid="99700"   state="playable" title="NightSky">
-        <a href="https://github.com/freebsd/freebsd/blob/ed66bb4aaa1a8deb8e05ee526791cbeb36af21fa/sys/kern/imgact_elf.c#L1085-L1090">"Program headers not in the first page"</a>
-        can be worked around with <code>%command%; LD_LIBRARY_PATH="lib64:$LD_LIBRARY_PATH" /lib64/ld-linux-x86-64.so.2 ./nightsky.x64</code>
-      </entry>
       <entry appid="588650"  state="playable" title="Dead Cells">
         set launch options to <code>if [ -e deadcells ]; then mv deadcells deadcells.sh; fi; env -u LD_PRELOAD LD_LIBRARY_PATH=.:"$LD_LIBRARY_PATH" %command%</code>
       </entry>
@@ -41,15 +37,6 @@
 
     <report date="Apr 15, 2024">
       <entry appid="203770" state="playable" title="Crusader Kings&nbsp;2">starts with chroot</entry>
-    </report>
-
-    <report date="May 7, 2020">
-      <entry appid="286690" state="broken" title="Metro 2033 Redux">
-        <a href="https://github.com/freebsd/freebsd/blob/ed66bb4aaa1a8deb8e05ee526791cbeb36af21fa/sys/kern/imgact_elf.c#L1085-L1090">"Program headers not in the first page"</a>
-      </entry>
-      <entry appid="287390" state="broken" title="Metro Last Light Redux">
-        <a href="https://github.com/freebsd/freebsd/blob/ed66bb4aaa1a8deb8e05ee526791cbeb36af21fa/sys/kern/imgact_elf.c#L1085-L1090">"Program headers not in the first page"</a>
-      </entry>
     </report>
 
     <report date="Jul 2, 2023">
@@ -84,6 +71,21 @@
     <report date="Jul 4, 2021">
       <entry appid="105600" state="playable" title="Terraria">
         <a href="https://github.com/shkhln/linuxulator-steam-utils/issues/44#issuecomment-873571416">"OpenAudioDevice failed"?</a>
+      </entry>
+    </report>
+
+    <report date="May&nbsp;28, 2026">
+      <entry appid="214770" state="broken"   title="Guacamelee! Gold Edition">
+        hangs on start
+      </entry>
+      <entry appid="286690" state="playable" title="Metro 2033 Redux">
+        requires <a href="https://github.com/freebsd/freebsd-src/commit/804daf166406a1b0e22f93b9417b90ed7d3aa1ae">804daf1</a>
+      </entry>
+      <entry appid="287390" state="playable" title="Metro Last Light Redux">
+        requires <a href="https://github.com/freebsd/freebsd-src/commit/804daf166406a1b0e22f93b9417b90ed7d3aa1ae">804daf1</a>
+      </entry>
+      <entry appid="99700"  state="playable" title="NightSky">
+        requires <a href="https://github.com/freebsd/freebsd-src/commit/804daf166406a1b0e22f93b9417b90ed7d3aa1ae">804daf1</a>
       </entry>
     </report>
 
@@ -240,9 +242,6 @@
       </entry>
       <entry appid="233470" state="broken"   title="Evoland">"Flash Player PPAPI not detected"</entry>
       <entry appid="239820" state="broken"   title="Game Dev Tycoon"></entry>
-      <entry appid="214770" state="broken"   title="Guacamelee! Gold Edition">
-        <a href="https://github.com/freebsd/freebsd/blob/ed66bb4aaa1a8deb8e05ee526791cbeb36af21fa/sys/kern/imgact_elf.c#L1085-L1090">"Program headers not in the first page"</a>
-      </entry>
       <entry appid="241320" state="broken"   title="Ittle Dew">
         needs testing with FreeBSD 13.2
       </entry>

@@ -409,9 +409,9 @@ This page contains a non-exhaustive list of games tested on FreeBSD with Linux e
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/214770">Guacamelee! Gold Edition</a></td>
-    <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462578">broken</a></td>
-    <td>May 10, 2020</td>
-    <td><a href="https://github.com/freebsd/freebsd/blob/ed66bb4aaa1a8deb8e05ee526791cbeb36af21fa/sys/kern/imgact_elf.c#L1085-L1090">"Program headers not in the first page"</a></td>
+    <td>broken</td>
+    <td>May&nbsp;28, 2026</td>
+    <td>hangs on start</td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/206190">Gunpoint</a></td>
@@ -637,15 +637,15 @@ This page contains a non-exhaustive list of games tested on FreeBSD with Linux e
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/286690">Metro 2033 Redux</a></td>
-    <td>broken</td>
-    <td>May 7, 2020</td>
-    <td><a href="https://github.com/freebsd/freebsd/blob/ed66bb4aaa1a8deb8e05ee526791cbeb36af21fa/sys/kern/imgact_elf.c#L1085-L1090">"Program headers not in the first page"</a></td>
+    <td>playable</td>
+    <td>May&nbsp;28, 2026</td>
+    <td>requires <a href="https://github.com/freebsd/freebsd-src/commit/804daf166406a1b0e22f93b9417b90ed7d3aa1ae">804daf1</a></td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/287390">Metro Last Light Redux</a></td>
-    <td>broken</td>
-    <td>May 7, 2020</td>
-    <td><a href="https://github.com/freebsd/freebsd/blob/ed66bb4aaa1a8deb8e05ee526791cbeb36af21fa/sys/kern/imgact_elf.c#L1085-L1090">"Program headers not in the first page"</a></td>
+    <td>playable</td>
+    <td>May&nbsp;28, 2026</td>
+    <td>requires <a href="https://github.com/freebsd/freebsd-src/commit/804daf166406a1b0e22f93b9417b90ed7d3aa1ae">804daf1</a></td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/576030">MHRD</a></td>
@@ -674,11 +674,8 @@ This page contains a non-exhaustive list of games tested on FreeBSD with Linux e
   <tr>
     <td><a href="https://store.steampowered.com/app/99700">NightSky</a></td>
     <td>playable</td>
-    <td>-</td>
-    <td>
-      <a href="https://github.com/freebsd/freebsd/blob/ed66bb4aaa1a8deb8e05ee526791cbeb36af21fa/sys/kern/imgact_elf.c#L1085-L1090">"Program headers not in the first page"</a>
-      can be worked around with <code>%command%; LD_LIBRARY_PATH="lib64:$LD_LIBRARY_PATH" /lib64/ld-linux-x86-64.so.2 ./nightsky.x64</code>
-    </td>
+    <td>May&nbsp;28, 2026</td>
+    <td>requires <a href="https://github.com/freebsd/freebsd-src/commit/804daf166406a1b0e22f93b9417b90ed7d3aa1ae">804daf1</a></td>
   </tr>
   <tr>
     <td><a href="https://store.steampowered.com/app/299780">Noir Syndrome</a></td>
