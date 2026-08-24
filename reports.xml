@@ -621,5 +621,10 @@
     <report source="https://github.com/shkhln/linuxulator-steam-utils/issues/160" date="Jan 17, 2026">
       <entry appid="394360" state="playable" title="Hearts of Iron IV">skip launcher</entry>
     </report>
+
+    <!-- Laxxius1 -->
+    <report source="https://github.com/shkhln/linuxulator-steam-utils/issues/172" date="Aug 25, 2026">
+      <entry appid="736260" state="playable" title="Baba Is You"/>
+    </report>
   </reports>
 </compat>

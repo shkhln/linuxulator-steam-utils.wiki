@@ -69,6 +69,12 @@ This page contains a non-exhaustive list of games tested on FreeBSD with Linux e
     <td>needs testing with FreeBSD 13.2</td>
   </tr>
   <tr>
+    <td><a href="https://store.steampowered.com/app/736260">Baba Is You</a></td>
+    <td><a href="https://github.com/shkhln/linuxulator-steam-utils/issues/172">playable</a></td>
+    <td>Aug 25, 2026</td>
+    <td></td>
+  </tr>
+  <tr>
     <td><a href="https://store.steampowered.com/app/257350">Baldur's Gate 2: Enhanced Edition</a></td>
     <td><a href="https://forums.FreeBSD.org/threads/steamuxulation-redux.72140/post-462493">playable</a></td>
     <td>May 10, 2020</td>
